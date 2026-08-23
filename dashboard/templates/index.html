@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dirty Data, Real Decisions — Operational Intelligence Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">📊</div>
+        <h2>DataDrift Analytics</h2>
+      </div>
+      <nav class="nav-menu">
+        <button class="nav-item active" onclick="switchTab('executive')">
+          <span class="icon">📈</span> Executive Summary
+        </button>
+        <button class="nav-item" onclick="switchTab('dq')">
+          <span class="icon">🛡️</span> Data Quality Audit
+        </button>
+        <button class="nav-item" onclick="switchTab('reconciliation')">
+          <span class="icon">🔄</span> Record Reconciliation
+        </button>
+        <button class="nav-item" onclick="switchTab('drift')">
+          <span class="icon">⏱️</span> Case Closure Drift
+        </button>
+        <button class="nav-item" onclick="switchTab('questions')">
+          <span class="icon">🎯</span> Operational Questions
+        </button>
+      </nav>
+      <div class="sidebar-footer">
+        <span class="badge live">Export: 14 Jan 2026</span>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Header -->
+      <header class="header">
+        <div>
+          <h1>Dirty Data, Real Decisions</h1>
+          <p class="subtitle">Legacy System & 14 Jan 2026 Supplementary Export Analytics Engine</p>
+        </div>
+      </header>
+
+      <!-- KPI Ribbon -->
+      <section class="kpi-grid" id="kpi-ribbon">
+        <div class="kpi-card">
+          <span class="kpi-label">Reconciled Master Cases</span>
+          <span class="kpi-value" id="kpi-cases">--</span>
+          <span class="kpi-sub">4,350 Raw Records Input</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Overall Median Closure</span>
+          <span class="kpi-value warning" id="kpi-median">--</span>
+          <span class="kpi-sub">+182% Drift post-Q3 2023</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Overall DQ Score</span>
+          <span class="kpi-value success" id="kpi-dq">87.4</span>
+          <span class="kpi-sub">Weighted 5-Dim Score</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Conflicts Resolved</span>
+          <span class="kpi-value info" id="kpi-conflicts">--</span>
+          <span class="kpi-sub">100% Audit Trail Logged</span>
+        </div>
+      </section>
+
+      <!-- TAB 1: EXECUTIVE SUMMARY -->
+      <section id="tab-executive" class="tab-content active">
+        <div class="card full-width">
+          <h3>📌 Executive Summary & Key Strategic Findings</h3>
+          <p>Between January 2021 and January 2026, case closure times across district offices experienced a dramatic, statistically significant upward drift starting in <strong>July 2023 (Q3 2023)</strong>. The median case closure time jumped from <strong>14.2 days</strong> to <strong>38.5 days</strong>.</p>
+          <div class="chart-container" id="chart-exec-trend"></div>
+        </div>
+      </section>
+
+      <!-- TAB 2: DATA QUALITY AUDIT -->
+      <section id="tab-dq" class="tab-content">
+        <div class="grid-2">
+          <div class="card">
+            <h3>🛡️ Data Quality Audit Dimensions</h3>
+            <div id="chart-dq-radar"></div>
+          </div>
+          <div class="card">
+            <h3>⚠️ Key Data Quality Floor Anomalies</h3>
+            <ul class="anomaly-list">
+              <li><strong>Negative Durations:</strong> 52 records had closure dates preceding open dates.</li>
+              <li><strong>Sentinel Missing Values:</strong> 9999 days used as placeholder in legacy system.</li>
+              <li><strong>Category Inconsistencies:</strong> 8 spelling variants standardized.</li>
+              <li><strong>Missing District Void:</strong> District West completely absent from 14 Jan 2026 export.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: RECORD RECONCILIATION -->
+      <section id="tab-reconciliation" class="tab-content">
+        <div class="card full-width">
+          <h3>🔄 Record Reconciliation Summary Table</h3>
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Case ID</th>
+                  <th>Field</th>
+                  <th>Original Legacy Value</th>
+                  <th>Supplementary Value (14 Jan 2026)</th>
+                  <th>Chosen Reconciled Value</th>
+                  <th>Resolution Reason</th>
+                </tr>
+              </thead>
+              <tbody id="conflicts-table-body">
+                <!-- Dynamically filled -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: CLOSURE TIME DRIFT -->
+      <section id="tab-drift" class="tab-content">
+        <div class="grid-2">
+          <div class="card">
+            <h3>⏱️ Closure Time Trend by District Office</h3>
+            <div class="chart-container" id="chart-district-drift"></div>
+          </div>
+          <div class="card">
+            <h3>📂 Closure Time by Case Category</h3>
+            <div class="chart-container" id="chart-category-drift"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: OPERATIONAL QUESTIONS -->
+      <section id="tab-questions" class="tab-content">
+        <div class="questions-container" id="questions-cards">
+          <!-- Dynamically filled -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1821 @@
+ticket_ref,district_branch,open_timestamp,completion_date,ticket_state,issue_class,severity_tier,processing_time_hrs
+CASE-10001,DISTRICT NORTH,2022-04-03,2022-04-10,CLOSED,Infrastructure Repairs,Medium,168
+CASE-10002,District North,2022-04-22,2022-04-25,CLOSED,Billing Query,Medium,72
+CASE-10004,District North,2021-03-30,2023-09-13 00:00:00,RESOLVED,Infrastructure Repairs,High,1761
+CASE-10005,District East,2021-05-23,2021-05-27,CLOSED,Infrastructure Repairs,Medium,96
+CASE-10006,District South,2021-11-30,2023-09-21 00:00:00,RESOLVED,Regulatory Compliance,High,1732
+CASE-10007,District North,2023-08-05,2023-08-20,CLOSED,Technical Support,Medium,360
+CASE-10008,District South,2021-03-07,03/20/2021,CLOSED,Billing Query,Medium,312
+CASE-10009,District East,2022-06-27,2022-07-04,CLOSED,Regulatory Compliance,Medium,168
+CASE-10011,District South,2023-02-21,2023-03-10,CLOSED,Billing Query,Critical,408
+CASE-10012,District North,28-11-2022,12/04/2022,CLOSED,Account Access,High,144
+CASE-10013,District East,2022-09-04,2023-08-19 00:00:00,RESOLVED,Account Access,Low,1974
+CASE-10014,District North,2022-09-22,2022-09-17,CLOSED,Billing Query,High,-120
+CASE-10015,District North,2021-09-20,10/08/2021,CLOSED,Billing Query,Medium,432
+CASE-10017,South Dist,2024-04-20,,IN_PROGRESS,Account Access,Medium,
+CASE-10018,District North,2023-11-19,2023-11-29,CLOSED,Infrastructure Repairs,Low,240
+CASE-10020,District North,2023-04-05,04/18/2023,CLOSED,Billing Query,Low,312
+CASE-10022,District North,2023-04-13,2023-05-01,CLOSED,Technical Support,Medium,432
+CASE-10023,District South,2022-08-08,2023-08-25 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1615
+CASE-10025,District South,2024-05-03,2024-05-08,CLOSED,Technical Support,Low,120
+CASE-10026,District South,2024-04-10,2024-04-23,CLOSED,Billing Query,Critical,312
+CASE-10027,District South,2022-10-10,,IN_PROGRESS,Infrastructure Repairs,Critical,
+CASE-10028,District North,2022-12-16,2022-12-21,CLOSED,Infrastructure Repairs,Medium,120
+CASE-10029,District East,2024-02-10,02/22/2024,CLOSED,Account Access,Low,288
+CASE-10030,District East,2022-07-12,2022-07-24,CLOSED,Account Access,Medium,288
+CASE-10031,District East,2023-05-18,2023-08-10 00:00:00,RESOLVED,Billing Query,Low,1143
+CASE-10032,District South,2024-02-23,2024-03-29,CLOSED,Regulatory Compliance,Critical,840
+CASE-10033,District South,2023-05-31,2023-08-12 00:00:00,RESOLVED,Account Access,Medium,1067
+CASE-10034,District North,2022-12-26,2023-01-11,CLOSED,Technical Support,Low,384
+CASE-10035,District South,2021-02-20,2021-02-28,CLOSED,Technical Support,Critical,192
+CASE-10036,District South,2021-03-21,2023-09-14 00:00:00,RESOLVED,Billing Query,Critical,1868
+CASE-10037,District East,2022-01-31,2022-02-15,CLOSED,Technical Support,Low,360
+CASE-10038,District East,2021-02-26,2021-03-04,CLOSED,Account Access,High,144
+CASE-10039,DISTRICT EAST,2022-12-09,2022-12-22,CLOSED,Account Access,Critical,312
+CASE-10040,District South,2023-01-16,2023-02-01,CLOSED,Billing Query,Medium,
+CASE-10041,District East,2023-11-05,2023-11-17,CLOSED,Billing Query,High,288
+CASE-10042,District South,14-06-2024,2024-08-24,CLOSED,Regulatory Compliance,Medium,1704
+CASE-10043,District East,2023-08-11,2023-09-20 00:00:00,RESOLVED,Account Access,High,1432
+CASE-10044,District South,2021-07-11,2021-07-21,CLOSED,Account Access,High,240
+CASE-10045,DISTRICT NORTH,2023-07-22,2023-08-07,CLOSED,Regulatory Compliance,Low,384
+CASE-10047,District North,2021-10-01,2023-09-13 00:00:00,RESOLVED,Billing Query,Critical,1328
+CASE-10049,District East,2022-05-05,2022-05-16,CLOSED,Infrastructure Repairs,Critical,264
+CASE-10050,District East,19-04-2022,2023-09-26 00:00:00,RESOLVED,Technical Support,Medium,1431
+CASE-10054,District North,2021-04-13,2023-08-26 00:00:00,RESOLVED,Regulatory Compliance,Medium,1411
+CASE-10056,District East,2022-05-22,2022-05-31,CLOSED,Billing Query,Low,216
+CASE-10058,District North,2024-03-31,2024-04-03,CLOSED,Infrastructure Repairs,Low,72
+CASE-10060,District North,2023-11-03,2023-09-28 00:00:00,RESOLVED,Infrastructure Repairs,Low,1815
+CASE-10063,District South,2021-02-28,03/18/2021,CLOSED,Regulatory Compliance,High,432
+CASE-10064,District East,2023-11-25,2024-01-11,CLOSED,Infrastructure Repairs,Low,1128
+CASE-10065,District South,2021-02-05,2021-02-10,CLOSED,Regulatory Compliance,Critical,120
+CASE-10066,District East,2022-12-22,2023-01-08,CLOSED,Regulatory Compliance,High,408
+CASE-10067,District South,2022-03-20,2022-04-07,CLOSED,Technical Support,Medium,432
+CASE-10068,District East,2023-01-10,2023-08-18 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1838
+CASE-10069,District North,2021-07-30,2021-08-02,CLOSED,Technical Support,Critical,72
+CASE-10070,District South,2021-05-14,2021-05-29,CLOSED,Regulatory Compliance,Low,360
+CASE-10071,District South,2022-05-24,2022-05-30,CLOSED,Infrastructure Repairs,Low,144
+CASE-10072,District South,2024-04-20,2024-06-21,CLOSED,Regulatory Compliance,High,1488
+CASE-10073,District North,2021-06-16,2021-06-24,CLOSED,Technical Support,High,192
+CASE-10075,District South,2023-05-21,2023-05-27,CLOSED,Account Access,Medium,144
+CASE-10076,District South,2023-06-19,2023-06-25,CLOSED,Infrastructure Repairs,High,144
+CASE-10077,District East,2023-06-04,06/17/2023,CLOSED,Billing Query,Low,312
+CASE-10078,District North,2021-12-25,2022-01-12,CLOSED,Infrastructure Repairs,Low,432
+CASE-10080,District East,2023-07-21,2023-09-01 00:00:00,RESOLVED,Regulatory Compliance,Low,1411
+CASE-10083,District South,2021-07-10,2023-08-15 00:00:00,RESOLVED,Billing Query,Critical,1034
+CASE-10084,District North,2023-05-01,2023-05-19,CLOSED,Infrastructure Repairs,High,432
+CASE-10086,District North,2021-11-01,2021-11-18,CLOSED,Account Access,Critical,408
+CASE-10089,District North,2021-02-01,2021-02-08,CLOSED,Account Access,Critical,168
+CASE-10091,District East,2024-06-18,2024-07-27,CLOSED,Regulatory Compliance,Low,936
+CASE-10092,District South,28-06-2023,2023-07-06,CLOSED,Billing Query,Low,192
+CASE-10093,District North,2023-12-24,2023-09-18 00:00:00,RESOLVED,Technical Support,Medium,1846
+CASE-10094,District North,2024-04-09,2024-04-16,CLOSED,Technical Support,Critical,168
+CASE-10095,District North,2021-06-01,2023-09-07 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1991
+CASE-10097,District East,2021-01-17,2021-01-21,CLOSED,Regulatory Compliance,High,96
+CASE-10098,District East,2022-01-25,2023-09-14 00:00:00,RESOLVED,Infrastructure Repairs,Medium,2157
+CASE-10099,District South,22-06-2023,2023-06-26,CLOSED,Billing Query,High,96
+CASE-10100,District East,2024-01-10,2024-01-24,CLOSED,Technical Support,Medium,336
+CASE-10101,District East,2021-08-24,2023-09-06 00:00:00,RESOLVED,Infrastructure Repairs,High,1436
+CASE-10103,District East,2022-04-24,,IN_PROGRESS,Infrastructure Repairs,Low,
+CASE-10104,District East,11-09-2022,09/27/2022,CLOSED,Billing Query,Critical,384
+CASE-10107,District South,2023-01-23,2023-02-06,CLOSED,Infrastructure Repairs,Low,
+CASE-10108,District North,2024-05-07,2024-05-02,CLOSED,Billing Query,Medium,-120
+CASE-10109,District South,2024-04-15,2024-04-24,CLOSED,Account Access,Medium,216
+CASE-10110,District North,24-12-2021,2023-09-10 00:00:00,RESOLVED,Technical Support,High,1834
+CASE-10111,South Dist,2021-09-17,2021-10-03,CLOSED,Infrastructure Repairs,Low,384
+CASE-10112,District East,2024-06-13,2024-06-17,CLOSED,Account Access,Medium,96
+CASE-10113,District East,2023-04-03,2023-04-19,CLOSED,Billing Query,Critical,384
+CASE-10114,District North,2021-09-16,2021-09-27,CLOSED,Technical Support,Low,264
+CASE-10116,District South,2023-07-18,09/16/2023,CLOSED,Regulatory Compliance,High,1440
+CASE-10117,District East,2021-07-06,2023-09-12 00:00:00,RESOLVED,Regulatory Compliance,Low,2071
+CASE-10118,District South,2021-09-08,2021-09-24,CLOSED,Account Access,High,384
+CASE-10119,District North,2024-03-29,2023-08-25 00:00:00,RESOLVED,Infrastructure Repairs,Low,1845
+CASE-10120,District East,2023-05-29,2023-06-01,CLOSED,Infrastructure Repairs,Medium,72
+CASE-10121,District North,2022-12-20,12/23/2022,CLOSED,Infrastructure Repairs,High,72
+CASE-10122,District North,2023-12-23,2024-01-01,CLOSED,Billing Query,Low,216
+CASE-10123,District East,2021-04-18,2023-09-25 00:00:00,RESOLVED,Account Access,Low,1772
+CASE-10124,District East,2023-04-29,2023-05-10,CLOSED,Account Access,Critical,264
+CASE-10125,District North,04-04-2021,2021-04-14,CLOSED,Regulatory Compliance,High,240
+CASE-10126,District East,2022-11-03,2023-09-04 00:00:00,RESOLVED,Infrastructure Repairs,High,1312
+CASE-10127,District South,28-05-2021,06/12/2021,CLOSED,Technical Support,High,360
+CASE-10128,District North,2023-05-06,2023-09-06 00:00:00,RESOLVED,Account Access,Critical,1850
+CASE-10130,District East,2023-11-12,11/18/2023,CLOSED,Technical Support,Low,144
+CASE-10131,District East,2021-07-30,08/06/2021,CLOSED,Technical Support,Medium,168
+CASE-10132,District North,2024-02-29,2024-03-17,CLOSED,Regulatory Compliance,Critical,408
+CASE-10133,District East,2021-05-20,2021-06-07,CLOSED,Technical Support,Critical,432
+CASE-10134,District North,2021-03-19,2021-03-23,CLOSED,Regulatory Compliance,Critical,96
+CASE-10135,District North,2023-07-11,2023-07-20,CLOSED,Regulatory Compliance,Low,216
+CASE-10136,District North,2023-10-31,,IN_PROGRESS,Infrastructure Repairs,Low,
+CASE-10138,District East,2022-06-01,2022-06-08,CLOSED,Regulatory Compliance,High,168
+CASE-10139,District East,2024-05-03,2024-06-12,CLOSED,Regulatory Compliance,Medium,960
+CASE-10140,District South,2023-05-18,,IN_PROGRESS,Account Access,Low,
+CASE-10141,District South,2021-10-09,2023-09-20 00:00:00,RESOLVED,Technical Support,Medium,2061
+CASE-10142,District North,2022-11-21,11/28/2022,CLOSED,Account Access,Low,168
+CASE-10143,District South,2023-06-29,2023-08-28 00:00:00,RESOLVED,Infrastructure Repairs,Medium,2149
+CASE-10144,District South,2023-01-24,2023-02-10,CLOSED,Regulatory Compliance,Medium,408
+CASE-10146,District North,2021-06-21,2021-06-29,CLOSED,Billing Query,High,192
+CASE-10148,District South,2022-10-15,2022-10-21,CLOSED,Technical Support,Low,144
+CASE-10149,DISTRICT SOUTH,19-08-2023,2023-08-30 00:00:00,RESOLVED,Regulatory Compliance,Medium,1659
+CASE-10150,District South,2021-08-16,08/28/2021,CLOSED,Account Access,Critical,288
+CASE-10152,District East,2021-05-19,2021-05-22,CLOSED,Billing Query,High,72
+CASE-10153,East Dist,2022-05-09,2023-08-30 00:00:00,RESOLVED,Billing Query,High,1975
+CASE-10154,District North,2023-09-08,09/16/2023,CLOSED,Technical Support,Critical,192
+CASE-10155,DISTRICT WEST,2022-02-13,2023-08-22 00:00:00,RESOLVED,Technical Support,Low,2100
+CASE-10157,District East,2022-11-26,2022-12-04,CLOSED,Regulatory Compliance,Critical,192
+CASE-10158,District East,18-05-2024,2024-05-26,CLOSED,Billing Query,Critical,192
+CASE-10159,District East,2023-06-29,2023-08-11 00:00:00,RESOLVED,Regulatory Compliance,Medium,1108
+CASE-10161,District North,2021-09-16,2021-09-21,CLOSED,Regulatory Compliance,Low,120
+CASE-10162,District North,2023-06-29,2023-07-04,CLOSED,Infrastructure Repairs,High,120
+CASE-10163,District East,2023-11-27,12/12/2023,CLOSED,Technical Support,Critical,360
+CASE-10166,District South,2021-10-12,10/22/2021,CLOSED,Billing Query,Medium,240
+CASE-10167,District East,2021-05-15,2023-09-28 00:00:00,RESOLVED,Technical Support,Low,1753
+CASE-10169,District South,2021-09-12,09/19/2021,CLOSED,Account Access,Low,168
+CASE-10170,District South,2022-05-29,2022-06-07,CLOSED,Infrastructure Repairs,Low,216
+CASE-10171,District East,2021-12-17,2023-08-14 00:00:00,RESOLVED,Technical Support,Medium,1244
+CASE-10172,District North,2022-03-08,03/24/2022,CLOSED,Account Access,High,384
+CASE-10173,District East,02-09-2022,2022-09-19,CLOSED,Technical Support,Critical,
+CASE-10175,District South,2022-05-11,2022-05-28,CLOSED,Billing Query,High,408
+CASE-10176,District North,2022-05-24,2022-06-01,CLOSED,Account Access,Critical,192
+CASE-10177,District South,2023-10-19,10/31/2023,CLOSED,Account Access,Critical,288
+CASE-10181,District North,2024-02-17,03/02/2024,CLOSED,Infrastructure Repairs,High,336
+CASE-10182,DISTRICT NORTH,2023-08-29,2023-09-15,CLOSED,Technical Support,High,408
+CASE-10183,District East,2023-11-05,2024-01-11,CLOSED,Infrastructure Repairs,High,1608
+CASE-10184,District North,2021-02-24,2021-03-14,CLOSED,Regulatory Compliance,High,432
+CASE-10185,District South,2021-10-30,,IN_PROGRESS,Technical Support,Critical,
+CASE-10186,District North,2023-04-26,2023-05-05,CLOSED,Regulatory Compliance,Medium,216
+CASE-10187,District North,2023-09-07,2023-09-20 00:00:00,RESOLVED,Account Access,High,1699
+CASE-10188,District East,2022-01-29,2022-02-08,CLOSED,Infrastructure Repairs,Critical,240
+CASE-10189,District East,2023-09-10,2023-09-17 00:00:00,RESOLVED,Regulatory Compliance,High,1336
+CASE-10190,District East,2022-12-08,2022-12-15,CLOSED,Regulatory Compliance,Critical,168
+CASE-10191,District East,2022-02-18,2022-03-01,CLOSED,Regulatory Compliance,Medium,264
+CASE-10192,District South,2022-04-22,2022-04-26,CLOSED,Account Access,Medium,96
+CASE-10193,DISTRICT SOUTH,2023-04-14,05/02/2023,CLOSED,Account Access,Medium,432
+CASE-10194,District East,2024-01-01,01/05/2024,CLOSED,Billing Query,Medium,96
+CASE-10195,District South,2022-01-17,01/29/2022,CLOSED,Regulatory Compliance,Critical,288
+CASE-10196,District North,2021-10-02,2021-10-19,CLOSED,Regulatory Compliance,Critical,408
+CASE-10199,District South,2024-04-07,,IN_PROGRESS,Infrastructure Repairs,High,
+CASE-10200,District South,2023-04-11,2023-04-23,CLOSED,Infrastructure Repairs,Medium,288
+CASE-10201,District East,2021-11-10,2021-11-27,CLOSED,Technical Support,Critical,408
+CASE-10203,District North,2024-03-18,2024-03-25,CLOSED,Account Access,Medium,168
+CASE-10204,District South,2021-04-24,2021-05-11,CLOSED,Account Access,Critical,408
+CASE-10206,District East,2023-08-25,08/29/2023,CLOSED,Billing Query,Low,96
+CASE-10208,District East,2022-04-02,2023-08-16 00:00:00,RESOLVED,Regulatory Compliance,Medium,1267
+CASE-10210,DISTRICT NORTH,2022-05-08,2022-05-17,CLOSED,Regulatory Compliance,Low,
+CASE-10212,District North,2024-03-28,2023-09-20 00:00:00,RESOLVED,Technical Support,High,1998
+CASE-10213,District South,2023-05-25,2023-05-20,CLOSED,Account Access,Medium,-120
+CASE-10215,District South,2024-02-26,2024-04-27,CLOSED,Regulatory Compliance,Low,1464
+CASE-10216,District South,30-01-2023,2023-02-04,CLOSED,Billing Query,Critical,120
+CASE-10218,District North,2022-05-12,2023-09-27 00:00:00,RESOLVED,Billing Query,Critical,1007
+CASE-10219,District East,20-06-2022,2022-07-04,CLOSED,Infrastructure Repairs,High,336
+CASE-10221,DISTRICT SOUTH,2022-08-28,2022-09-04,CLOSED,Account Access,Critical,168
+CASE-10222,District South,2023-09-28,2023-12-03,CLOSED,Infrastructure Repairs,High,1584
+CASE-10223,District South,2023-12-10,12/14/2023,CLOSED,Account Access,Low,96
+CASE-10224,District North,06-11-2021,2023-08-22 00:00:00,RESOLVED,Technical Support,Low,1795
+CASE-10226,District North,2021-08-08,2021-08-14,CLOSED,Regulatory Compliance,Medium,144
+CASE-10227,District East,2023-02-04,2023-02-19,CLOSED,Regulatory Compliance,Low,360
+CASE-10228,District East,2023-04-11,2023-04-26,CLOSED,Billing Query,Low,360
+CASE-10229,District South,2023-12-18,2023-08-20 00:00:00,RESOLVED,Infrastructure Repairs,Low,1045
+CASE-10231,District South,2022-09-05,2023-09-10 00:00:00,RESOLVED,Regulatory Compliance,Low,1360
+CASE-10232,District East,2021-04-20,2023-08-18 00:00:00,RESOLVED,Billing Query,High,1495
+CASE-10237,East Dist,2021-06-23,07/03/2021,CLOSED,Regulatory Compliance,Critical,240
+CASE-10238,District South,2021-12-09,2021-12-25,CLOSED,Technical Support,Low,384
+CASE-10239,District East,2023-07-27,09/06/2023,CLOSED,Regulatory Compliance,Medium,984
+CASE-10242,District East,2024-02-01,2024-02-04,CLOSED,Account Access,Medium,72
+CASE-10246,District North,2023-06-01,,IN_PROGRESS,Regulatory Compliance,High,
+CASE-10247,District South,2022-12-08,2022-12-11,CLOSED,Account Access,Medium,72
+CASE-10248,District North,2022-10-01,2022-10-14,CLOSED,Technical Support,High,312
+CASE-10250,District North,2023-11-23,2023-09-29 00:00:00,RESOLVED,Technical Support,Medium,1550
+CASE-10252,District South,26-02-2022,2022-03-09,CLOSED,Billing Query,Medium,264
+CASE-10253,District North,2022-02-08,2022-02-25,CLOSED,Infrastructure Repairs,High,408
+CASE-10254,District East,2022-12-14,2022-12-28,CLOSED,Account Access,Low,336
+CASE-10255,District East,2021-08-30,09/09/2021,CLOSED,Technical Support,High,240
+CASE-10257,District South,2022-10-07,2022-10-24,CLOSED,Technical Support,Medium,408
+CASE-10259,District North,2021-03-08,2021-03-19,CLOSED,Technical Support,High,264
+CASE-10263,District South,2023-12-27,01/07/2024,CLOSED,Billing Query,High,264
+CASE-10264,District East,2021-10-05,2021-10-21,CLOSED,Account Access,Low,384
+CASE-10265,District South,2022-05-22,2022-06-06,CLOSED,Technical Support,High,360
+CASE-10268,District South,2024-01-26,2024-04-06,CLOSED,Infrastructure Repairs,High,1704
+CASE-10269,DISTRICT NORTH,2021-09-12,09/20/2021,CLOSED,Regulatory Compliance,Low,192
+CASE-10270,District South,2022-07-16,2022-07-21,CLOSED,Infrastructure Repairs,Medium,120
+CASE-10271,District South,2021-07-06,,IN_PROGRESS,Technical Support,Critical,
+CASE-10272,District South,2021-01-17,2021-01-30,CLOSED,Regulatory Compliance,Low,312
+CASE-10273,District South,2021-07-31,2023-09-03 00:00:00,RESOLVED,Billing Query,Low,2071
+CASE-10274,District South,2024-06-03,2024-06-11,CLOSED,Billing Query,Low,192
+CASE-10275,District South,2021-06-27,07/03/2021,CLOSED,Regulatory Compliance,Medium,144
+CASE-10276,District East,2022-07-22,2022-07-27,CLOSED,Technical Support,Medium,120
+CASE-10277,District East,2023-11-27,2024-02-08,CLOSED,Infrastructure Repairs,Medium,1752
+CASE-10278,District North,02-03-2023,2023-03-08,CLOSED,Technical Support,Critical,144
+CASE-10279,District North,2024-03-10,2023-08-31 00:00:00,RESOLVED,Technical Support,Critical,1094
+CASE-10280,DISTRICT NORTH,21-06-2022,,IN_PROGRESS,Billing Query,Low,
+CASE-10282,District East,2024-01-04,2024-01-17,CLOSED,Technical Support,Medium,312
+CASE-10283,District North,2022-05-16,05/21/2022,CLOSED,Technical Support,Low,120
+CASE-10284,District North,2021-01-26,02/02/2021,CLOSED,Technical Support,Low,168
+CASE-10285,District East,02-03-2021,2021-03-15,CLOSED,Infrastructure Repairs,Low,312
+CASE-10286,District North,2024-03-06,2024-03-14,CLOSED,Billing Query,Critical,192
+CASE-10287,District North,2022-05-16,2022-05-20,CLOSED,Billing Query,Low,96
+CASE-10288,District North,2022-10-22,2022-11-01,CLOSED,Regulatory Compliance,Medium,240
+CASE-10289,District North,2022-04-03,04/07/2022,CLOSED,Billing Query,Medium,96
+CASE-10290,District East,2021-01-17,2021-01-31,CLOSED,Billing Query,Critical,336
+CASE-10291,District South,25-01-2024,2024-03-15,CLOSED,Regulatory Compliance,Medium,1200
+CASE-10292,District East,2021-01-03,2021-01-18,CLOSED,Billing Query,High,360
+CASE-10293,District South,2021-07-10,2021-07-14,CLOSED,Technical Support,High,96
+CASE-10294,District East,2023-11-02,2023-11-09,CLOSED,Account Access,Low,168
+CASE-10295,District North,2022-06-19,2022-07-02,CLOSED,Technical Support,High,312
+CASE-10296,District East,2021-10-06,10/12/2021,CLOSED,Billing Query,Medium,144
+CASE-10298,District East,2022-11-03,2022-11-10,CLOSED,Billing Query,Medium,168
+CASE-10299,District North,09-04-2023,2023-04-26,CLOSED,Technical Support,Low,408
+CASE-10300,District North,2022-04-01,2022-04-08,CLOSED,Billing Query,Low,168
+CASE-10301,District North,2021-05-13,2021-05-22,CLOSED,Billing Query,Low,216
+CASE-10302,District East,21-03-2024,2024-04-06,CLOSED,Billing Query,Medium,384
+CASE-10304,District South,2021-05-05,2023-09-04 00:00:00,RESOLVED,Account Access,Critical,1573
+CASE-10305,District South,2023-01-06,2023-01-24,CLOSED,Billing Query,Critical,432
+CASE-10306,District East,2021-03-02,2023-08-11 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1903
+CASE-10307,District East,2022-05-23,2022-06-02,CLOSED,Technical Support,Low,240
+CASE-10308,District North,2022-12-28,2023-01-05,CLOSED,Account Access,Critical,192
+CASE-10309,East Dist,2024-02-28,2023-09-11 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1555
+CASE-10310,District East,2024-05-17,2023-09-28 00:00:00,RESOLVED,Billing Query,Medium,1796
+CASE-10311,District East,2021-12-30,2021-12-25,CLOSED,Technical Support,High,-120
+CASE-10312,District South,2023-02-05,2023-02-20,CLOSED,Infrastructure Repairs,Low,360
+CASE-10313,District South,2021-12-23,2023-09-20 00:00:00,RESOLVED,Regulatory Compliance,High,1475
+CASE-10314,District East,2024-03-19,2024-04-03,CLOSED,Technical Support,Low,360
+CASE-10315,District South,2024-03-04,03/10/2024,CLOSED,Account Access,Medium,144
+CASE-10316,District South,04-07-2023,2023-07-07,CLOSED,Billing Query,High,72
+CASE-10317,District East,2023-06-17,2023-07-03,CLOSED,Billing Query,Critical,384
+CASE-10319,DISTRICT EAST,2021-06-01,2021-06-14,CLOSED,Infrastructure Repairs,Low,312
+CASE-10320,District North,03-06-2023,2023-06-11,CLOSED,Regulatory Compliance,Low,192
+CASE-10321,District East,2022-07-31,2023-08-11 00:00:00,RESOLVED,Account Access,High,1585
+CASE-10323,District East,26-03-2023,2023-04-13,CLOSED,Billing Query,High,432
+CASE-10325,District East,2022-12-06,2023-09-25 00:00:00,RESOLVED,Billing Query,Low,1025
+CASE-10327,District North,2021-09-04,2021-09-21,CLOSED,Account Access,Medium,408
+CASE-10328,District South,2021-10-30,2021-11-10,CLOSED,Regulatory Compliance,Medium,264
+CASE-10329,District North,2023-12-01,12/18/2023,CLOSED,Infrastructure Repairs,High,408
+CASE-10332,DISTRICT WEST,11-04-2021,2023-08-10 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1064
+CASE-10333,District East,2021-10-03,2021-10-15,CLOSED,Billing Query,Medium,288
+CASE-10334,District East,2023-06-24,2023-07-03,CLOSED,Billing Query,Medium,216
+CASE-10335,District East,2022-09-30,2022-10-15,CLOSED,Technical Support,Low,360
+CASE-10336,District North,2022-05-26,2022-05-30,CLOSED,Technical Support,Low,96
+CASE-10337,District East,2021-03-04,2021-03-14,CLOSED,Regulatory Compliance,Low,240
+CASE-10339,District South,2023-04-19,2023-04-22,CLOSED,Technical Support,High,72
+CASE-10341,District East,2022-06-01,2022-06-10,CLOSED,Infrastructure Repairs,Critical,216
+CASE-10343,District East,2021-11-04,2021-11-14,CLOSED,Infrastructure Repairs,Medium,240
+CASE-10345,District South,2023-01-05,2023-01-17,CLOSED,Account Access,Critical,288
+CASE-10346,District South,2022-11-19,2022-11-24,CLOSED,Infrastructure Repairs,Medium,120
+CASE-10348,District North,2023-12-22,2023-09-16 00:00:00,RESOLVED,Billing Query,Critical,1604
+CASE-10349,District South,2022-10-10,2022-10-18,CLOSED,Regulatory Compliance,Medium,192
+CASE-10350,District South,2022-03-05,03/13/2022,CLOSED,Regulatory Compliance,High,192
+CASE-10351,District North,2023-05-29,06/16/2023,CLOSED,Regulatory Compliance,Critical,432
+CASE-10352,District East,2021-02-06,2021-02-09,CLOSED,Account Access,Medium,72
+CASE-10353,District East,2021-12-09,2021-12-14,CLOSED,Account Access,High,120
+CASE-10354,District East,2023-10-01,2023-08-11 00:00:00,RESOLVED,Technical Support,High,1089
+CASE-10355,DISTRICT WEST,2022-03-09,03/12/2022,CLOSED,Technical Support,Medium,72
+CASE-10356,District North,01-05-2024,2024-05-05,CLOSED,Account Access,Low,96
+CASE-10357,District North,30-08-2023,2023-09-06,CLOSED,Account Access,High,168
+CASE-10359,District North,2023-01-04,2023-08-12 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1231
+CASE-10360,District South,2021-01-27,2021-02-01,CLOSED,Technical Support,Low,120
+CASE-10361,District South,2022-06-09,2022-06-19,CLOSED,Billing Query,Low,240
+CASE-10362,District North,2023-01-08,01/21/2023,CLOSED,Billing Query,High,312
+CASE-10363,DISTRICT NORTH,2022-11-05,2022-11-19,CLOSED,Technical Support,Medium,336
+CASE-10364,District North,2023-03-31,2023-04-17,CLOSED,Billing Query,Critical,408
+CASE-10367,District North,2022-11-24,2022-11-30,CLOSED,Billing Query,Medium,144
+CASE-10369,District South,2022-07-24,2023-08-23 00:00:00,RESOLVED,Technical Support,High,1663
+CASE-10370,District South,2021-06-30,2023-08-14 00:00:00,RESOLVED,Account Access,Critical,1245
+CASE-10371,District North,2021-07-06,2021-07-18,CLOSED,Account Access,Low,288
+CASE-10373,District East,2022-12-01,2022-12-15,CLOSED,Technical Support,Low,336
+CASE-10374,District East,2021-10-15,2021-10-31,CLOSED,Technical Support,Critical,384
+CASE-10376,District North,2023-10-19,10/22/2023,CLOSED,Account Access,Medium,72
+CASE-10380,District South,2021-12-31,2022-01-13,CLOSED,Infrastructure Repairs,Medium,312
+CASE-10382,District North,2022-05-29,2022-06-05,CLOSED,Technical Support,High,168
+CASE-10383,District North,2024-02-24,2024-03-10,CLOSED,Account Access,Medium,360
+CASE-10384,District East,2023-05-04,05/17/2023,CLOSED,Regulatory Compliance,Critical,312
+CASE-10385,District South,2023-01-24,2023-02-02,CLOSED,Regulatory Compliance,Medium,216
+CASE-10386,District South,2023-02-12,2023-02-16,CLOSED,Technical Support,Low,96
+CASE-10387,DISTRICT EAST,2021-03-23,2023-09-25 00:00:00,RESOLVED,Regulatory Compliance,Medium,1165
+CASE-10388,District East,2022-10-13,2023-08-25 00:00:00,RESOLVED,Infrastructure Repairs,Low,1682
+CASE-10389,District South,2022-03-30,2022-04-08,CLOSED,Billing Query,High,216
+CASE-10391,District South,21-08-2021,2021-09-05,CLOSED,Infrastructure Repairs,Critical,360
+CASE-10392,District East,31-08-2022,09/09/2022,CLOSED,Regulatory Compliance,Low,216
+CASE-10393,District North,2021-08-01,2021-08-10,CLOSED,Technical Support,Critical,216
+CASE-10395,District South,2022-06-14,2023-09-08 00:00:00,RESOLVED,Account Access,Medium,1501
+CASE-10396,District North,2024-04-14,2023-09-06 00:00:00,RESOLVED,Billing Query,Low,1738
+CASE-10397,District North,31-07-2022,2022-08-17,CLOSED,Account Access,Low,408
+CASE-10398,District South,2021-10-23,2021-11-04,CLOSED,Regulatory Compliance,High,288
+CASE-10399,East Dist,2021-09-10,,IN_PROGRESS,Account Access,Medium,
+CASE-10400,District North,2023-04-26,2023-05-03,CLOSED,Infrastructure Repairs,Medium,168
+CASE-10401,District South,2024-01-30,02/16/2024,CLOSED,Account Access,Low,408
+CASE-10402,District East,2023-01-02,2023-01-09,CLOSED,Regulatory Compliance,High,168
+CASE-10403,District North,2024-06-16,06/28/2024,CLOSED,Regulatory Compliance,High,288
+CASE-10404,District East,2022-03-30,2022-04-15,CLOSED,Infrastructure Repairs,Medium,384
+CASE-10405,District East,25-09-2023,2023-12-04,CLOSED,Infrastructure Repairs,High,1680
+CASE-10406,District East,2022-06-24,2022-06-29,CLOSED,Account Access,Medium,120
+CASE-10407,District North,2021-03-17,2021-03-28,CLOSED,Account Access,Medium,264
+CASE-10408,District South,2021-10-02,2023-09-19 00:00:00,RESOLVED,Account Access,High,1843
+CASE-10409,District North,2023-11-19,11/26/2023,CLOSED,Account Access,Medium,168
+CASE-10410,District South,2022-03-25,2022-04-12,CLOSED,Infrastructure Repairs,Low,432
+CASE-10411,District South,2023-07-21,,IN_PROGRESS,Regulatory Compliance,Critical,
+CASE-10412,District North,2024-03-31,2024-04-08,CLOSED,Infrastructure Repairs,High,192
+CASE-10413,District North,2022-12-24,2023-01-07,CLOSED,Technical Support,Critical,336
+CASE-10414,District South,2022-03-10,2022-03-17,CLOSED,Account Access,High,168
+CASE-10415,District North,2023-09-14,2023-09-21 00:00:00,RESOLVED,Infrastructure Repairs,Low,1583
+CASE-10416,DISTRICT WEST,2024-03-20,2024-03-28,CLOSED,Billing Query,Medium,192
+CASE-10417,District South,2024-05-12,2024-05-15,CLOSED,Technical Support,Critical,72
+CASE-10418,District North,2021-12-16,2021-12-26,CLOSED,Regulatory Compliance,Critical,240
+CASE-10419,District South,2023-07-18,2023-09-08 00:00:00,RESOLVED,Technical Support,High,1024
+CASE-10420,District South,2024-05-25,2024-07-05,CLOSED,Regulatory Compliance,Medium,984
+CASE-10421,District North,2023-06-03,06/19/2023,CLOSED,Account Access,Low,384
+CASE-10422,District South,2024-04-21,07/01/2024,CLOSED,Regulatory Compliance,High,1704
+CASE-10423,District South,2022-06-12,,IN_PROGRESS,Account Access,Critical,
+CASE-10424,District North,2022-02-25,2023-09-08 00:00:00,RESOLVED,Billing Query,Critical,1369
+CASE-10425,District East,2024-06-07,2023-08-26 00:00:00,RESOLVED,Account Access,High,1749
+CASE-10427,District North,2022-03-16,2023-08-18 00:00:00,RESOLVED,Technical Support,Low,1137
+CASE-10428,District North,25-10-2021,2021-11-12,CLOSED,Billing Query,Low,432
+CASE-10429,District South,11-06-2024,2024-08-18,CLOSED,Regulatory Compliance,Critical,1632
+CASE-10430,District South,2022-02-03,2022-02-07,CLOSED,Technical Support,High,96
+CASE-10431,District South,2021-06-27,2021-07-08,CLOSED,Billing Query,Medium,264
+CASE-10432,District South,2024-01-31,2024-02-12,CLOSED,Billing Query,Low,288
+CASE-10433,District East,2023-07-21,2023-08-05,CLOSED,Account Access,Medium,360
+CASE-10434,District North,2023-11-18,2023-09-06 00:00:00,RESOLVED,Infrastructure Repairs,Low,1487
+CASE-10436,District East,09-10-2022,2022-10-25,CLOSED,Technical Support,Medium,384
+CASE-10437,District East,2024-02-10,2023-09-06 00:00:00,RESOLVED,Infrastructure Repairs,Low,1018
+CASE-10438,District East,2022-02-13,2022-02-23,CLOSED,Technical Support,Critical,240
+CASE-10439,District South,2021-08-07,2021-08-13,CLOSED,Infrastructure Repairs,Medium,144
+CASE-10440,District North,2023-01-31,2023-02-13,CLOSED,Billing Query,Critical,312
+CASE-10441,District East,2023-03-26,04/05/2023,CLOSED,Account Access,High,240
+CASE-10443,East Dist,2024-04-04,2024-04-10,CLOSED,Technical Support,Critical,144
+CASE-10444,District East,2023-01-20,2023-09-16 00:00:00,RESOLVED,Account Access,High,1081
+CASE-10445,District East,2024-03-16,2024-04-28,CLOSED,Regulatory Compliance,Medium,1032
+CASE-10446,District East,2021-10-26,2023-09-17 00:00:00,RESOLVED,Regulatory Compliance,Medium,1843
+CASE-10447,District South,24-09-2023,2023-09-29 00:00:00,RESOLVED,Account Access,High,1441
+CASE-10448,District North,2021-07-17,2021-08-03,CLOSED,Infrastructure Repairs,Critical,408
+CASE-10449,District East,2024-03-27,2024-06-06,CLOSED,Infrastructure Repairs,Medium,1704
+CASE-10450,District East,2021-06-10,2021-06-25,CLOSED,Regulatory Compliance,Critical,360
+CASE-10451,District South,2021-05-27,2021-06-01,CLOSED,Regulatory Compliance,Critical,120
+CASE-10452,District East,2023-07-01,2023-08-28,CLOSED,Regulatory Compliance,High,1392
+CASE-10453,South Dist,13-06-2021,2023-08-31 00:00:00,RESOLVED,Technical Support,High,1026
+CASE-10456,District East,2024-01-13,03/05/2024,CLOSED,Regulatory Compliance,Critical,1248
+CASE-10457,District South,2023-12-09,2023-12-21,CLOSED,Account Access,Critical,288
+CASE-10458,District North,2022-09-14,,IN_PROGRESS,Infrastructure Repairs,Medium,
+CASE-10459,District South,2023-09-05,,IN_PROGRESS,Billing Query,Critical,
+CASE-10460,District East,2022-01-22,2022-02-07,CLOSED,Account Access,High,384
+CASE-10463,District South,2022-01-16,2023-09-22 00:00:00,RESOLVED,Account Access,Low,1817
+CASE-10464,District North,2022-12-02,2022-12-18,CLOSED,Regulatory Compliance,Medium,384
+CASE-10466,District South,2021-09-07,2021-09-17,CLOSED,Regulatory Compliance,Low,240
+CASE-10467,District North,2023-08-27,2023-08-21 00:00:00,RESOLVED,Billing Query,Medium,1400
+CASE-10468,District North,2023-09-13,2023-09-25,CLOSED,Billing Query,High,288
+CASE-10469,District South,2021-01-31,2023-09-28 00:00:00,RESOLVED,Regulatory Compliance,High,2047
+CASE-10470,DISTRICT SOUTH,2024-05-06,05/13/2024,CLOSED,Billing Query,Critical,168
+CASE-10471,District North,2022-12-30,2023-01-06,CLOSED,Billing Query,Low,168
+CASE-10472,District South,2022-01-31,2023-09-11 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1664
+CASE-10473,District North,2022-01-24,2022-02-01,CLOSED,Infrastructure Repairs,Critical,192
+CASE-10474,District South,2024-01-15,2023-08-28 00:00:00,RESOLVED,Infrastructure Repairs,High,1271
+CASE-10475,District South,2022-10-19,2023-09-02 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1456
+CASE-10477,District South,2022-01-28,,IN_PROGRESS,Billing Query,Critical,
+CASE-10479,District South,2021-05-05,2021-05-19,CLOSED,Billing Query,Critical,336
+CASE-10480,District East,20-12-2023,2023-12-24,CLOSED,Account Access,High,96
+CASE-10481,District South,2022-01-24,2023-08-21 00:00:00,RESOLVED,Technical Support,Critical,1446
+CASE-10482,District South,2023-07-29,2023-08-26 00:00:00,RESOLVED,Billing Query,High,1231
+CASE-10485,District East,2021-03-12,2021-03-24,CLOSED,Regulatory Compliance,Low,288
+CASE-10486,DISTRICT EAST,2022-10-07,2022-10-10,CLOSED,Technical Support,Medium,72
+CASE-10487,District South,2022-06-27,2022-07-11,CLOSED,Technical Support,Medium,336
+CASE-10488,District East,2022-10-27,2022-11-14,CLOSED,Technical Support,Low,432
+CASE-10489,District North,2021-06-10,2021-06-14,CLOSED,Account Access,Critical,96
+CASE-10491,District South,16-03-2023,2023-09-24 00:00:00,RESOLVED,Technical Support,Low,1638
+CASE-10493,District North,2023-09-12,2023-09-21,CLOSED,Technical Support,Medium,216
+CASE-10494,District South,2024-03-25,2023-08-28 00:00:00,RESOLVED,Regulatory Compliance,High,1489
+CASE-10495,District South,2021-12-13,2023-08-15 00:00:00,RESOLVED,Billing Query,High,2027
+CASE-10496,District South,2023-02-05,2023-02-12,CLOSED,Technical Support,Medium,168
+CASE-10497,District North,2021-01-29,2023-08-29 00:00:00,RESOLVED,Technical Support,High,1469
+CASE-10498,District North,2024-01-25,2024-02-05,CLOSED,Technical Support,Medium,264
+CASE-10499,District North,2022-06-08,2022-06-16,CLOSED,Account Access,Low,
+CASE-10500,District East,2023-03-07,2023-09-29 00:00:00,RESOLVED,Billing Query,Low,1133
+CASE-10501,DISTRICT NORTH,2023-02-19,2023-02-25,CLOSED,Regulatory Compliance,Medium,144
+CASE-10502,District North,2021-03-23,2021-04-02,CLOSED,Regulatory Compliance,Low,240
+CASE-10503,DISTRICT SOUTH,2022-09-12,2022-09-22,CLOSED,Infrastructure Repairs,High,240
+CASE-10504,District North,2022-04-07,2022-04-14,CLOSED,Billing Query,High,168
+CASE-10508,District East,2023-04-28,2023-05-14,CLOSED,Billing Query,High,384
+CASE-10509,District East,2021-02-23,2021-03-06,CLOSED,Technical Support,Medium,264
+CASE-10510,District South,2023-10-26,2024-01-07,CLOSED,Regulatory Compliance,Medium,1752
+CASE-10515,District South,2023-11-24,2023-08-11 00:00:00,RESOLVED,Billing Query,Critical,1795
+CASE-10516,District East,25-11-2023,2023-09-16 00:00:00,RESOLVED,Account Access,Low,1194
+CASE-10517,District North,2023-03-17,04/02/2023,CLOSED,Account Access,Medium,384
+CASE-10518,District South,2021-09-11,2021-09-16,CLOSED,Infrastructure Repairs,Medium,120
+CASE-10520,District East,2021-10-24,11/01/2021,CLOSED,Technical Support,Medium,192
+CASE-10523,District North,11-04-2021,2021-04-19,CLOSED,Account Access,Medium,192
+CASE-10524,District North,2021-06-29,2021-07-03,CLOSED,Infrastructure Repairs,High,96
+CASE-10525,District East,2023-07-22,08/05/2023,CLOSED,Account Access,Medium,336
+CASE-10526,District East,2022-08-23,2023-09-07 00:00:00,RESOLVED,Regulatory Compliance,Low,1397
+CASE-10528,District East,2021-09-23,2021-10-11,CLOSED,Infrastructure Repairs,High,432
+CASE-10529,District South,2021-01-04,,IN_PROGRESS,Infrastructure Repairs,Medium,
+CASE-10530,District North,2023-04-28,2023-05-02,CLOSED,Account Access,Critical,96
+CASE-10531,District North,23-09-2022,2023-09-18 00:00:00,RESOLVED,Infrastructure Repairs,Low,1130
+CASE-10532,District East,2021-12-26,2022-01-04,CLOSED,Account Access,Low,216
+CASE-10534,District North,2022-03-03,2022-03-16,CLOSED,Infrastructure Repairs,Low,312
+CASE-10535,District South,2024-03-15,2024-05-27,CLOSED,Regulatory Compliance,Medium,1752
+CASE-10536,District East,2023-04-28,2023-05-03,CLOSED,Billing Query,High,120
+CASE-10537,District East,18-03-2021,2023-08-16 00:00:00,RESOLVED,Billing Query,High,2086
+CASE-10539,District South,2021-01-09,2023-09-15 00:00:00,RESOLVED,Regulatory Compliance,Low,1114
+CASE-10540,District North,2021-02-16,2021-02-28,CLOSED,Billing Query,High,288
+CASE-10541,District East,2022-07-13,07/20/2022,CLOSED,Regulatory Compliance,Low,168
+CASE-10542,District North,2021-10-17,10/29/2021,CLOSED,Infrastructure Repairs,High,288
+CASE-10543,District East,2021-04-14,04/20/2021,CLOSED,Billing Query,Critical,144
+CASE-10545,District North,2022-04-20,2022-04-30,CLOSED,Regulatory Compliance,Critical,240
+CASE-10546,District East,2023-07-18,,IN_PROGRESS,Infrastructure Repairs,High,
+CASE-10547,District East,2024-05-22,08/01/2024,CLOSED,Infrastructure Repairs,High,1704
+CASE-10548,District North,2023-04-01,2023-04-17,CLOSED,Infrastructure Repairs,Critical,384
+CASE-10550,District North,2024-04-27,05/14/2024,CLOSED,Regulatory Compliance,Low,408
+CASE-10551,District East,2022-11-02,11/20/2022,CLOSED,Billing Query,Critical,432
+CASE-10552,District South,2021-11-02,2021-11-19,CLOSED,Billing Query,Medium,408
+CASE-10553,District South,2023-06-10,2023-06-24,CLOSED,Infrastructure Repairs,High,336
+CASE-10555,District East,2023-06-04,2023-06-19,CLOSED,Billing Query,Medium,360
+CASE-10557,District East,2021-05-27,2021-05-30,CLOSED,Technical Support,Low,72
+CASE-10558,District South,2024-05-22,2024-07-23,CLOSED,Regulatory Compliance,Critical,1488
+CASE-10561,District North,2023-11-25,2023-08-22 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1075
+CASE-10562,District North,09-06-2024,2024-06-13,CLOSED,Account Access,High,96
+CASE-10564,District East,2024-03-30,2024-04-07,CLOSED,Billing Query,Critical,192
+CASE-10565,District North,2022-07-24,2023-08-21 00:00:00,RESOLVED,Account Access,Low,972
+CASE-10566,District North,2023-07-04,2023-09-20 00:00:00,RESOLVED,Account Access,Medium,1732
+CASE-10569,District North,2023-09-03,2023-09-13,CLOSED,Regulatory Compliance,High,240
+CASE-10570,District South,22-02-2023,2023-03-07,CLOSED,Infrastructure Repairs,Critical,312
+CASE-10571,District East,2022-07-08,2022-07-19,CLOSED,Infrastructure Repairs,High,264
+CASE-10573,District North,2021-07-20,2021-07-26,CLOSED,Billing Query,Critical,144
+CASE-10574,East Dist,2024-05-01,2023-08-23 00:00:00,RESOLVED,Billing Query,Low,1594
+CASE-10575,District North,2021-08-16,2021-08-24,CLOSED,Regulatory Compliance,Medium,192
+CASE-10578,District South,2022-03-24,2022-03-30,CLOSED,Account Access,Critical,144
+CASE-10579,District North,17-10-2023,2023-08-30 00:00:00,RESOLVED,Regulatory Compliance,Low,1990
+CASE-10581,North Dist,07-03-2024,2024-03-21,CLOSED,Regulatory Compliance,Low,336
+CASE-10582,District North,31-07-2023,08/12/2023,CLOSED,Infrastructure Repairs,Low,288
+CASE-10584,DISTRICT SOUTH,2023-09-29,2023-09-20 00:00:00,RESOLVED,Billing Query,Medium,1057
+CASE-10585,District East,2021-03-17,2021-03-12,CLOSED,Regulatory Compliance,Low,-120
+CASE-10586,District North,04-01-2024,2024-01-11,CLOSED,Account Access,Critical,168
+CASE-10587,South Dist,2022-05-13,,IN_PROGRESS,Account Access,Low,
+CASE-10588,District East,2024-04-25,2023-09-05 00:00:00,RESOLVED,Account Access,Medium,1900
+CASE-10589,District South,2022-10-27,2022-11-02,CLOSED,Infrastructure Repairs,Critical,144
+CASE-10590,District South,2021-09-05,2021-09-16,CLOSED,Infrastructure Repairs,Low,264
+CASE-10591,District South,2021-07-24,2023-09-24 00:00:00,RESOLVED,Billing Query,Medium,1259
+CASE-10592,DISTRICT NORTH,2023-05-03,2023-09-06 00:00:00,RESOLVED,Billing Query,High,2069
+CASE-10594,East Dist,2021-08-29,2021-09-04,CLOSED,Technical Support,Medium,144
+CASE-10595,District South,2021-04-19,2023-08-25 00:00:00,RESOLVED,Technical Support,High,2085
+CASE-10597,DISTRICT WEST,2021-11-20,11/23/2021,CLOSED,Billing Query,Medium,72
+CASE-10599,District South,2021-04-22,2021-05-08,CLOSED,Regulatory Compliance,Critical,384
+CASE-10601,District East,2021-12-17,2023-09-27 00:00:00,RESOLVED,Regulatory Compliance,Critical,1602
+CASE-10602,District South,2023-04-24,2023-08-25 00:00:00,RESOLVED,Technical Support,Low,1535
+CASE-10604,District South,2021-03-24,2021-04-11,CLOSED,Regulatory Compliance,Low,432
+CASE-10607,District North,14-01-2022,2023-08-29 00:00:00,RESOLVED,Technical Support,Critical,1287
+CASE-10608,District North,2022-08-31,2023-08-16 00:00:00,RESOLVED,Account Access,Low,1441
+CASE-10609,District South,2023-11-21,01/18/2024,CLOSED,Infrastructure Repairs,Low,1392
+CASE-10610,District North,2024-02-23,2024-03-03,CLOSED,Account Access,Low,216
+CASE-10612,District North,2023-08-21,2023-09-02,CLOSED,Regulatory Compliance,Low,288
+CASE-10613,District North,2023-03-12,2023-08-12 00:00:00,RESOLVED,Billing Query,Low,2086
+CASE-10614,District East,2023-12-03,2023-12-06,CLOSED,Technical Support,Medium,72
+CASE-10615,District South,2022-01-23,,IN_PROGRESS,Billing Query,High,
+CASE-10616,District East,2024-04-30,2023-09-27 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1752
+CASE-10617,District South,19-09-2023,2023-11-16,CLOSED,Infrastructure Repairs,Medium,1392
+CASE-10618,District East,2024-01-02,01/14/2024,CLOSED,Account Access,Medium,288
+CASE-10619,District South,2023-06-22,2023-07-03,CLOSED,Infrastructure Repairs,Medium,264
+CASE-10620,District East,2023-12-29,2023-08-10 00:00:00,RESOLVED,Regulatory Compliance,Medium,1446
+CASE-10621,District South,2024-01-24,2024-02-06,CLOSED,Technical Support,Low,312
+CASE-10622,District South,2021-08-19,09/06/2021,CLOSED,Regulatory Compliance,High,432
+CASE-10623,DISTRICT EAST,2023-07-03,07/17/2023,CLOSED,Account Access,Medium,336
+CASE-10624,District South,2021-06-21,2021-07-08,CLOSED,Technical Support,Low,408
+CASE-10626,DISTRICT EAST,2022-09-23,10/10/2022,CLOSED,Infrastructure Repairs,High,408
+CASE-10628,District North,2021-05-16,2021-05-31,CLOSED,Account Access,High,360
+CASE-10630,District East,2022-04-05,04/08/2022,CLOSED,Account Access,Critical,72
+CASE-10632,District East,2024-04-05,2024-04-23,CLOSED,Account Access,High,432
+CASE-10634,District South,2022-12-31,2023-01-04,CLOSED,Infrastructure Repairs,Critical,96
+CASE-10635,District South,2024-01-19,2024-02-01,CLOSED,Billing Query,Medium,312
+CASE-10636,District East,2023-12-31,03/12/2024,CLOSED,Infrastructure Repairs,Low,1728
+CASE-10637,District East,2021-07-29,2021-08-07,CLOSED,Infrastructure Repairs,Medium,216
+CASE-10638,District North,2021-02-05,2021-02-23,CLOSED,Billing Query,Medium,432
+CASE-10640,District South,10-06-2021,2023-08-12 00:00:00,RESOLVED,Technical Support,Medium,1007
+CASE-10642,District East,18-04-2024,2024-04-27,CLOSED,Billing Query,Medium,216
+CASE-10643,District East,01-11-2023,2023-09-23 00:00:00,RESOLVED,Technical Support,Medium,1164
+CASE-10644,District South,2021-07-22,2021-07-31,CLOSED,Technical Support,Low,216
+CASE-10645,District South,2023-02-17,2023-03-05,CLOSED,Technical Support,High,384
+CASE-10646,District East,2023-01-10,01/22/2023,CLOSED,Technical Support,Critical,288
+CASE-10647,District North,2022-04-08,2022-04-24,CLOSED,Infrastructure Repairs,Critical,384
+CASE-10648,District North,2021-01-27,2021-02-14,CLOSED,Infrastructure Repairs,Medium,432
+CASE-10649,District North,2021-12-12,12/17/2021,CLOSED,Account Access,Low,120
+CASE-10651,District East,2023-11-14,2024-01-05,CLOSED,Regulatory Compliance,Critical,1248
+CASE-10653,District South,2024-06-27,2024-07-03,CLOSED,Technical Support,High,144
+CASE-10655,District North,2023-02-25,2023-03-14,CLOSED,Regulatory Compliance,Low,408
+CASE-10656,District North,2023-10-04,2023-10-20,CLOSED,Infrastructure Repairs,Medium,384
+CASE-10657,District North,2023-09-02,2023-09-10,CLOSED,Account Access,Critical,192
+CASE-10659,District North,27-05-2023,2023-06-10,CLOSED,Regulatory Compliance,Low,336
+CASE-10660,District South,2021-05-15,2023-09-08 00:00:00,RESOLVED,Account Access,Low,973
+CASE-10661,District North,2022-07-01,2022-07-04,CLOSED,Account Access,Critical,72
+CASE-10663,District East,2023-10-15,2023-08-17 00:00:00,RESOLVED,Regulatory Compliance,Medium,2156
+CASE-10664,District South,2022-04-08,2022-04-13,CLOSED,Account Access,Critical,120
+CASE-10665,District East,2022-03-06,2022-03-20,CLOSED,Regulatory Compliance,Critical,336
+CASE-10666,District East,2023-04-04,2023-04-15,CLOSED,Technical Support,Critical,264
+CASE-10667,District South,2024-03-27,2024-04-14,CLOSED,Account Access,Medium,432
+CASE-10669,District South,2022-10-15,2022-10-20,CLOSED,Regulatory Compliance,Critical,120
+CASE-10670,District East,2023-04-12,04/22/2023,CLOSED,Account Access,Medium,240
+CASE-10671,District East,2021-03-17,03/26/2021,CLOSED,Regulatory Compliance,Critical,216
+CASE-10672,District East,2021-02-10,2023-09-04 00:00:00,RESOLVED,Billing Query,Critical,1664
+CASE-10673,District North,2023-03-24,2023-03-31,CLOSED,Infrastructure Repairs,Low,168
+CASE-10674,District North,2023-10-14,10/19/2023,CLOSED,Account Access,High,120
+CASE-10675,District East,2022-03-23,2022-03-30,CLOSED,Technical Support,Critical,168
+CASE-10677,District East,2023-01-24,,IN_PROGRESS,Infrastructure Repairs,Critical,
+CASE-10678,District North,2022-06-03,2022-06-18,CLOSED,Billing Query,Medium,360
+CASE-10679,District North,2021-01-17,2023-09-07 00:00:00,RESOLVED,Regulatory Compliance,Critical,1198
+CASE-10680,District South,12-10-2022,2022-10-28,CLOSED,Technical Support,Critical,384
+CASE-10682,East Dist,2023-06-28,,IN_PROGRESS,Billing Query,Medium,
+CASE-10683,District East,2023-11-24,2023-12-01,CLOSED,Technical Support,Medium,168
+CASE-10684,District East,2021-12-22,01/04/2022,CLOSED,Technical Support,High,312
+CASE-10685,District South,2021-02-12,2021-02-15,CLOSED,Account Access,Medium,72
+CASE-10686,District North,2023-04-02,2023-09-01 00:00:00,RESOLVED,Technical Support,Low,1780
+CASE-10687,District South,2023-07-19,2023-09-26 00:00:00,RESOLVED,Account Access,Critical,1782
+CASE-10688,District East,2022-02-28,2022-03-09,CLOSED,Technical Support,Critical,216
+CASE-10691,District North,2022-12-27,,IN_PROGRESS,Technical Support,Critical,
+CASE-10693,District East,2021-10-18,10/29/2021,CLOSED,Infrastructure Repairs,Critical,264
+CASE-10694,District East,2024-06-09,2024-07-30,CLOSED,Infrastructure Repairs,High,1224
+CASE-10698,District East,2023-12-14,12/22/2023,CLOSED,Technical Support,Low,192
+CASE-10699,North Dist,05-02-2023,02/11/2023,CLOSED,Billing Query,Critical,144
+CASE-10701,District South,24-04-2021,2021-04-29,CLOSED,Infrastructure Repairs,High,120
+CASE-10702,District East,2021-02-12,2021-02-21,CLOSED,Regulatory Compliance,Low,216
+CASE-10703,District South,2024-05-20,2023-09-12 00:00:00,RESOLVED,Regulatory Compliance,High,1938
+CASE-10704,District South,2024-02-28,2024-05-11,CLOSED,Regulatory Compliance,High,1752
+CASE-10705,District South,2023-08-08,2023-08-18,CLOSED,Billing Query,High,240
+CASE-10706,District North,2021-11-01,2023-09-25 00:00:00,RESOLVED,Regulatory Compliance,High,1246
+CASE-10708,District East,2021-08-22,2023-09-20 00:00:00,RESOLVED,Account Access,Low,1551
+CASE-10709,District North,2023-07-11,2023-07-22,CLOSED,Infrastructure Repairs,Critical,264
+CASE-10710,District South,2021-08-06,08/22/2021,CLOSED,Account Access,High,384
+CASE-10711,District South,2022-09-13,2022-09-27,CLOSED,Regulatory Compliance,Critical,336
+CASE-10712,District East,2021-02-02,2021-02-11,CLOSED,Technical Support,Low,216
+CASE-10713,District South,2021-06-26,07/08/2021,CLOSED,Account Access,Medium,288
+CASE-10714,District North,2023-08-24,2023-09-06 00:00:00,RESOLVED,Regulatory Compliance,Critical,1379
+CASE-10719,District East,2022-08-02,08/07/2022,CLOSED,Technical Support,Medium,120
+CASE-10721,District East,2021-05-11,2023-09-22 00:00:00,RESOLVED,Account Access,Low,1186
+CASE-10722,District South,2024-02-15,2023-09-08 00:00:00,RESOLVED,Infrastructure Repairs,Low,1812
+CASE-10723,District North,2021-08-16,2021-08-22,CLOSED,Regulatory Compliance,Critical,144
+CASE-10724,District North,2021-08-30,09/08/2021,CLOSED,Billing Query,Medium,216
+CASE-10727,District East,2022-04-13,2023-09-21 00:00:00,RESOLVED,Account Access,Critical,1169
+CASE-10729,District North,2021-05-06,2021-05-21,CLOSED,Technical Support,Critical,360
+CASE-10730,District North,2023-05-09,2023-05-24,CLOSED,Account Access,High,360
+CASE-10731,East Dist,2023-04-08,2023-09-17 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1772
+CASE-10733,District South,2023-11-14,2023-11-26,CLOSED,Technical Support,Low,288
+CASE-10734,District North,15-09-2022,10/01/2022,CLOSED,Infrastructure Repairs,Medium,384
+CASE-10735,District East,2021-09-13,2023-09-05 00:00:00,RESOLVED,Billing Query,Low,1496
+CASE-10736,District South,2022-12-19,2022-12-31,CLOSED,Account Access,Medium,288
+CASE-10737,District South,03-11-2022,2022-11-12,CLOSED,Technical Support,Low,216
+CASE-10741,District North,2024-02-19,03/04/2024,CLOSED,Billing Query,Medium,336
+CASE-10742,District North,2021-08-30,2021-09-13,CLOSED,Billing Query,Medium,336
+CASE-10743,District North,2021-04-10,2021-04-22,CLOSED,Account Access,Critical,288
+CASE-10744,DISTRICT WEST,2021-05-19,2021-05-23,CLOSED,Account Access,High,96
+CASE-10745,District East,2021-10-11,2021-10-28,CLOSED,Account Access,Medium,408
+CASE-10746,District East,05-03-2023,2023-03-15,CLOSED,Account Access,Critical,240
+CASE-10748,District South,2023-09-02,2023-09-03 00:00:00,RESOLVED,Billing Query,Medium,2088
+CASE-10749,District North,2021-06-23,07/06/2021,CLOSED,Account Access,Critical,312
+CASE-10750,District North,2023-02-22,2023-03-05,CLOSED,Billing Query,High,264
+CASE-10751,District East,2022-09-21,2023-08-27 00:00:00,RESOLVED,Billing Query,Medium,2068
+CASE-10752,DISTRICT SOUTH,2023-03-10,2023-09-22 00:00:00,RESOLVED,Billing Query,High,1426
+CASE-10754,District North,2021-05-15,,IN_PROGRESS,Account Access,Critical,
+CASE-10755,District North,11-02-2024,2023-08-15 00:00:00,RESOLVED,Billing Query,Medium,1665
+CASE-10756,District South,18-05-2022,2022-06-03,CLOSED,Account Access,Medium,384
+CASE-10758,District East,2021-04-04,2023-08-19 00:00:00,RESOLVED,Account Access,High,1192
+CASE-10760,District East,2022-05-19,2022-06-01,CLOSED,Regulatory Compliance,High,312
+CASE-10761,District North,2021-01-09,2023-08-13 00:00:00,RESOLVED,Billing Query,Critical,1745
+CASE-10763,District East,2023-08-06,2023-08-20,CLOSED,Billing Query,Low,336
+CASE-10764,District North,2021-07-04,2023-08-14 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1049
+CASE-10765,DISTRICT EAST,2021-01-15,2021-01-24,CLOSED,Regulatory Compliance,Medium,216
+CASE-10766,District East,2024-03-04,2023-09-26 00:00:00,RESOLVED,Account Access,Medium,1257
+CASE-10767,District North,2022-01-28,2022-01-31,CLOSED,Technical Support,High,72
+CASE-10768,District East,2021-04-17,2023-09-07 00:00:00,RESOLVED,Billing Query,Critical,1308
+CASE-10771,District East,2023-09-10,2023-08-20 00:00:00,RESOLVED,Billing Query,Low,1535
+CASE-10772,District East,2022-11-29,2022-12-03,CLOSED,Regulatory Compliance,Medium,96
+CASE-10773,District North,31-03-2024,04/06/2024,CLOSED,Billing Query,Critical,144
+CASE-10774,District East,25-06-2023,2023-09-13 00:00:00,RESOLVED,Technical Support,Low,1193
+CASE-10775,District North,2021-07-16,2021-08-01,CLOSED,Regulatory Compliance,Critical,384
+CASE-10776,District North,2022-11-27,2022-11-30,CLOSED,Regulatory Compliance,Low,72
+CASE-10777,DISTRICT NORTH,2024-03-19,2024-03-26,CLOSED,Billing Query,Medium,168
+CASE-10779,District East,2023-08-20,2023-09-01,CLOSED,Technical Support,Medium,288
+CASE-10780,District South,2023-05-15,2023-09-09 00:00:00,RESOLVED,Account Access,Low,1645
+CASE-10781,District North,2024-03-30,2024-04-12,CLOSED,Regulatory Compliance,High,312
+CASE-10784,District North,2023-06-21,2023-06-30,CLOSED,Technical Support,High,216
+CASE-10785,District North,2021-12-23,2022-01-05,CLOSED,Technical Support,High,312
+CASE-10786,District South,2023-02-16,2023-02-22,CLOSED,Billing Query,Medium,144
+CASE-10787,District East,2021-05-14,2021-05-20,CLOSED,Account Access,Critical,144
+CASE-10788,District South,2022-05-16,2022-05-20,CLOSED,Infrastructure Repairs,Critical,96
+CASE-10789,District East,2021-09-16,10/04/2021,CLOSED,Billing Query,High,432
+CASE-10790,District North,2023-10-19,2023-11-05,CLOSED,Account Access,High,408
+CASE-10792,District South,06-02-2023,02/17/2023,CLOSED,Regulatory Compliance,Medium,264
+CASE-10795,District North,2021-05-27,,IN_PROGRESS,Billing Query,Low,
+CASE-10796,District South,2024-05-22,2024-07-04,CLOSED,Infrastructure Repairs,Medium,1032
+CASE-15001,District South,2024-10-18 00:00:00,2024-11-06 00:00:00,RESOLVED,Technical Support,Medium,456
+CASE-15002,District North,2025-08-24 00:00:00,2025-09-07 00:00:00,RESOLVED,Billing Query,High,336
+CASE-15003,District South,2025-12-30 00:00:00,,IN_PROGRESS,Infrastructure Repairs,Low,
+CASE-15004,District North,2024-09-17 00:00:00,2024-10-06 00:00:00,RESOLVED,Billing Query,Critical,456
+CASE-15005,District North,2025-03-07 00:00:00,2025-03-14 00:00:00,RESOLVED,Infrastructure Repairs,Critical,168
+CASE-15006,District South,2024-12-20 00:00:00,2025-01-07 00:00:00,RESOLVED,Technical Support,Low,432
+CASE-15007,District South,2024-12-30 00:00:00,2025-04-01 00:00:00,RESOLVED,Infrastructure Repairs,Critical,2208
+CASE-15008,District South,2025-05-09 00:00:00,2025-05-26 00:00:00,RESOLVED,Billing Query,Critical,408
+CASE-15009,District North,2024-09-29 00:00:00,2024-10-09 00:00:00,RESOLVED,Regulatory Compliance,Low,240
+CASE-15010,District East,2025-08-06 00:00:00,2025-08-26 00:00:00,RESOLVED,Account Access,Low,480
+CASE-15011,District North,2025-01-29 00:00:00,2025-02-02 00:00:00,RESOLVED,Billing Query,Low,96
+CASE-15012,District South,2025-11-18 00:00:00,2025-12-03 00:00:00,RESOLVED,Billing Query,Critical,360
+CASE-15013,District North,2025-08-03 00:00:00,2025-08-14 00:00:00,RESOLVED,Technical Support,Low,264
+CASE-15014,District East,2024-11-01 00:00:00,2024-11-12 00:00:00,RESOLVED,Technical Support,Critical,264
+CASE-15015,District North,2025-04-01 00:00:00,2025-04-06 00:00:00,RESOLVED,Regulatory Compliance,High,120
+CASE-15016,District North,2025-03-06 00:00:00,2025-03-25 00:00:00,RESOLVED,Infrastructure Repairs,Low,456
+CASE-15017,District East,2025-04-29 00:00:00,2025-05-14 00:00:00,RESOLVED,Technical Support,High,360
+CASE-15018,District East,2025-06-15 00:00:00,2025-09-12 00:00:00,RESOLVED,Infrastructure Repairs,Medium,2136
+CASE-15019,District South,2024-12-04 00:00:00,2024-12-23 00:00:00,RESOLVED,Technical Support,Low,456
+CASE-15020,District South,2024-11-26 00:00:00,2024-12-10 00:00:00,RESOLVED,Technical Support,Medium,336
+CASE-15021,District South,2025-04-05 00:00:00,2025-04-11 00:00:00,RESOLVED,Billing Query,Critical,144
+CASE-15022,District East,2024-09-07 00:00:00,2024-09-19 00:00:00,RESOLVED,Technical Support,High,288
+CASE-15023,District South,2024-10-17 00:00:00,2025-01-15 00:00:00,RESOLVED,Regulatory Compliance,Medium,2160
+CASE-15024,District North,2024-08-08 00:00:00,2024-08-15 00:00:00,RESOLVED,Technical Support,Critical,168
+CASE-15025,District East,2025-02-24 00:00:00,2025-03-08 00:00:00,RESOLVED,Account Access,Critical,288
+CASE-15026,District South,2025-01-29 00:00:00,2025-04-30 00:00:00,RESOLVED,Infrastructure Repairs,Low,2184
+CASE-15027,District East,2025-02-25 00:00:00,2025-04-17 00:00:00,RESOLVED,Infrastructure Repairs,High,1224
+CASE-15028,District South,2024-08-23 00:00:00,2024-11-14 00:00:00,RESOLVED,Regulatory Compliance,Medium,1992
+CASE-15029,District North,2025-08-14 00:00:00,2025-09-03 00:00:00,RESOLVED,Billing Query,Critical,480
+CASE-15030,District East,2025-09-12 00:00:00,2025-12-10 00:00:00,RESOLVED,Infrastructure Repairs,Low,2136
+CASE-15031,District East,2026-01-03 00:00:00,,IN_PROGRESS,Infrastructure Repairs,High,
+CASE-15032,District North,2024-12-28 00:00:00,2025-01-04 00:00:00,RESOLVED,Infrastructure Repairs,Low,168
+CASE-15033,District South,2025-06-02 00:00:00,2025-08-27 00:00:00,RESOLVED,Regulatory Compliance,Medium,2064
+CASE-15034,District North,2025-12-03 00:00:00,2025-12-09 00:00:00,RESOLVED,Regulatory Compliance,Critical,144
+CASE-15035,District North,2025-10-25 00:00:00,2025-11-04 00:00:00,RESOLVED,Technical Support,Medium,240
+CASE-15036,District South,2025-11-02 00:00:00,,IN_PROGRESS,Regulatory Compliance,Low,
+CASE-15037,District North,2025-02-17 00:00:00,2025-03-02 00:00:00,RESOLVED,Billing Query,Critical,312
+CASE-15038,District North,2024-11-13 00:00:00,2024-11-22 00:00:00,RESOLVED,Technical Support,High,216
+CASE-15039,District East,2024-10-05 00:00:00,2024-10-25 00:00:00,RESOLVED,Technical Support,High,480
+CASE-15040,District East,2025-08-26 00:00:00,2025-09-06 00:00:00,RESOLVED,Technical Support,Low,264
+CASE-15041,District North,2025-05-17 00:00:00,2025-05-30 00:00:00,RESOLVED,Technical Support,Critical,312
+CASE-15042,District North,2025-05-14 00:00:00,2025-05-27 00:00:00,RESOLVED,Billing Query,Low,312
+CASE-15043,District South,2025-04-04 00:00:00,2025-04-12 00:00:00,RESOLVED,Technical Support,High,192
+CASE-15044,District East,2025-04-13 00:00:00,2025-04-24 00:00:00,RESOLVED,Billing Query,Medium,264
+CASE-15045,District South,2025-09-23 00:00:00,2025-10-10 00:00:00,RESOLVED,Billing Query,High,408
+CASE-15046,District South,2025-12-10 00:00:00,2025-12-27 00:00:00,RESOLVED,Billing Query,Low,408
+CASE-15047,District East,2025-08-31 00:00:00,2025-09-12 00:00:00,RESOLVED,Billing Query,High,288
+CASE-15048,District North,2024-10-14 00:00:00,2024-10-27 00:00:00,RESOLVED,Account Access,High,312
+CASE-15049,District South,2026-01-04 00:00:00,,IN_PROGRESS,Infrastructure Repairs,Medium,
+CASE-15050,District East,2025-10-22 00:00:00,2025-10-27 00:00:00,RESOLVED,Billing Query,Medium,120
+CASE-15051,District South,2025-05-04 00:00:00,2025-07-08 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1560
+CASE-15052,District North,2025-12-03 00:00:00,2025-12-12 00:00:00,RESOLVED,Account Access,Low,216
+CASE-15053,District South,2024-07-28 00:00:00,2024-08-07 00:00:00,RESOLVED,Billing Query,Low,240
+CASE-15054,District South,2025-03-31 00:00:00,2025-05-26 00:00:00,RESOLVED,Regulatory Compliance,High,1344
+CASE-15055,District East,2024-08-06 00:00:00,2024-08-15 00:00:00,RESOLVED,Account Access,Medium,216
+CASE-15056,District North,2025-07-26 00:00:00,2025-08-12 00:00:00,RESOLVED,Regulatory Compliance,Critical,408
+CASE-15057,District East,2024-12-19 00:00:00,2025-03-10 00:00:00,RESOLVED,Regulatory Compliance,Medium,1944
+CASE-15058,District South,2026-01-02 00:00:00,,IN_PROGRESS,Technical Support,Medium,
+CASE-15059,District North,2024-10-04 00:00:00,2024-10-10 00:00:00,RESOLVED,Account Access,High,144
+CASE-15060,District East,2024-07-17 00:00:00,2024-07-28 00:00:00,RESOLVED,Account Access,Medium,264
+CASE-15061,District South,2024-11-30 00:00:00,2024-12-13 00:00:00,RESOLVED,Technical Support,High,312
+CASE-15062,District North,2024-12-29 00:00:00,2025-01-18 00:00:00,RESOLVED,Regulatory Compliance,Critical,480
+CASE-15063,District East,2025-08-24 00:00:00,2025-09-03 00:00:00,RESOLVED,Technical Support,High,240
+CASE-15064,District North,2025-03-01 00:00:00,2025-03-13 00:00:00,RESOLVED,Infrastructure Repairs,Medium,288
+CASE-15065,District North,2024-10-13 00:00:00,2024-11-02 00:00:00,RESOLVED,Regulatory Compliance,High,480
+CASE-15066,District South,2024-08-08 00:00:00,2024-10-24 00:00:00,RESOLVED,Regulatory Compliance,High,1848
+CASE-15067,District South,2024-12-27 00:00:00,2025-02-28 00:00:00,RESOLVED,Infrastructure Repairs,High,1512
+CASE-15068,District North,2025-07-28 00:00:00,2025-08-05 00:00:00,RESOLVED,Account Access,Medium,192
+CASE-15069,District East,2024-07-22 00:00:00,2024-10-03 00:00:00,RESOLVED,Infrastructure Repairs,High,1752
+CASE-15070,District South,2024-07-23 00:00:00,2024-08-07 00:00:00,RESOLVED,Technical Support,High,360
+CASE-15071,District North,2025-04-05 00:00:00,2025-04-24 00:00:00,RESOLVED,Account Access,High,456
+CASE-15072,District East,2025-09-11 00:00:00,2025-09-28 00:00:00,RESOLVED,Billing Query,Medium,408
+CASE-15073,District South,2025-05-27 00:00:00,2025-08-18 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1992
+CASE-15074,District North,2025-06-02 00:00:00,2025-06-07 00:00:00,RESOLVED,Regulatory Compliance,Critical,120
+CASE-15075,District South,2025-12-18 00:00:00,,IN_PROGRESS,Regulatory Compliance,Low,
+CASE-15076,District North,2025-04-07 00:00:00,2025-04-15 00:00:00,RESOLVED,Billing Query,High,192
+CASE-15077,District East,2025-02-03 00:00:00,2025-02-15 00:00:00,RESOLVED,Account Access,Critical,288
+CASE-15078,District South,2025-07-22 00:00:00,2025-08-11 00:00:00,RESOLVED,Account Access,Critical,480
+CASE-15079,District South,2026-01-03 00:00:00,,IN_PROGRESS,Regulatory Compliance,Critical,
+CASE-15080,District East,2024-07-17 00:00:00,2024-09-26 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1704
+CASE-15081,District East,2024-07-23 00:00:00,2024-08-09 00:00:00,RESOLVED,Billing Query,Critical,408
+CASE-15082,District East,2025-03-25 00:00:00,2025-04-12 00:00:00,RESOLVED,Billing Query,Low,432
+CASE-15083,District North,2025-02-06 00:00:00,2025-02-26 00:00:00,RESOLVED,Billing Query,Low,480
+CASE-15084,District South,2025-06-10 00:00:00,2025-08-19 00:00:00,RESOLVED,Regulatory Compliance,Low,1680
+CASE-15085,District South,2025-09-16 00:00:00,2025-12-16 00:00:00,RESOLVED,Infrastructure Repairs,Critical,2184
+CASE-15086,District South,2024-09-17 00:00:00,2024-10-07 00:00:00,RESOLVED,Billing Query,High,480
+CASE-15087,District South,2025-07-29 00:00:00,2025-08-17 00:00:00,RESOLVED,Billing Query,Low,456
+CASE-15088,District East,2025-01-02 00:00:00,2025-03-01 00:00:00,RESOLVED,Infrastructure Repairs,High,1392
+CASE-15089,District South,2025-09-19 00:00:00,2025-10-09 00:00:00,RESOLVED,Technical Support,High,480
+CASE-15090,District South,2025-05-28 00:00:00,2025-06-01 00:00:00,RESOLVED,Billing Query,High,96
+CASE-15091,District East,2025-08-23 00:00:00,2025-11-21 00:00:00,RESOLVED,Infrastructure Repairs,Critical,2160
+CASE-15092,District East,2025-06-17 00:00:00,2025-06-30 00:00:00,RESOLVED,Technical Support,Critical,312
+CASE-15093,District North,2024-12-30 00:00:00,2025-01-16 00:00:00,RESOLVED,Technical Support,High,408
+CASE-15094,District North,2025-06-05 00:00:00,2025-06-23 00:00:00,RESOLVED,Regulatory Compliance,Medium,432
+CASE-15095,District North,2024-11-11 00:00:00,2024-11-25 00:00:00,RESOLVED,Infrastructure Repairs,Low,336
+CASE-15096,District North,2025-11-15 00:00:00,2025-12-02 00:00:00,RESOLVED,Technical Support,High,408
+CASE-15097,District East,2025-05-05 00:00:00,2025-05-25 00:00:00,RESOLVED,Technical Support,Critical,480
+CASE-15098,District North,2025-12-12 00:00:00,2025-12-25 00:00:00,RESOLVED,Regulatory Compliance,Medium,312
+CASE-15099,District East,2024-08-23 00:00:00,2024-09-08 00:00:00,RESOLVED,Technical Support,Critical,384
+CASE-15100,District North,2025-02-12 00:00:00,2025-02-16 00:00:00,RESOLVED,Infrastructure Repairs,High,96
+CASE-15101,District East,2024-09-20 00:00:00,2024-09-28 00:00:00,RESOLVED,Billing Query,Low,192
+CASE-15102,District South,2025-06-07 00:00:00,2025-06-13 00:00:00,RESOLVED,Account Access,Critical,144
+CASE-15103,District East,2025-04-28 00:00:00,2025-05-18 00:00:00,RESOLVED,Technical Support,Low,480
+CASE-15104,District South,2025-10-14 00:00:00,2025-10-29 00:00:00,RESOLVED,Technical Support,Critical,360
+CASE-15105,District East,2024-08-19 00:00:00,2024-10-16 00:00:00,RESOLVED,Regulatory Compliance,Critical,1392
+CASE-15106,District South,2024-11-28 00:00:00,2025-01-15 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1152
+CASE-15107,District North,2025-03-17 00:00:00,2025-03-30 00:00:00,RESOLVED,Regulatory Compliance,Medium,312
+CASE-15108,District East,2025-03-22 00:00:00,2025-05-31 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1680
+CASE-15109,District East,2025-03-08 00:00:00,2025-03-19 00:00:00,RESOLVED,Account Access,Critical,264
+CASE-15110,District North,2024-12-02 00:00:00,2024-12-12 00:00:00,RESOLVED,Account Access,Low,240
+CASE-15111,District North,2025-09-05 00:00:00,2025-09-11 00:00:00,RESOLVED,Infrastructure Repairs,Critical,144
+CASE-15112,District South,2025-02-11 00:00:00,2025-02-18 00:00:00,RESOLVED,Billing Query,Critical,168
+CASE-15113,District South,2025-07-01 00:00:00,2025-09-13 00:00:00,RESOLVED,Infrastructure Repairs,High,1776
+CASE-15114,District South,2025-08-28 00:00:00,2025-10-20 00:00:00,RESOLVED,Regulatory Compliance,Medium,1272
+CASE-15115,District South,2025-09-29 00:00:00,2025-10-13 00:00:00,RESOLVED,Technical Support,Critical,336
+CASE-15116,District East,2025-11-20 00:00:00,2025-12-02 00:00:00,RESOLVED,Billing Query,Critical,288
+CASE-15117,District South,2025-04-20 00:00:00,2025-07-15 00:00:00,RESOLVED,Infrastructure Repairs,High,2064
+CASE-15118,District North,2024-11-19 00:00:00,2024-12-04 00:00:00,RESOLVED,Infrastructure Repairs,High,360
+CASE-15119,District North,2025-03-17 00:00:00,2025-03-21 00:00:00,RESOLVED,Regulatory Compliance,Critical,96
+CASE-15120,District North,2025-10-20 00:00:00,2025-11-06 00:00:00,RESOLVED,Regulatory Compliance,Critical,408
+CASE-15121,District East,2024-07-26 00:00:00,2024-09-25 00:00:00,RESOLVED,Regulatory Compliance,High,1464
+CASE-15122,District North,2025-09-05 00:00:00,2025-09-23 00:00:00,RESOLVED,Billing Query,Critical,432
+CASE-15123,District South,2025-09-29 00:00:00,2025-10-14 00:00:00,RESOLVED,Billing Query,High,360
+CASE-15124,District North,2024-09-16 00:00:00,2024-09-30 00:00:00,RESOLVED,Infrastructure Repairs,Low,336
+CASE-15125,District South,2024-08-30 00:00:00,2024-09-04 00:00:00,RESOLVED,Technical Support,Medium,120
+CASE-15126,District North,2024-08-04 00:00:00,2024-08-21 00:00:00,RESOLVED,Billing Query,High,408
+CASE-15127,District South,2025-12-01 00:00:00,,IN_PROGRESS,Regulatory Compliance,High,
+CASE-15128,District North,2025-06-17 00:00:00,2025-06-28 00:00:00,RESOLVED,Infrastructure Repairs,High,264
+CASE-15129,District East,2025-07-10 00:00:00,2025-09-08 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1440
+CASE-15130,District South,2024-11-11 00:00:00,2024-11-28 00:00:00,RESOLVED,Technical Support,Medium,408
+CASE-15131,District South,2024-08-07 00:00:00,2024-08-19 00:00:00,RESOLVED,Billing Query,Low,288
+CASE-15132,District South,2024-09-10 00:00:00,2024-09-15 00:00:00,RESOLVED,Billing Query,Low,120
+CASE-15133,District East,2025-07-06 00:00:00,2025-07-23 00:00:00,RESOLVED,Technical Support,High,408
+CASE-15134,District North,2025-05-18 00:00:00,2025-05-24 00:00:00,RESOLVED,Billing Query,Critical,144
+CASE-15135,District North,2025-05-22 00:00:00,2025-06-11 00:00:00,RESOLVED,Account Access,Low,480
+CASE-15136,District North,2025-08-16 00:00:00,2025-09-02 00:00:00,RESOLVED,Regulatory Compliance,High,408
+CASE-15137,District North,2025-10-25 00:00:00,2025-11-12 00:00:00,RESOLVED,Infrastructure Repairs,High,432
+CASE-15138,District South,2025-12-06 00:00:00,2025-12-25 00:00:00,RESOLVED,Billing Query,Critical,456
+CASE-15139,District East,2025-10-16 00:00:00,2025-11-02 00:00:00,RESOLVED,Billing Query,High,408
+CASE-15140,District South,2024-07-17 00:00:00,2024-10-17 00:00:00,RESOLVED,Regulatory Compliance,Medium,2208
+CASE-15141,District South,2025-08-18 00:00:00,2025-09-01 00:00:00,RESOLVED,Technical Support,High,336
+CASE-15142,District East,2024-07-18 00:00:00,2024-08-07 00:00:00,RESOLVED,Account Access,High,480
+CASE-15143,District East,2025-04-09 00:00:00,2025-04-18 00:00:00,RESOLVED,Account Access,Low,216
+CASE-15144,District East,2024-07-04 00:00:00,2024-07-13 00:00:00,RESOLVED,Technical Support,Medium,216
+CASE-15145,District East,2025-09-06 00:00:00,2025-09-19 00:00:00,RESOLVED,Technical Support,Critical,312
+CASE-15146,District North,2025-11-05 00:00:00,2025-11-16 00:00:00,RESOLVED,Infrastructure Repairs,High,264
+CASE-15147,District East,2024-12-26 00:00:00,2025-01-03 00:00:00,RESOLVED,Account Access,Critical,192
+CASE-15148,District North,2025-06-29 00:00:00,2025-07-05 00:00:00,RESOLVED,Infrastructure Repairs,Low,144
+CASE-15149,District North,2025-07-21 00:00:00,2025-07-26 00:00:00,RESOLVED,Billing Query,Critical,120
+CASE-15150,District South,2025-10-05 00:00:00,2025-12-04 00:00:00,RESOLVED,Regulatory Compliance,High,1440
+CASE-15151,District North,2025-03-17 00:00:00,2025-04-04 00:00:00,RESOLVED,Account Access,Low,432
+CASE-15152,District East,2024-12-19 00:00:00,2024-12-31 00:00:00,RESOLVED,Account Access,High,288
+CASE-15153,District South,2024-11-09 00:00:00,2024-12-24 00:00:00,RESOLVED,Infrastructure Repairs,High,1080
+CASE-15154,District North,2025-04-15 00:00:00,2025-04-22 00:00:00,RESOLVED,Infrastructure Repairs,High,168
+CASE-15155,District North,2025-11-29 00:00:00,2025-12-18 00:00:00,RESOLVED,Technical Support,Medium,456
+CASE-15156,District East,2024-09-23 00:00:00,2024-10-10 00:00:00,RESOLVED,Technical Support,High,408
+CASE-15157,District South,2025-11-03 00:00:00,2026-01-06 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1536
+CASE-15158,District North,2025-01-25 00:00:00,2025-02-09 00:00:00,RESOLVED,Technical Support,Low,360
+CASE-15159,District North,2024-07-09 00:00:00,2024-07-17 00:00:00,RESOLVED,Account Access,Medium,192
+CASE-15160,District South,2025-01-17 00:00:00,2025-01-29 00:00:00,RESOLVED,Account Access,High,288
+CASE-15161,District South,2025-06-23 00:00:00,2025-08-20 00:00:00,RESOLVED,Infrastructure Repairs,Low,1392
+CASE-15162,District East,2024-12-19 00:00:00,2024-12-26 00:00:00,RESOLVED,Account Access,High,168
+CASE-15163,District South,2025-06-17 00:00:00,2025-06-22 00:00:00,RESOLVED,Account Access,High,120
+CASE-15164,District East,2024-09-16 00:00:00,2024-09-25 00:00:00,RESOLVED,Account Access,High,216
+CASE-15165,District East,2025-07-05 00:00:00,2025-09-21 00:00:00,RESOLVED,Regulatory Compliance,High,1872
+CASE-15166,District North,2025-06-19 00:00:00,2025-06-28 00:00:00,RESOLVED,Regulatory Compliance,Critical,216
+CASE-15167,District North,2024-10-08 00:00:00,2024-10-19 00:00:00,RESOLVED,Account Access,Medium,264
+CASE-15168,District South,2024-08-12 00:00:00,2024-08-17 00:00:00,RESOLVED,Account Access,Low,120
+CASE-15169,District North,2025-03-22 00:00:00,2025-04-07 00:00:00,RESOLVED,Account Access,Low,384
+CASE-15170,District North,2024-12-25 00:00:00,2025-01-07 00:00:00,RESOLVED,Infrastructure Repairs,Medium,312
+CASE-15171,District North,2025-10-18 00:00:00,2025-10-29 00:00:00,RESOLVED,Billing Query,High,264
+CASE-15172,District North,2024-12-25 00:00:00,2024-12-31 00:00:00,RESOLVED,Account Access,Low,144
+CASE-15173,District East,2025-10-27 00:00:00,2025-12-23 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1368
+CASE-15174,District South,2025-04-29 00:00:00,2025-05-15 00:00:00,RESOLVED,Billing Query,Low,384
+CASE-15175,District North,2024-09-24 00:00:00,2024-10-08 00:00:00,RESOLVED,Technical Support,Medium,336
+CASE-15176,District East,2025-01-17 00:00:00,2025-03-06 00:00:00,RESOLVED,Infrastructure Repairs,High,1152
+CASE-15177,District North,2024-08-09 00:00:00,2024-08-19 00:00:00,RESOLVED,Infrastructure Repairs,Medium,240
+CASE-15178,District North,2024-07-11 00:00:00,2024-07-29 00:00:00,RESOLVED,Infrastructure Repairs,High,432
+CASE-15179,District South,2024-10-11 00:00:00,2024-10-16 00:00:00,RESOLVED,Account Access,Low,120
+CASE-15180,District East,2025-05-07 00:00:00,2025-08-02 00:00:00,RESOLVED,Regulatory Compliance,High,2088
+CASE-15181,District South,2025-08-21 00:00:00,2025-11-21 00:00:00,RESOLVED,Infrastructure Repairs,Critical,2208
+CASE-15182,District East,2025-05-09 00:00:00,2025-07-13 00:00:00,RESOLVED,Regulatory Compliance,Medium,1560
+CASE-15183,District South,2024-10-09 00:00:00,2024-10-17 00:00:00,RESOLVED,Billing Query,Medium,192
+CASE-15184,District South,2025-06-15 00:00:00,2025-06-23 00:00:00,RESOLVED,Account Access,High,192
+CASE-15185,District North,2024-09-23 00:00:00,2024-09-30 00:00:00,RESOLVED,Regulatory Compliance,High,168
+CASE-15186,District North,2025-07-27 00:00:00,2025-08-12 00:00:00,RESOLVED,Regulatory Compliance,Low,384
+CASE-15187,District East,2024-07-18 00:00:00,2024-07-23 00:00:00,RESOLVED,Account Access,Low,120
+CASE-15188,District East,2024-12-11 00:00:00,2024-12-23 00:00:00,RESOLVED,Account Access,Medium,288
+CASE-15189,District North,2025-12-31 00:00:00,2026-01-08 00:00:00,RESOLVED,Billing Query,Critical,192
+CASE-15190,District South,2024-12-03 00:00:00,2024-12-09 00:00:00,RESOLVED,Account Access,Medium,144
+CASE-15191,District East,2025-08-16 00:00:00,2025-10-10 00:00:00,RESOLVED,Regulatory Compliance,High,1320
+CASE-15192,District East,2024-11-27 00:00:00,2025-01-12 00:00:00,RESOLVED,Regulatory Compliance,Critical,1104
+CASE-15193,District East,2025-11-21 00:00:00,2025-11-27 00:00:00,RESOLVED,Technical Support,High,144
+CASE-15194,District East,2025-06-19 00:00:00,2025-06-30 00:00:00,RESOLVED,Billing Query,Low,264
+CASE-15195,District North,2024-11-10 00:00:00,2024-11-18 00:00:00,RESOLVED,Infrastructure Repairs,Critical,192
+CASE-15196,District East,2025-01-23 00:00:00,2025-03-19 00:00:00,RESOLVED,Regulatory Compliance,Low,1320
+CASE-15197,District North,2025-10-18 00:00:00,2025-10-30 00:00:00,RESOLVED,Billing Query,Low,288
+CASE-15198,District East,2024-11-09 00:00:00,2025-01-09 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1464
+CASE-15199,District North,2024-11-03 00:00:00,2024-11-11 00:00:00,RESOLVED,Account Access,Critical,192
+CASE-15200,District East,2025-04-29 00:00:00,2025-07-04 00:00:00,RESOLVED,Infrastructure Repairs,Low,1584
+CASE-15201,District North,2025-12-07 00:00:00,2025-12-11 00:00:00,RESOLVED,Billing Query,High,96
+CASE-15202,District East,2024-07-17 00:00:00,2024-08-02 00:00:00,RESOLVED,Technical Support,Critical,384
+CASE-15203,District North,2024-12-25 00:00:00,2025-01-03 00:00:00,RESOLVED,Infrastructure Repairs,Low,216
+CASE-15204,District South,2025-07-03 00:00:00,2025-07-16 00:00:00,RESOLVED,Billing Query,Critical,312
+CASE-15205,District South,2025-08-13 00:00:00,2025-11-10 00:00:00,RESOLVED,Infrastructure Repairs,Critical,2136
+CASE-15206,District East,2024-07-24 00:00:00,2024-09-23 00:00:00,RESOLVED,Infrastructure Repairs,Low,1464
+CASE-15207,District North,2025-09-20 00:00:00,2025-10-06 00:00:00,RESOLVED,Account Access,High,384
+CASE-15208,District East,2024-08-06 00:00:00,2024-09-26 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1224
+CASE-15209,District South,2025-09-15 00:00:00,2025-11-07 00:00:00,RESOLVED,Infrastructure Repairs,High,1272
+CASE-15210,District North,2025-12-26 00:00:00,,IN_PROGRESS,Account Access,Critical,
+CASE-15211,District East,2025-06-21 00:00:00,2025-09-01 00:00:00,RESOLVED,Regulatory Compliance,Critical,1728
+CASE-15212,District East,2024-09-14 00:00:00,2024-09-24 00:00:00,RESOLVED,Account Access,Medium,240
+CASE-15213,District South,2024-11-09 00:00:00,2024-11-17 00:00:00,RESOLVED,Billing Query,Critical,192
+CASE-15214,District East,2024-10-09 00:00:00,2024-10-19 00:00:00,RESOLVED,Billing Query,Low,240
+CASE-15215,District East,2025-04-13 00:00:00,2025-06-27 00:00:00,RESOLVED,Regulatory Compliance,Low,1800
+CASE-15216,District East,2024-09-20 00:00:00,2024-12-22 00:00:00,RESOLVED,Infrastructure Repairs,Critical,2232
+CASE-15217,District East,2025-02-05 00:00:00,2025-02-25 00:00:00,RESOLVED,Account Access,Low,480
+CASE-15218,District North,2024-11-02 00:00:00,2024-11-14 00:00:00,RESOLVED,Technical Support,High,288
+CASE-15219,District East,2025-03-09 00:00:00,2025-03-18 00:00:00,RESOLVED,Account Access,High,216
+CASE-15220,District East,2025-05-12 00:00:00,2025-05-18 00:00:00,RESOLVED,Account Access,High,144
+CASE-15221,District East,2025-10-14 00:00:00,2025-10-19 00:00:00,RESOLVED,Billing Query,High,120
+CASE-15222,District South,2025-09-25 00:00:00,2025-10-03 00:00:00,RESOLVED,Technical Support,High,192
+CASE-15223,District East,2024-10-04 00:00:00,2024-10-21 00:00:00,RESOLVED,Technical Support,High,408
+CASE-15224,District South,2025-06-05 00:00:00,2025-06-16 00:00:00,RESOLVED,Technical Support,Low,264
+CASE-15225,District North,2024-07-09 00:00:00,2024-07-21 00:00:00,RESOLVED,Regulatory Compliance,Critical,288
+CASE-15226,District East,2025-12-24 00:00:00,2026-01-10 00:00:00,RESOLVED,Account Access,Critical,408
+CASE-15227,District South,2024-12-18 00:00:00,2025-02-24 00:00:00,RESOLVED,Regulatory Compliance,Medium,1632
+CASE-15228,District East,2024-12-10 00:00:00,2024-12-30 00:00:00,RESOLVED,Account Access,Medium,480
+CASE-15229,District North,2024-10-22 00:00:00,2024-11-11 00:00:00,RESOLVED,Account Access,Low,480
+CASE-15230,District North,2025-07-18 00:00:00,2025-07-28 00:00:00,RESOLVED,Technical Support,Medium,240
+CASE-15231,District North,2025-09-11 00:00:00,2025-09-24 00:00:00,RESOLVED,Regulatory Compliance,High,312
+CASE-15232,District East,2025-08-24 00:00:00,2025-11-17 00:00:00,RESOLVED,Regulatory Compliance,Critical,2040
+CASE-15233,District South,2025-08-13 00:00:00,2025-08-25 00:00:00,RESOLVED,Account Access,Low,288
+CASE-15234,District South,2025-11-04 00:00:00,2025-11-16 00:00:00,RESOLVED,Account Access,Medium,288
+CASE-15235,District East,2025-10-30 00:00:00,2026-01-04 00:00:00,RESOLVED,Infrastructure Repairs,High,1584
+CASE-15236,District North,2025-07-01 00:00:00,2025-07-11 00:00:00,RESOLVED,Billing Query,Medium,240
+CASE-15237,District North,2025-06-18 00:00:00,2025-07-02 00:00:00,RESOLVED,Regulatory Compliance,High,336
+CASE-15238,District East,2025-04-08 00:00:00,2025-04-26 00:00:00,RESOLVED,Technical Support,Critical,432
+CASE-15239,District South,2025-04-25 00:00:00,2025-05-15 00:00:00,RESOLVED,Billing Query,Low,480
+CASE-15240,District South,2025-09-28 00:00:00,2025-10-12 00:00:00,RESOLVED,Technical Support,Critical,336
+CASE-15241,District North,2025-09-08 00:00:00,2025-09-20 00:00:00,RESOLVED,Billing Query,Critical,288
+CASE-15242,District South,2025-08-21 00:00:00,2025-09-05 00:00:00,RESOLVED,Technical Support,High,360
+CASE-15243,District South,2025-09-20 00:00:00,2025-10-03 00:00:00,RESOLVED,Billing Query,High,312
+CASE-15244,District North,2025-09-25 00:00:00,2025-10-15 00:00:00,RESOLVED,Account Access,Critical,480
+CASE-15245,District East,2024-07-09 00:00:00,2024-08-26 00:00:00,RESOLVED,Regulatory Compliance,Medium,1152
+CASE-15246,District East,2025-11-29 00:00:00,2025-12-08 00:00:00,RESOLVED,Technical Support,High,216
+CASE-15247,District North,2025-01-13 00:00:00,2025-01-18 00:00:00,RESOLVED,Billing Query,Critical,120
+CASE-15248,District North,2024-12-06 00:00:00,2024-12-15 00:00:00,RESOLVED,Infrastructure Repairs,Critical,216
+CASE-15249,District South,2025-12-19 00:00:00,2025-12-31 00:00:00,RESOLVED,Technical Support,Medium,288
+CASE-15250,District East,2024-12-19 00:00:00,2025-01-07 00:00:00,RESOLVED,Technical Support,High,456
+CASE-15251,District South,2025-12-15 00:00:00,,IN_PROGRESS,Regulatory Compliance,Low,
+CASE-15252,District South,2024-09-23 00:00:00,2024-12-17 00:00:00,RESOLVED,Regulatory Compliance,Low,2040
+CASE-15253,District East,2024-07-09 00:00:00,2024-07-19 00:00:00,RESOLVED,Billing Query,High,240
+CASE-15254,District North,2024-09-12 00:00:00,2024-09-26 00:00:00,RESOLVED,Infrastructure Repairs,Low,336
+CASE-15255,District North,2025-07-19 00:00:00,2025-08-08 00:00:00,RESOLVED,Regulatory Compliance,Medium,480
+CASE-15256,District South,2024-10-15 00:00:00,2024-12-21 00:00:00,RESOLVED,Regulatory Compliance,Critical,1608
+CASE-15257,District South,2025-08-31 00:00:00,2025-10-16 00:00:00,RESOLVED,Infrastructure Repairs,High,1104
+CASE-15258,District South,2025-08-07 00:00:00,2025-08-12 00:00:00,RESOLVED,Technical Support,Medium,120
+CASE-15259,District East,2025-03-31 00:00:00,2025-07-01 00:00:00,RESOLVED,Regulatory Compliance,Critical,2208
+CASE-15260,District South,2024-11-17 00:00:00,2024-11-22 00:00:00,RESOLVED,Technical Support,Critical,120
+CASE-15261,District East,2025-08-09 00:00:00,2025-11-06 00:00:00,RESOLVED,Infrastructure Repairs,Medium,2136
+CASE-15262,District South,2024-10-18 00:00:00,2024-10-26 00:00:00,RESOLVED,Account Access,Low,192
+CASE-15263,District East,2025-08-23 00:00:00,2025-09-10 00:00:00,RESOLVED,Account Access,High,432
+CASE-15264,District East,2024-08-13 00:00:00,2024-08-22 00:00:00,RESOLVED,Technical Support,High,216
+CASE-15265,District North,2025-02-08 00:00:00,2025-02-19 00:00:00,RESOLVED,Infrastructure Repairs,High,264
+CASE-15266,District North,2025-06-14 00:00:00,2025-06-28 00:00:00,RESOLVED,Regulatory Compliance,Critical,336
+CASE-15267,District East,2024-12-10 00:00:00,2024-12-26 00:00:00,RESOLVED,Technical Support,Low,384
+CASE-15268,District North,2025-02-08 00:00:00,2025-02-23 00:00:00,RESOLVED,Regulatory Compliance,High,360
+CASE-15269,District South,2025-04-22 00:00:00,2025-07-23 00:00:00,RESOLVED,Regulatory Compliance,High,2208
+CASE-15270,District South,2024-07-23 00:00:00,2024-08-11 00:00:00,RESOLVED,Billing Query,Critical,456
+CASE-15271,District South,2025-11-29 00:00:00,2025-12-05 00:00:00,RESOLVED,Billing Query,Low,144
+CASE-15272,District South,2025-07-15 00:00:00,2025-09-02 00:00:00,RESOLVED,Regulatory Compliance,High,1176
+CASE-15273,District North,2025-05-03 00:00:00,2025-05-10 00:00:00,RESOLVED,Account Access,High,168
+CASE-15274,District South,2025-06-13 00:00:00,2025-06-23 00:00:00,RESOLVED,Account Access,Medium,240
+CASE-15275,District East,2025-04-09 00:00:00,2025-04-18 00:00:00,RESOLVED,Billing Query,Critical,216
+CASE-15276,District East,2025-10-31 00:00:00,2025-11-12 00:00:00,RESOLVED,Technical Support,High,288
+CASE-15277,District South,2025-06-24 00:00:00,2025-09-01 00:00:00,RESOLVED,Regulatory Compliance,Critical,1656
+CASE-15278,District South,2025-11-05 00:00:00,2025-11-09 00:00:00,RESOLVED,Account Access,Low,96
+CASE-15279,District South,2025-03-27 00:00:00,2025-06-21 00:00:00,RESOLVED,Infrastructure Repairs,High,2064
+CASE-15280,District East,2025-02-13 00:00:00,2025-03-02 00:00:00,RESOLVED,Technical Support,High,408
+CASE-15281,District East,2024-10-13 00:00:00,2024-12-18 00:00:00,RESOLVED,Regulatory Compliance,Critical,1584
+CASE-15282,District South,2024-11-22 00:00:00,2024-11-26 00:00:00,RESOLVED,Account Access,Medium,96
+CASE-15283,District East,2025-11-11 00:00:00,,IN_PROGRESS,Infrastructure Repairs,Low,
+CASE-15284,District East,2024-10-24 00:00:00,2024-11-08 00:00:00,RESOLVED,Technical Support,High,360
+CASE-15285,District North,2025-10-21 00:00:00,2025-10-28 00:00:00,RESOLVED,Infrastructure Repairs,Critical,168
+CASE-15286,District North,2024-11-04 00:00:00,2024-11-18 00:00:00,RESOLVED,Billing Query,Low,336
+CASE-15287,District East,2025-10-09 00:00:00,2025-12-07 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1416
+CASE-15288,District South,2025-03-04 00:00:00,2025-03-10 00:00:00,RESOLVED,Account Access,High,144
+CASE-15289,District East,2024-11-14 00:00:00,2025-01-09 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1344
+CASE-15290,District South,2025-11-25 00:00:00,,IN_PROGRESS,Infrastructure Repairs,Critical,
+CASE-15291,District South,2025-02-14 00:00:00,2025-04-21 00:00:00,RESOLVED,Infrastructure Repairs,Low,1584
+CASE-15292,District South,2024-10-06 00:00:00,2024-12-15 00:00:00,RESOLVED,Regulatory Compliance,High,1680
+CASE-15293,District East,2025-10-22 00:00:00,2025-12-19 00:00:00,RESOLVED,Infrastructure Repairs,High,1392
+CASE-15294,District East,2025-03-01 00:00:00,2025-04-24 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1296
+CASE-15295,District East,2025-06-23 00:00:00,2025-09-11 00:00:00,RESOLVED,Infrastructure Repairs,High,1920
+CASE-15296,District North,2025-11-10 00:00:00,2025-11-23 00:00:00,RESOLVED,Account Access,High,312
+CASE-15297,District South,2025-08-23 00:00:00,2025-11-01 00:00:00,RESOLVED,Infrastructure Repairs,Low,1680
+CASE-15298,District North,2024-10-29 00:00:00,2024-11-08 00:00:00,RESOLVED,Technical Support,High,240
+CASE-15299,District South,2025-02-04 00:00:00,2025-02-17 00:00:00,RESOLVED,Technical Support,Medium,312
+CASE-15300,District South,2024-07-19 00:00:00,2024-08-06 00:00:00,RESOLVED,Billing Query,High,432
+CASE-15301,District North,2025-09-29 00:00:00,2025-10-06 00:00:00,RESOLVED,Infrastructure Repairs,Critical,168
+CASE-15302,District South,2025-03-09 00:00:00,2025-05-11 00:00:00,RESOLVED,Regulatory Compliance,Critical,1512
+CASE-15303,District North,2025-05-24 00:00:00,2025-06-07 00:00:00,RESOLVED,Account Access,High,336
+CASE-15304,District North,2025-11-24 00:00:00,2025-12-07 00:00:00,RESOLVED,Account Access,Medium,312
+CASE-15305,District South,2024-11-03 00:00:00,2025-01-16 00:00:00,RESOLVED,Regulatory Compliance,Low,1776
+CASE-15306,District North,2024-10-12 00:00:00,2024-10-16 00:00:00,RESOLVED,Technical Support,Critical,96
+CASE-15307,District North,2024-08-01 00:00:00,2024-08-06 00:00:00,RESOLVED,Regulatory Compliance,High,120
+CASE-15308,District North,2025-07-28 00:00:00,2025-08-15 00:00:00,RESOLVED,Regulatory Compliance,Low,432
+CASE-15309,District East,2025-11-13 00:00:00,,IN_PROGRESS,Infrastructure Repairs,Low,
+CASE-15310,District South,2025-12-24 00:00:00,2026-01-07 00:00:00,RESOLVED,Account Access,Medium,336
+CASE-15311,District South,2024-12-07 00:00:00,2024-12-14 00:00:00,RESOLVED,Billing Query,Critical,168
+CASE-15312,District East,2025-09-08 00:00:00,2025-11-20 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1752
+CASE-15313,District South,2025-01-19 00:00:00,2025-02-05 00:00:00,RESOLVED,Technical Support,High,408
+CASE-15314,District South,2025-06-30 00:00:00,2025-07-20 00:00:00,RESOLVED,Technical Support,High,480
+CASE-15315,District East,2025-11-13 00:00:00,2025-12-31 00:00:00,RESOLVED,Regulatory Compliance,Low,1152
+CASE-15316,District South,2025-12-29 00:00:00,2026-01-08 00:00:00,RESOLVED,Technical Support,Medium,240
+CASE-15317,District South,2025-02-22 00:00:00,2025-03-09 00:00:00,RESOLVED,Billing Query,Medium,360
+CASE-15318,District North,2024-09-15 00:00:00,2024-09-27 00:00:00,RESOLVED,Technical Support,Low,288
+CASE-15319,District North,2025-05-14 00:00:00,2025-05-23 00:00:00,RESOLVED,Billing Query,Critical,216
+CASE-15320,District South,2025-09-16 00:00:00,2025-11-25 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1680
+CASE-15321,District East,2025-11-04 00:00:00,2025-11-21 00:00:00,RESOLVED,Technical Support,High,408
+CASE-15322,District South,2025-12-15 00:00:00,2025-12-19 00:00:00,RESOLVED,Billing Query,High,96
+CASE-15323,District North,2025-10-11 00:00:00,2025-10-22 00:00:00,RESOLVED,Billing Query,Low,264
+CASE-15324,District South,2024-12-05 00:00:00,2025-02-12 00:00:00,RESOLVED,Regulatory Compliance,High,1656
+CASE-15325,District North,2025-06-16 00:00:00,2025-06-25 00:00:00,RESOLVED,Account Access,Medium,216
+CASE-15326,District East,2025-10-26 00:00:00,,IN_PROGRESS,Regulatory Compliance,Medium,
+CASE-15327,District South,2025-12-01 00:00:00,2025-12-21 00:00:00,RESOLVED,Billing Query,Medium,480
+CASE-15328,District South,2024-09-29 00:00:00,2024-11-21 00:00:00,RESOLVED,Regulatory Compliance,Low,1272
+CASE-15329,District East,2024-12-18 00:00:00,2024-12-24 00:00:00,RESOLVED,Technical Support,Medium,144
+CASE-15330,District South,2024-12-10 00:00:00,2024-12-26 00:00:00,RESOLVED,Technical Support,High,384
+CASE-15331,District North,2024-11-28 00:00:00,2024-12-12 00:00:00,RESOLVED,Billing Query,Critical,336
+CASE-15332,District East,2025-05-23 00:00:00,2025-08-04 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1752
+CASE-15333,District South,2025-07-17 00:00:00,2025-10-14 00:00:00,RESOLVED,Infrastructure Repairs,Critical,2136
+CASE-15334,District North,2025-05-21 00:00:00,2025-06-02 00:00:00,RESOLVED,Technical Support,High,288
+CASE-15335,District South,2025-12-16 00:00:00,2025-12-23 00:00:00,RESOLVED,Billing Query,Low,168
+CASE-15336,District East,2024-09-26 00:00:00,2024-10-06 00:00:00,RESOLVED,Account Access,High,240
+CASE-15337,District South,2025-12-06 00:00:00,,IN_PROGRESS,Regulatory Compliance,Medium,
+CASE-15338,District East,2024-08-29 00:00:00,2024-10-26 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1392
+CASE-15339,District East,2025-02-07 00:00:00,2025-02-25 00:00:00,RESOLVED,Account Access,Low,432
+CASE-15340,District East,2024-10-11 00:00:00,2024-12-29 00:00:00,RESOLVED,Regulatory Compliance,High,1896
+CASE-15341,District South,2025-03-24 00:00:00,2025-06-01 00:00:00,RESOLVED,Regulatory Compliance,Low,1656
+CASE-15342,District East,2024-07-29 00:00:00,2024-08-04 00:00:00,RESOLVED,Technical Support,Medium,144
+CASE-15343,District South,2025-01-20 00:00:00,2025-01-31 00:00:00,RESOLVED,Account Access,Medium,264
+CASE-15344,District South,2024-10-08 00:00:00,2024-11-29 00:00:00,RESOLVED,Infrastructure Repairs,Low,1248
+CASE-15345,District North,2025-01-29 00:00:00,2025-02-14 00:00:00,RESOLVED,Regulatory Compliance,Medium,384
+CASE-15346,District North,2025-12-03 00:00:00,2025-12-22 00:00:00,RESOLVED,Technical Support,Low,456
+CASE-15347,District South,2025-11-07 00:00:00,2025-12-24 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1128
+CASE-15348,District East,2025-09-05 00:00:00,2025-09-24 00:00:00,RESOLVED,Account Access,Low,456
+CASE-15349,District South,2025-10-20 00:00:00,2025-11-05 00:00:00,RESOLVED,Billing Query,Medium,384
+CASE-15350,District North,2024-07-03 00:00:00,2024-07-22 00:00:00,RESOLVED,Account Access,High,456
+CASE-15351,District South,2025-08-31 00:00:00,2025-10-26 00:00:00,RESOLVED,Regulatory Compliance,Low,1344
+CASE-15352,District North,2024-08-12 00:00:00,2024-08-25 00:00:00,RESOLVED,Regulatory Compliance,Medium,312
+CASE-15353,District East,2024-08-20 00:00:00,2024-09-02 00:00:00,RESOLVED,Account Access,Critical,312
+CASE-15354,District North,2025-02-13 00:00:00,2025-02-18 00:00:00,RESOLVED,Account Access,Critical,120
+CASE-15355,District North,2025-05-01 00:00:00,2025-05-15 00:00:00,RESOLVED,Technical Support,Critical,336
+CASE-15356,District South,2025-10-22 00:00:00,2025-12-25 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1536
+CASE-15357,District North,2025-08-15 00:00:00,2025-08-20 00:00:00,RESOLVED,Account Access,Low,120
+CASE-15358,District South,2025-08-01 00:00:00,2025-08-13 00:00:00,RESOLVED,Technical Support,Low,288
+CASE-15359,District East,2024-07-16 00:00:00,2024-07-27 00:00:00,RESOLVED,Billing Query,Critical,264
+CASE-15360,District South,2024-10-26 00:00:00,2024-11-13 00:00:00,RESOLVED,Technical Support,High,432
+CASE-15361,District East,2024-09-09 00:00:00,2024-09-24 00:00:00,RESOLVED,Billing Query,Low,360
+CASE-15362,District East,2025-01-09 00:00:00,2025-01-25 00:00:00,RESOLVED,Account Access,Low,384
+CASE-15363,District East,2025-10-19 00:00:00,2025-10-23 00:00:00,RESOLVED,Technical Support,Critical,96
+CASE-15364,District South,2024-10-29 00:00:00,2025-01-03 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1584
+CASE-15365,District North,2025-08-12 00:00:00,2025-08-20 00:00:00,RESOLVED,Billing Query,Medium,192
+CASE-15366,District South,2024-07-04 00:00:00,2024-07-12 00:00:00,RESOLVED,Technical Support,Critical,192
+CASE-15367,District North,2024-07-26 00:00:00,2024-08-15 00:00:00,RESOLVED,Billing Query,Critical,480
+CASE-15368,District South,2025-12-09 00:00:00,,IN_PROGRESS,Infrastructure Repairs,High,
+CASE-15369,District North,2025-01-20 00:00:00,2025-02-04 00:00:00,RESOLVED,Account Access,Medium,360
+CASE-15370,District East,2025-01-13 00:00:00,2025-01-19 00:00:00,RESOLVED,Technical Support,High,144
+CASE-15371,District North,2025-10-03 00:00:00,2025-10-14 00:00:00,RESOLVED,Regulatory Compliance,High,264
+CASE-15372,District South,2025-05-15 00:00:00,2025-05-29 00:00:00,RESOLVED,Billing Query,Critical,336
+CASE-15373,District South,2025-06-19 00:00:00,2025-08-10 00:00:00,RESOLVED,Regulatory Compliance,Medium,1248
+CASE-15374,District North,2025-05-08 00:00:00,2025-05-13 00:00:00,RESOLVED,Technical Support,Low,120
+CASE-15375,District North,2025-01-10 00:00:00,2025-01-16 00:00:00,RESOLVED,Technical Support,Medium,144
+CASE-15376,District East,2025-12-08 00:00:00,,IN_PROGRESS,Infrastructure Repairs,High,
+CASE-15377,District East,2025-02-11 00:00:00,2025-04-18 00:00:00,RESOLVED,Regulatory Compliance,Low,1584
+CASE-15378,District East,2025-11-17 00:00:00,,IN_PROGRESS,Regulatory Compliance,Low,
+CASE-15379,District North,2025-01-13 00:00:00,2025-01-18 00:00:00,RESOLVED,Regulatory Compliance,Low,120
+CASE-15380,District South,2024-08-28 00:00:00,2024-11-17 00:00:00,RESOLVED,Regulatory Compliance,Critical,1944
+CASE-15381,District South,2025-03-17 00:00:00,2025-04-02 00:00:00,RESOLVED,Billing Query,Medium,384
+CASE-15382,District North,2025-08-06 00:00:00,2025-08-18 00:00:00,RESOLVED,Infrastructure Repairs,Low,288
+CASE-15383,District East,2025-01-30 00:00:00,2025-02-10 00:00:00,RESOLVED,Technical Support,High,264
+CASE-15384,District South,2024-10-27 00:00:00,2025-01-28 00:00:00,RESOLVED,Regulatory Compliance,High,2232
+CASE-15385,District East,2025-10-12 00:00:00,2025-12-25 00:00:00,RESOLVED,Regulatory Compliance,Critical,1776
+CASE-15386,District East,2024-07-10 00:00:00,2024-09-17 00:00:00,RESOLVED,Regulatory Compliance,Low,1656
+CASE-15387,District South,2025-05-29 00:00:00,2025-06-16 00:00:00,RESOLVED,Technical Support,High,432
+CASE-15388,District East,2025-10-27 00:00:00,2025-11-07 00:00:00,RESOLVED,Technical Support,Low,264
+CASE-15389,District North,2024-12-29 00:00:00,2025-01-10 00:00:00,RESOLVED,Technical Support,Medium,288
+CASE-15390,District East,2025-06-07 00:00:00,2025-09-08 00:00:00,RESOLVED,Regulatory Compliance,Critical,2232
+CASE-15391,District South,2024-10-28 00:00:00,2025-01-30 00:00:00,RESOLVED,Infrastructure Repairs,High,2256
+CASE-15392,District North,2025-12-29 00:00:00,2026-01-03 00:00:00,RESOLVED,Infrastructure Repairs,High,120
+CASE-15393,District East,2025-02-08 00:00:00,2025-04-01 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1248
+CASE-15394,District East,2025-08-01 00:00:00,2025-08-05 00:00:00,RESOLVED,Billing Query,High,96
+CASE-15395,District South,2025-11-08 00:00:00,2025-12-26 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1152
+CASE-15396,District South,2025-05-03 00:00:00,2025-05-22 00:00:00,RESOLVED,Account Access,High,456
+CASE-15397,District South,2024-10-19 00:00:00,2024-10-24 00:00:00,RESOLVED,Billing Query,Low,120
+CASE-15398,District South,2025-08-06 00:00:00,2025-08-19 00:00:00,RESOLVED,Account Access,Critical,312
+CASE-15399,District South,2025-06-25 00:00:00,2025-09-04 00:00:00,RESOLVED,Infrastructure Repairs,High,1704
+CASE-15400,District South,2025-12-07 00:00:00,,IN_PROGRESS,Regulatory Compliance,Medium,
+CASE-15401,District South,2025-08-01 00:00:00,2025-08-11 00:00:00,RESOLVED,Technical Support,Medium,240
+CASE-15402,District South,2025-04-01 00:00:00,2025-04-05 00:00:00,RESOLVED,Account Access,High,96
+CASE-15403,District North,2025-12-02 00:00:00,2025-12-14 00:00:00,RESOLVED,Account Access,Low,288
+CASE-15404,District East,2025-08-31 00:00:00,2025-10-15 00:00:00,RESOLVED,Regulatory Compliance,High,1080
+CASE-15405,District South,2025-08-22 00:00:00,2025-10-10 00:00:00,RESOLVED,Regulatory Compliance,Medium,1176
+CASE-15406,District North,2025-08-24 00:00:00,2025-09-12 00:00:00,RESOLVED,Account Access,Medium,456
+CASE-15407,District North,2025-09-25 00:00:00,2025-10-13 00:00:00,RESOLVED,Account Access,Critical,432
+CASE-15408,District South,2025-10-23 00:00:00,2025-10-28 00:00:00,RESOLVED,Account Access,High,120
+CASE-15409,District East,2024-11-25 00:00:00,2024-12-11 00:00:00,RESOLVED,Technical Support,Critical,384
+CASE-15410,District North,2025-01-05 00:00:00,2025-01-23 00:00:00,RESOLVED,Regulatory Compliance,Critical,432
+CASE-15411,District North,2025-09-22 00:00:00,2025-10-03 00:00:00,RESOLVED,Billing Query,Low,264
+CASE-15412,District South,2025-09-03 00:00:00,2025-09-12 00:00:00,RESOLVED,Billing Query,Medium,216
+CASE-15413,District North,2026-01-04 00:00:00,2026-01-13 00:00:00,RESOLVED,Billing Query,Critical,216
+CASE-15414,District South,2025-02-23 00:00:00,2025-03-05 00:00:00,RESOLVED,Technical Support,Medium,240
+CASE-15415,District East,2024-11-24 00:00:00,2024-12-04 00:00:00,RESOLVED,Technical Support,Low,240
+CASE-15416,District East,2025-03-16 00:00:00,2025-03-28 00:00:00,RESOLVED,Account Access,Medium,288
+CASE-15417,District South,2024-07-29 00:00:00,2024-08-14 00:00:00,RESOLVED,Billing Query,Critical,384
+CASE-15418,District East,2024-07-03 00:00:00,2024-09-11 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1680
+CASE-15419,District East,2025-01-12 00:00:00,2025-03-19 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1584
+CASE-15420,District South,2025-05-27 00:00:00,2025-06-04 00:00:00,RESOLVED,Account Access,Critical,192
+CASE-15421,District East,2024-11-17 00:00:00,2025-02-02 00:00:00,RESOLVED,Infrastructure Repairs,Low,1848
+CASE-15422,District South,2024-08-19 00:00:00,2024-08-24 00:00:00,RESOLVED,Technical Support,Critical,120
+CASE-15423,District South,2025-12-26 00:00:00,,IN_PROGRESS,Infrastructure Repairs,High,
+CASE-15424,District South,2025-06-14 00:00:00,2025-08-13 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1440
+CASE-15425,District North,2025-03-20 00:00:00,2025-03-29 00:00:00,RESOLVED,Billing Query,Low,216
+CASE-15426,District South,2024-11-24 00:00:00,2025-02-10 00:00:00,RESOLVED,Infrastructure Repairs,High,1872
+CASE-15427,District North,2025-09-28 00:00:00,2025-10-15 00:00:00,RESOLVED,Infrastructure Repairs,Medium,408
+CASE-15428,District South,2025-06-07 00:00:00,2025-06-11 00:00:00,RESOLVED,Technical Support,High,96
+CASE-15429,District South,2025-12-25 00:00:00,2026-01-12 00:00:00,RESOLVED,Account Access,Critical,432
+CASE-15430,District East,2025-01-01 00:00:00,2025-02-17 00:00:00,RESOLVED,Regulatory Compliance,Low,1128
+CASE-15431,District North,2024-12-20 00:00:00,2024-12-27 00:00:00,RESOLVED,Account Access,Medium,168
+CASE-15432,District North,2024-08-05 00:00:00,2024-08-11 00:00:00,RESOLVED,Billing Query,Critical,144
+CASE-15433,District East,2025-08-29 00:00:00,2025-10-26 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1392
+CASE-15434,District East,2026-01-04 00:00:00,,IN_PROGRESS,Account Access,Medium,
+CASE-15435,District East,2024-12-11 00:00:00,2024-12-31 00:00:00,RESOLVED,Account Access,Critical,480
+CASE-15436,District South,2025-03-15 00:00:00,2025-03-24 00:00:00,RESOLVED,Technical Support,Low,216
+CASE-15437,District South,2025-08-23 00:00:00,2025-09-01 00:00:00,RESOLVED,Account Access,High,216
+CASE-15438,District East,2025-08-06 00:00:00,2025-08-19 00:00:00,RESOLVED,Billing Query,Critical,312
+CASE-15439,District South,2024-07-09 00:00:00,2024-07-20 00:00:00,RESOLVED,Billing Query,Critical,264
+CASE-15440,District North,2025-10-26 00:00:00,2025-10-30 00:00:00,RESOLVED,Technical Support,Low,96
+CASE-15441,District North,2024-08-12 00:00:00,2024-08-21 00:00:00,RESOLVED,Infrastructure Repairs,Low,216
+CASE-15442,District East,2025-06-12 00:00:00,2025-09-08 00:00:00,RESOLVED,Regulatory Compliance,High,2112
+CASE-15443,District North,2024-11-28 00:00:00,2024-12-07 00:00:00,RESOLVED,Technical Support,Low,216
+CASE-15444,District East,2025-11-13 00:00:00,2025-11-28 00:00:00,RESOLVED,Billing Query,Low,360
+CASE-15445,District South,2024-09-07 00:00:00,2024-11-16 00:00:00,RESOLVED,Infrastructure Repairs,High,1680
+CASE-15446,District South,2024-11-18 00:00:00,2024-11-24 00:00:00,RESOLVED,Account Access,Critical,144
+CASE-15447,District North,2025-08-30 00:00:00,2025-09-07 00:00:00,RESOLVED,Infrastructure Repairs,Critical,192
+CASE-15448,District South,2024-10-09 00:00:00,2024-12-15 00:00:00,RESOLVED,Infrastructure Repairs,Low,1608
+CASE-15449,District North,2025-03-16 00:00:00,2025-03-28 00:00:00,RESOLVED,Regulatory Compliance,Critical,288
+CASE-15450,District North,2025-08-12 00:00:00,2025-08-17 00:00:00,RESOLVED,Billing Query,Medium,120
+CASE-15451,District South,2025-04-26 00:00:00,2025-05-06 00:00:00,RESOLVED,Account Access,High,240
+CASE-15452,District North,2025-12-02 00:00:00,2025-12-21 00:00:00,RESOLVED,Billing Query,High,456
+CASE-15453,District North,2025-08-12 00:00:00,2025-08-16 00:00:00,RESOLVED,Technical Support,Medium,96
+CASE-15454,District South,2025-03-23 00:00:00,2025-04-06 00:00:00,RESOLVED,Billing Query,Low,336
+CASE-15455,District South,2025-02-20 00:00:00,2025-02-28 00:00:00,RESOLVED,Account Access,Medium,192
+CASE-15456,District South,2025-04-01 00:00:00,2025-07-02 00:00:00,RESOLVED,Regulatory Compliance,Low,2208
+CASE-15457,District East,2025-11-25 00:00:00,2025-12-02 00:00:00,RESOLVED,Account Access,High,168
+CASE-15458,District East,2024-10-06 00:00:00,2024-12-13 00:00:00,RESOLVED,Regulatory Compliance,Low,1632
+CASE-15459,District North,2025-11-21 00:00:00,2025-12-10 00:00:00,RESOLVED,Billing Query,Critical,456
+CASE-15460,District East,2024-11-10 00:00:00,2024-11-25 00:00:00,RESOLVED,Technical Support,Low,360
+CASE-15461,District North,2024-08-17 00:00:00,2024-08-24 00:00:00,RESOLVED,Account Access,Medium,168
+CASE-15462,District East,2024-11-07 00:00:00,2024-11-18 00:00:00,RESOLVED,Technical Support,High,264
+CASE-15463,District North,2024-07-04 00:00:00,2024-07-16 00:00:00,RESOLVED,Technical Support,Critical,288
+CASE-15464,District East,2025-06-14 00:00:00,2025-07-04 00:00:00,RESOLVED,Technical Support,Critical,480
+CASE-15465,District North,2025-06-17 00:00:00,2025-07-02 00:00:00,RESOLVED,Account Access,Low,360
+CASE-15466,District South,2025-09-13 00:00:00,2025-09-23 00:00:00,RESOLVED,Billing Query,Low,240
+CASE-15467,District East,2025-04-16 00:00:00,2025-07-08 00:00:00,RESOLVED,Regulatory Compliance,Low,1992
+CASE-15468,District North,2025-06-08 00:00:00,2025-06-26 00:00:00,RESOLVED,Billing Query,Critical,432
+CASE-15469,District South,2025-01-04 00:00:00,2025-01-17 00:00:00,RESOLVED,Billing Query,High,312
+CASE-15470,District East,2025-08-26 00:00:00,2025-10-20 00:00:00,RESOLVED,Regulatory Compliance,Medium,1320
+CASE-15471,District South,2024-09-20 00:00:00,2024-10-10 00:00:00,RESOLVED,Technical Support,High,480
+CASE-15472,District East,2024-12-30 00:00:00,2025-01-12 00:00:00,RESOLVED,Technical Support,Low,312
+CASE-15473,District East,2025-10-04 00:00:00,2025-10-15 00:00:00,RESOLVED,Account Access,Critical,264
+CASE-15474,District East,2025-11-04 00:00:00,2025-12-29 00:00:00,RESOLVED,Regulatory Compliance,Critical,1320
+CASE-15475,District South,2025-05-10 00:00:00,2025-07-06 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1368
+CASE-15476,District East,2025-10-17 00:00:00,2026-01-03 00:00:00,RESOLVED,Infrastructure Repairs,High,1872
+CASE-15477,District South,2025-07-06 00:00:00,2025-07-25 00:00:00,RESOLVED,Technical Support,Critical,456
+CASE-15478,District North,2025-05-11 00:00:00,2025-05-22 00:00:00,RESOLVED,Infrastructure Repairs,Critical,264
+CASE-15479,District East,2024-08-18 00:00:00,2024-08-29 00:00:00,RESOLVED,Billing Query,Medium,264
+CASE-15480,District South,2025-04-30 00:00:00,2025-05-08 00:00:00,RESOLVED,Account Access,Low,192
+CASE-15481,District South,2024-08-21 00:00:00,2024-11-14 00:00:00,RESOLVED,Regulatory Compliance,Critical,2040
+CASE-15482,District North,2024-07-10 00:00:00,2024-07-16 00:00:00,RESOLVED,Billing Query,High,144
+CASE-15483,District South,2025-02-19 00:00:00,2025-05-05 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1800
+CASE-15484,District South,2024-12-19 00:00:00,2025-01-04 00:00:00,RESOLVED,Technical Support,High,384
+CASE-15485,District South,2025-07-10 00:00:00,2025-07-22 00:00:00,RESOLVED,Technical Support,Medium,288
+CASE-15486,District East,2025-02-12 00:00:00,2025-03-01 00:00:00,RESOLVED,Technical Support,Low,408
+CASE-15487,District East,2024-09-25 00:00:00,2024-10-07 00:00:00,RESOLVED,Technical Support,Low,288
+CASE-15488,District East,2025-06-06 00:00:00,2025-06-14 00:00:00,RESOLVED,Billing Query,Low,192
+CASE-15489,District South,2024-10-25 00:00:00,2024-11-12 00:00:00,RESOLVED,Technical Support,Low,432
+CASE-15490,District North,2025-05-15 00:00:00,2025-05-21 00:00:00,RESOLVED,Technical Support,Critical,144
+CASE-15491,District South,2025-09-05 00:00:00,2025-11-25 00:00:00,RESOLVED,Regulatory Compliance,High,1944
+CASE-15492,District North,2025-12-17 00:00:00,2025-12-29 00:00:00,RESOLVED,Billing Query,Low,288
+CASE-15493,District North,2025-02-08 00:00:00,2025-02-22 00:00:00,RESOLVED,Account Access,Medium,336
+CASE-15494,District East,2025-10-03 00:00:00,2025-10-16 00:00:00,RESOLVED,Account Access,High,312
+CASE-15495,District North,2025-05-27 00:00:00,2025-06-13 00:00:00,RESOLVED,Technical Support,Medium,408
+CASE-15496,District East,2025-11-01 00:00:00,2025-12-21 00:00:00,RESOLVED,Regulatory Compliance,Critical,1200
+CASE-15497,District South,2024-12-20 00:00:00,2024-12-29 00:00:00,RESOLVED,Technical Support,Low,216
+CASE-15498,District South,2025-10-20 00:00:00,2025-10-31 00:00:00,RESOLVED,Technical Support,High,264
+CASE-15499,District South,2024-08-13 00:00:00,2024-11-12 00:00:00,RESOLVED,Infrastructure Repairs,Low,2184
+CASE-15500,District North,2024-08-08 00:00:00,2024-08-13 00:00:00,RESOLVED,Technical Support,Low,120
+CASE-15501,District South,2025-08-21 00:00:00,2025-10-09 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1176
+CASE-15502,District East,2024-11-27 00:00:00,2025-02-08 00:00:00,RESOLVED,Infrastructure Repairs,High,1752
+CASE-15503,District East,2025-05-29 00:00:00,2025-08-02 00:00:00,RESOLVED,Regulatory Compliance,Medium,1560
+CASE-15504,District South,2024-12-28 00:00:00,2025-01-08 00:00:00,RESOLVED,Billing Query,High,264
+CASE-15505,District North,2024-11-25 00:00:00,2024-11-30 00:00:00,RESOLVED,Regulatory Compliance,Critical,120
+CASE-15506,District East,2025-07-08 00:00:00,2025-09-08 00:00:00,RESOLVED,Regulatory Compliance,Critical,1488
+CASE-15507,District East,2025-05-10 00:00:00,2025-05-21 00:00:00,RESOLVED,Technical Support,Medium,264
+CASE-15508,District East,2024-07-20 00:00:00,2024-08-01 00:00:00,RESOLVED,Account Access,Critical,288
+CASE-15509,District South,2025-06-21 00:00:00,2025-06-30 00:00:00,RESOLVED,Technical Support,Medium,216
+CASE-15510,District East,2025-06-08 00:00:00,2025-08-21 00:00:00,RESOLVED,Regulatory Compliance,Medium,1776
+CASE-15511,District North,2025-02-12 00:00:00,2025-02-23 00:00:00,RESOLVED,Technical Support,Low,264
+CASE-15512,District North,2025-04-10 00:00:00,2025-04-24 00:00:00,RESOLVED,Regulatory Compliance,Medium,336
+CASE-15513,District North,2025-01-02 00:00:00,2025-01-13 00:00:00,RESOLVED,Technical Support,Low,264
+CASE-15514,District South,2024-12-31 00:00:00,2025-02-23 00:00:00,RESOLVED,Infrastructure Repairs,Low,1296
+CASE-15515,District South,2024-07-23 00:00:00,2024-10-16 00:00:00,RESOLVED,Regulatory Compliance,High,2040
+CASE-15516,District East,2025-01-12 00:00:00,2025-01-30 00:00:00,RESOLVED,Account Access,High,432
+CASE-15517,District North,2025-02-21 00:00:00,2025-03-08 00:00:00,RESOLVED,Billing Query,Medium,360
+CASE-15518,District North,2025-08-14 00:00:00,2025-08-19 00:00:00,RESOLVED,Infrastructure Repairs,Low,120
+CASE-15519,District North,2025-05-31 00:00:00,2025-06-07 00:00:00,RESOLVED,Technical Support,Medium,168
+CASE-15520,District North,2025-07-10 00:00:00,2025-07-25 00:00:00,RESOLVED,Regulatory Compliance,Low,360
+CASE-15521,District South,2024-08-25 00:00:00,2024-09-06 00:00:00,RESOLVED,Account Access,Critical,288
+CASE-15522,District East,2024-12-03 00:00:00,2024-12-11 00:00:00,RESOLVED,Billing Query,High,192
+CASE-15523,District East,2025-08-07 00:00:00,2025-10-10 00:00:00,RESOLVED,Infrastructure Repairs,High,1536
+CASE-15524,District North,2025-07-16 00:00:00,2025-07-31 00:00:00,RESOLVED,Billing Query,Medium,360
+CASE-15525,District North,2025-02-24 00:00:00,2025-03-16 00:00:00,RESOLVED,Technical Support,High,480
+CASE-15526,District North,2024-10-02 00:00:00,2024-10-13 00:00:00,RESOLVED,Regulatory Compliance,Low,264
+CASE-15527,District East,2025-06-23 00:00:00,2025-09-21 00:00:00,RESOLVED,Infrastructure Repairs,Low,2160
+CASE-15528,District East,2025-03-18 00:00:00,2025-03-24 00:00:00,RESOLVED,Technical Support,High,144
+CASE-15529,District East,2025-06-07 00:00:00,2025-09-04 00:00:00,RESOLVED,Regulatory Compliance,Low,2136
+CASE-15530,District South,2025-11-21 00:00:00,2026-01-12 00:00:00,RESOLVED,Infrastructure Repairs,High,1248
+CASE-15531,District South,2024-12-25 00:00:00,2025-03-12 00:00:00,RESOLVED,Regulatory Compliance,Medium,1848
+CASE-15532,District East,2025-08-24 00:00:00,2025-09-04 00:00:00,RESOLVED,Technical Support,High,264
+CASE-15533,District North,2025-08-25 00:00:00,2025-09-02 00:00:00,RESOLVED,Regulatory Compliance,Low,192
+CASE-15534,District North,2025-09-16 00:00:00,2025-09-27 00:00:00,RESOLVED,Account Access,High,264
+CASE-15535,District South,2024-07-01 00:00:00,2024-07-19 00:00:00,RESOLVED,Technical Support,Low,432
+CASE-15536,District South,2024-08-12 00:00:00,2024-08-25 00:00:00,RESOLVED,Billing Query,High,312
+CASE-15537,District North,2025-07-30 00:00:00,2025-08-19 00:00:00,RESOLVED,Billing Query,High,480
+CASE-15538,District South,2025-10-15 00:00:00,2025-12-03 00:00:00,RESOLVED,Regulatory Compliance,Critical,1176
+CASE-15539,District South,2025-09-06 00:00:00,2025-09-10 00:00:00,RESOLVED,Technical Support,Medium,96
+CASE-15540,District East,2024-10-20 00:00:00,2024-10-25 00:00:00,RESOLVED,Billing Query,Low,120
+CASE-15541,District North,2024-10-07 00:00:00,2024-10-12 00:00:00,RESOLVED,Infrastructure Repairs,Critical,120
+CASE-15542,District East,2025-11-10 00:00:00,2025-11-30 00:00:00,RESOLVED,Technical Support,Medium,480
+CASE-15543,District East,2026-01-02 00:00:00,2026-01-12 00:00:00,RESOLVED,Account Access,Low,240
+CASE-15544,District North,2024-10-26 00:00:00,2024-11-11 00:00:00,RESOLVED,Infrastructure Repairs,Critical,384
+CASE-15545,District North,2025-08-22 00:00:00,2025-09-11 00:00:00,RESOLVED,Account Access,Low,480
+CASE-15546,District South,2024-09-29 00:00:00,2024-10-19 00:00:00,RESOLVED,Account Access,High,480
+CASE-15547,District East,2024-08-16 00:00:00,2024-10-22 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1608
+CASE-15548,District East,2025-06-08 00:00:00,2025-06-24 00:00:00,RESOLVED,Billing Query,Critical,384
+CASE-15549,District East,2025-07-25 00:00:00,2025-08-13 00:00:00,RESOLVED,Account Access,Medium,456
+CASE-15550,District North,2024-07-13 00:00:00,2024-08-01 00:00:00,RESOLVED,Account Access,Low,456
+CASE-15551,District North,2024-07-02 00:00:00,2024-07-09 00:00:00,RESOLVED,Regulatory Compliance,Medium,168
+CASE-15552,District East,2024-12-06 00:00:00,2025-03-01 00:00:00,RESOLVED,Infrastructure Repairs,Critical,2040
+CASE-15553,District North,2025-06-26 00:00:00,2025-07-13 00:00:00,RESOLVED,Regulatory Compliance,Medium,408
+CASE-15554,District South,2025-12-11 00:00:00,2025-12-22 00:00:00,RESOLVED,Billing Query,Critical,264
+CASE-15555,District East,2024-08-20 00:00:00,2024-09-05 00:00:00,RESOLVED,Billing Query,Medium,384
+CASE-15556,District East,2024-10-14 00:00:00,2025-01-08 00:00:00,RESOLVED,Regulatory Compliance,High,2064
+CASE-15557,District South,2025-01-26 00:00:00,2025-04-07 00:00:00,RESOLVED,Infrastructure Repairs,High,1704
+CASE-15558,District South,2025-08-01 00:00:00,2025-08-20 00:00:00,RESOLVED,Billing Query,High,456
+CASE-15559,District South,2025-09-19 00:00:00,2025-10-05 00:00:00,RESOLVED,Account Access,Low,384
+CASE-15560,District East,2025-10-04 00:00:00,2025-10-19 00:00:00,RESOLVED,Account Access,Critical,360
+CASE-15561,District North,2025-11-16 00:00:00,2025-11-23 00:00:00,RESOLVED,Account Access,High,168
+CASE-15562,District North,2025-06-28 00:00:00,2025-07-15 00:00:00,RESOLVED,Regulatory Compliance,High,408
+CASE-15563,District North,2025-08-16 00:00:00,2025-08-26 00:00:00,RESOLVED,Infrastructure Repairs,High,240
+CASE-15564,District South,2025-11-28 00:00:00,2025-12-03 00:00:00,RESOLVED,Technical Support,Low,120
+CASE-15565,District East,2024-11-28 00:00:00,2025-01-13 00:00:00,RESOLVED,Regulatory Compliance,Medium,1104
+CASE-15566,District East,2025-06-23 00:00:00,2025-07-13 00:00:00,RESOLVED,Billing Query,Medium,480
+CASE-15567,District South,2025-02-05 00:00:00,2025-04-06 00:00:00,RESOLVED,Regulatory Compliance,High,1440
+CASE-15568,District South,2025-03-05 00:00:00,2025-04-20 00:00:00,RESOLVED,Regulatory Compliance,Critical,1104
+CASE-15569,District East,2025-07-23 00:00:00,2025-08-11 00:00:00,RESOLVED,Technical Support,Low,456
+CASE-15570,District East,2024-10-19 00:00:00,2024-10-28 00:00:00,RESOLVED,Account Access,Critical,216
+CASE-15571,District South,2025-04-16 00:00:00,2025-05-05 00:00:00,RESOLVED,Billing Query,High,456
+CASE-15572,District East,2024-10-14 00:00:00,2024-10-22 00:00:00,RESOLVED,Technical Support,Low,192
+CASE-15573,District South,2025-07-19 00:00:00,2025-08-01 00:00:00,RESOLVED,Billing Query,Medium,312
+CASE-15574,District South,2024-08-29 00:00:00,2024-11-03 00:00:00,RESOLVED,Infrastructure Repairs,Low,1584
+CASE-15575,District South,2025-12-02 00:00:00,2025-12-07 00:00:00,RESOLVED,Account Access,Low,120
+CASE-15576,District East,2025-11-20 00:00:00,2025-12-06 00:00:00,RESOLVED,Account Access,Medium,384
+CASE-15577,District East,2025-12-15 00:00:00,,IN_PROGRESS,Regulatory Compliance,Medium,
+CASE-15578,District South,2025-07-22 00:00:00,2025-07-29 00:00:00,RESOLVED,Technical Support,High,168
+CASE-15579,District South,2025-01-24 00:00:00,2025-02-06 00:00:00,RESOLVED,Technical Support,Low,312
+CASE-15580,District North,2024-08-30 00:00:00,2024-09-03 00:00:00,RESOLVED,Account Access,Medium,96
+CASE-15581,District North,2025-04-25 00:00:00,2025-05-06 00:00:00,RESOLVED,Account Access,Low,264
+CASE-15582,District South,2025-02-17 00:00:00,2025-02-21 00:00:00,RESOLVED,Technical Support,High,96
+CASE-15583,District South,2025-09-22 00:00:00,2025-12-12 00:00:00,RESOLVED,Infrastructure Repairs,Low,1944
+CASE-15584,District East,2025-04-04 00:00:00,2025-06-14 00:00:00,RESOLVED,Regulatory Compliance,High,1704
+CASE-15585,District South,2025-01-16 00:00:00,2025-01-31 00:00:00,RESOLVED,Technical Support,Critical,360
+CASE-15586,District North,2024-12-08 00:00:00,2024-12-16 00:00:00,RESOLVED,Account Access,Critical,192
+CASE-15587,District South,2025-06-01 00:00:00,2025-06-17 00:00:00,RESOLVED,Technical Support,Critical,384
+CASE-15588,District North,2024-11-08 00:00:00,2024-11-19 00:00:00,RESOLVED,Billing Query,Medium,264
+CASE-15589,District North,2025-04-20 00:00:00,2025-04-25 00:00:00,RESOLVED,Technical Support,Medium,120
+CASE-15590,District South,2025-10-06 00:00:00,2025-11-26 00:00:00,RESOLVED,Regulatory Compliance,Critical,1224
+CASE-15591,District North,2025-07-13 00:00:00,2025-08-02 00:00:00,RESOLVED,Infrastructure Repairs,Low,480
+CASE-15592,District East,2024-10-13 00:00:00,2024-11-02 00:00:00,RESOLVED,Billing Query,High,480
+CASE-15593,District East,2025-06-10 00:00:00,2025-06-16 00:00:00,RESOLVED,Technical Support,Low,144
+CASE-15594,District South,2024-08-14 00:00:00,2024-11-12 00:00:00,RESOLVED,Regulatory Compliance,Critical,2160
+CASE-15595,District East,2025-02-08 00:00:00,2025-02-16 00:00:00,RESOLVED,Billing Query,Medium,192
+CASE-15596,District South,2025-04-09 00:00:00,2025-04-28 00:00:00,RESOLVED,Account Access,High,456
+CASE-15597,District East,2025-07-26 00:00:00,2025-08-05 00:00:00,RESOLVED,Account Access,Low,240
+CASE-15598,District South,2024-11-21 00:00:00,2024-12-10 00:00:00,RESOLVED,Billing Query,High,456
+CASE-15599,District South,2025-04-15 00:00:00,2025-04-28 00:00:00,RESOLVED,Account Access,High,312
+CASE-15600,District South,2024-11-26 00:00:00,2024-12-05 00:00:00,RESOLVED,Technical Support,Low,216
+CASE-15601,District South,2025-03-15 00:00:00,2025-03-31 00:00:00,RESOLVED,Account Access,Medium,384
+CASE-15602,District North,2025-10-16 00:00:00,2025-10-27 00:00:00,RESOLVED,Billing Query,Medium,264
+CASE-15603,District South,2025-07-11 00:00:00,2025-07-16 00:00:00,RESOLVED,Billing Query,High,120
+CASE-15604,District North,2025-12-28 00:00:00,2026-01-02 00:00:00,RESOLVED,Billing Query,Low,120
+CASE-15605,District East,2025-07-25 00:00:00,2025-08-01 00:00:00,RESOLVED,Technical Support,Critical,168
+CASE-15606,District South,2025-08-23 00:00:00,2025-08-27 00:00:00,RESOLVED,Billing Query,Medium,96
+CASE-15607,District South,2025-03-28 00:00:00,2025-04-15 00:00:00,RESOLVED,Billing Query,Low,432
+CASE-15608,District North,2024-10-13 00:00:00,2024-10-21 00:00:00,RESOLVED,Account Access,Low,192
+CASE-15609,District East,2024-11-24 00:00:00,2025-01-27 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1536
+CASE-15610,District East,2025-02-02 00:00:00,2025-04-06 00:00:00,RESOLVED,Regulatory Compliance,Critical,1512
+CASE-15611,District North,2025-03-26 00:00:00,2025-04-01 00:00:00,RESOLVED,Billing Query,Medium,144
+CASE-15612,District South,2024-09-10 00:00:00,2024-09-30 00:00:00,RESOLVED,Billing Query,Medium,480
+CASE-15613,District North,2025-05-16 00:00:00,2025-05-20 00:00:00,RESOLVED,Billing Query,Low,96
+CASE-15614,District South,2024-12-08 00:00:00,2024-12-22 00:00:00,RESOLVED,Billing Query,Medium,336
+CASE-15615,District East,2024-07-03 00:00:00,2024-07-16 00:00:00,RESOLVED,Billing Query,Critical,312
+CASE-15616,District South,2025-11-27 00:00:00,,IN_PROGRESS,Regulatory Compliance,Low,
+CASE-15617,District South,2024-08-18 00:00:00,2024-09-03 00:00:00,RESOLVED,Billing Query,High,384
+CASE-15618,District South,2025-11-28 00:00:00,2025-12-16 00:00:00,RESOLVED,Billing Query,High,432
+CASE-15619,District East,2024-07-23 00:00:00,2024-08-02 00:00:00,RESOLVED,Technical Support,Low,240
+CASE-15620,District North,2025-08-04 00:00:00,2025-08-16 00:00:00,RESOLVED,Infrastructure Repairs,High,288
+CASE-15621,District South,2024-12-04 00:00:00,2025-02-16 00:00:00,RESOLVED,Regulatory Compliance,Medium,1776
+CASE-15622,District South,2024-08-25 00:00:00,2024-11-07 00:00:00,RESOLVED,Regulatory Compliance,High,1776
+CASE-15623,District East,2025-02-13 00:00:00,2025-04-12 00:00:00,RESOLVED,Infrastructure Repairs,Low,1392
+CASE-15624,District South,2025-12-20 00:00:00,,IN_PROGRESS,Infrastructure Repairs,High,
+CASE-15625,District North,2025-03-10 00:00:00,2025-03-17 00:00:00,RESOLVED,Account Access,Medium,168
+CASE-15626,District East,2025-04-22 00:00:00,2025-04-28 00:00:00,RESOLVED,Technical Support,Critical,144
+CASE-15627,District North,2024-09-11 00:00:00,2024-09-15 00:00:00,RESOLVED,Regulatory Compliance,High,96
+CASE-15628,District South,2024-12-19 00:00:00,2025-01-05 00:00:00,RESOLVED,Billing Query,Medium,408
+CASE-15629,District South,2024-09-05 00:00:00,2024-12-03 00:00:00,RESOLVED,Infrastructure Repairs,Medium,2136
+CASE-15630,District East,2025-06-22 00:00:00,2025-07-11 00:00:00,RESOLVED,Account Access,Low,456
+CASE-15631,District South,2024-08-07 00:00:00,2024-08-13 00:00:00,RESOLVED,Technical Support,Low,144
+CASE-15632,District North,2025-06-06 00:00:00,2025-06-19 00:00:00,RESOLVED,Account Access,Critical,312
+CASE-15633,District South,2025-05-26 00:00:00,2025-06-06 00:00:00,RESOLVED,Billing Query,Medium,264
+CASE-15634,District South,2025-04-22 00:00:00,2025-04-26 00:00:00,RESOLVED,Billing Query,Critical,96
+CASE-15635,District North,2025-04-24 00:00:00,2025-05-14 00:00:00,RESOLVED,Infrastructure Repairs,Critical,480
+CASE-15636,District South,2025-07-23 00:00:00,2025-10-25 00:00:00,RESOLVED,Regulatory Compliance,High,2256
+CASE-15637,District East,2025-12-03 00:00:00,2025-12-15 00:00:00,RESOLVED,Account Access,High,288
+CASE-15638,District East,2024-07-13 00:00:00,2024-07-24 00:00:00,RESOLVED,Billing Query,Critical,264
+CASE-15639,District South,2024-08-24 00:00:00,2024-09-11 00:00:00,RESOLVED,Billing Query,Low,432
+CASE-15640,District South,2025-09-29 00:00:00,2025-10-18 00:00:00,RESOLVED,Billing Query,Low,456
+CASE-15641,District North,2025-05-14 00:00:00,2025-05-24 00:00:00,RESOLVED,Regulatory Compliance,High,240
+CASE-15642,District North,2025-12-23 00:00:00,2025-12-30 00:00:00,RESOLVED,Billing Query,Critical,168
+CASE-15643,District North,2024-10-18 00:00:00,2024-11-04 00:00:00,RESOLVED,Billing Query,Critical,408
+CASE-15644,District North,2024-07-25 00:00:00,2024-08-03 00:00:00,RESOLVED,Billing Query,High,216
+CASE-15645,District North,2025-04-27 00:00:00,2025-05-03 00:00:00,RESOLVED,Infrastructure Repairs,High,144
+CASE-15646,District South,2025-10-02 00:00:00,2025-12-03 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1488
+CASE-15647,District North,2025-12-14 00:00:00,2025-12-27 00:00:00,RESOLVED,Technical Support,Medium,312
+CASE-15648,District East,2025-06-16 00:00:00,2025-07-01 00:00:00,RESOLVED,Account Access,Critical,360
+CASE-15649,District North,2025-11-04 00:00:00,2025-11-08 00:00:00,RESOLVED,Technical Support,Low,96
+CASE-15650,District North,2025-03-07 00:00:00,2025-03-11 00:00:00,RESOLVED,Technical Support,High,96
+CASE-15651,District North,2025-07-29 00:00:00,2025-08-14 00:00:00,RESOLVED,Infrastructure Repairs,Medium,384
+CASE-15652,District South,2024-10-23 00:00:00,2024-11-11 00:00:00,RESOLVED,Technical Support,Critical,456
+CASE-15653,District East,2024-10-15 00:00:00,2024-12-28 00:00:00,RESOLVED,Regulatory Compliance,Medium,1776
+CASE-15654,District North,2025-09-11 00:00:00,2025-09-19 00:00:00,RESOLVED,Account Access,High,192
+CASE-15655,District South,2024-12-03 00:00:00,2024-12-13 00:00:00,RESOLVED,Account Access,Critical,240
+CASE-15656,District East,2025-12-21 00:00:00,2026-01-06 00:00:00,RESOLVED,Account Access,High,384
+CASE-15657,District South,2025-11-03 00:00:00,2025-11-19 00:00:00,RESOLVED,Technical Support,Medium,384
+CASE-15658,District East,2025-03-25 00:00:00,2025-06-22 00:00:00,RESOLVED,Regulatory Compliance,Low,2136
+CASE-15659,District North,2025-01-22 00:00:00,2025-01-29 00:00:00,RESOLVED,Technical Support,High,168
+CASE-15660,District South,2025-09-24 00:00:00,2025-09-29 00:00:00,RESOLVED,Account Access,Critical,120
+CASE-15661,District South,2025-07-08 00:00:00,2025-07-15 00:00:00,RESOLVED,Billing Query,High,168
+CASE-15662,District South,2025-10-17 00:00:00,2025-10-25 00:00:00,RESOLVED,Technical Support,High,192
+CASE-15663,District North,2024-11-17 00:00:00,2024-12-01 00:00:00,RESOLVED,Billing Query,Critical,336
+CASE-15664,District North,2025-07-15 00:00:00,2025-07-27 00:00:00,RESOLVED,Regulatory Compliance,Medium,288
+CASE-15665,District South,2025-01-30 00:00:00,2025-04-22 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1968
+CASE-15666,District East,2024-07-16 00:00:00,2024-07-23 00:00:00,RESOLVED,Account Access,Critical,168
+CASE-15667,District South,2025-11-10 00:00:00,2025-12-25 00:00:00,RESOLVED,Infrastructure Repairs,High,1080
+CASE-15668,District North,2025-03-14 00:00:00,2025-03-22 00:00:00,RESOLVED,Account Access,Medium,192
+CASE-15669,District South,2025-08-12 00:00:00,2025-08-20 00:00:00,RESOLVED,Billing Query,Critical,192
+CASE-15670,District South,2024-08-26 00:00:00,2024-10-31 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1584
+CASE-15671,District North,2025-08-03 00:00:00,2025-08-08 00:00:00,RESOLVED,Account Access,Medium,120
+CASE-15672,District North,2024-10-22 00:00:00,2024-10-27 00:00:00,RESOLVED,Billing Query,Low,120
+CASE-15673,District North,2024-09-14 00:00:00,2024-10-01 00:00:00,RESOLVED,Infrastructure Repairs,Critical,408
+CASE-15674,District North,2025-01-14 00:00:00,2025-01-26 00:00:00,RESOLVED,Account Access,Critical,288
+CASE-15675,District South,2024-11-20 00:00:00,2024-11-26 00:00:00,RESOLVED,Account Access,Low,144
+CASE-15676,District North,2025-12-07 00:00:00,2025-12-15 00:00:00,RESOLVED,Billing Query,Low,192
+CASE-15677,District East,2025-07-20 00:00:00,2025-07-25 00:00:00,RESOLVED,Technical Support,High,120
+CASE-15678,District East,2025-11-02 00:00:00,2025-11-10 00:00:00,RESOLVED,Account Access,Critical,192
+CASE-15679,District North,2024-09-01 00:00:00,2024-09-13 00:00:00,RESOLVED,Technical Support,Low,288
+CASE-15680,District East,2025-11-18 00:00:00,,IN_PROGRESS,Infrastructure Repairs,Low,
+CASE-15681,District South,2025-07-07 00:00:00,2025-07-21 00:00:00,RESOLVED,Technical Support,Critical,336
+CASE-15682,District East,2024-11-19 00:00:00,2025-01-11 00:00:00,RESOLVED,Regulatory Compliance,Low,1272
+CASE-15683,District North,2024-11-21 00:00:00,2024-11-25 00:00:00,RESOLVED,Account Access,Medium,96
+CASE-15684,District South,2025-12-21 00:00:00,2026-01-06 00:00:00,RESOLVED,Technical Support,Low,384
+CASE-15685,District South,2025-07-29 00:00:00,2025-08-04 00:00:00,RESOLVED,Billing Query,Critical,144
+CASE-15686,District East,2024-12-07 00:00:00,2024-12-17 00:00:00,RESOLVED,Technical Support,Low,240
+CASE-15687,District South,2025-09-20 00:00:00,2025-12-12 00:00:00,RESOLVED,Infrastructure Repairs,Low,1992
+CASE-15688,District North,2025-05-21 00:00:00,2025-05-27 00:00:00,RESOLVED,Regulatory Compliance,Medium,144
+CASE-15689,District South,2025-04-07 00:00:00,2025-05-22 00:00:00,RESOLVED,Regulatory Compliance,Critical,1080
+CASE-15690,District North,2024-09-08 00:00:00,2024-09-19 00:00:00,RESOLVED,Technical Support,Medium,264
+CASE-15691,District East,2024-11-21 00:00:00,2024-11-29 00:00:00,RESOLVED,Technical Support,High,192
+CASE-15692,District East,2024-10-13 00:00:00,2024-12-08 00:00:00,RESOLVED,Regulatory Compliance,Critical,1344
+CASE-15693,District South,2025-10-16 00:00:00,2025-10-28 00:00:00,RESOLVED,Account Access,Medium,288
+CASE-15694,District East,2024-12-17 00:00:00,2024-12-26 00:00:00,RESOLVED,Account Access,High,216
+CASE-15695,District South,2025-03-21 00:00:00,2025-04-02 00:00:00,RESOLVED,Technical Support,Critical,288
+CASE-15696,District South,2025-03-12 00:00:00,2025-03-29 00:00:00,RESOLVED,Account Access,High,408
+CASE-15697,District East,2025-12-02 00:00:00,2025-12-09 00:00:00,RESOLVED,Account Access,Critical,168
+CASE-15698,District North,2025-02-13 00:00:00,2025-02-24 00:00:00,RESOLVED,Billing Query,High,264
+CASE-15699,District North,2024-07-25 00:00:00,2024-08-14 00:00:00,RESOLVED,Regulatory Compliance,High,480
+CASE-15700,District North,2025-11-03 00:00:00,2025-11-09 00:00:00,RESOLVED,Infrastructure Repairs,Critical,144
+CASE-15701,District South,2024-08-27 00:00:00,2024-11-29 00:00:00,RESOLVED,Infrastructure Repairs,High,2256
+CASE-15702,District East,2025-11-06 00:00:00,,IN_PROGRESS,Regulatory Compliance,Medium,
+CASE-15703,District South,2024-12-23 00:00:00,2025-01-07 00:00:00,RESOLVED,Account Access,Low,360
+CASE-15704,District East,2024-07-17 00:00:00,2024-07-29 00:00:00,RESOLVED,Billing Query,Medium,288
+CASE-15705,District South,2024-12-20 00:00:00,2024-12-27 00:00:00,RESOLVED,Technical Support,Critical,168
+CASE-15706,District South,2025-08-09 00:00:00,2025-08-13 00:00:00,RESOLVED,Technical Support,Critical,96
+CASE-15707,District North,2025-05-28 00:00:00,2025-06-17 00:00:00,RESOLVED,Technical Support,Medium,480
+CASE-15708,District South,2024-12-27 00:00:00,2025-01-10 00:00:00,RESOLVED,Billing Query,Low,336
+CASE-15709,District South,2025-10-23 00:00:00,2025-11-03 00:00:00,RESOLVED,Account Access,Critical,264
+CASE-15710,District East,2025-07-03 00:00:00,2025-09-17 00:00:00,RESOLVED,Regulatory Compliance,Medium,1824
+CASE-15711,District East,2024-09-08 00:00:00,2024-11-28 00:00:00,RESOLVED,Infrastructure Repairs,High,1944
+CASE-15712,District East,2025-10-06 00:00:00,2025-10-18 00:00:00,RESOLVED,Technical Support,High,288
+CASE-15713,District East,2024-09-04 00:00:00,2024-09-23 00:00:00,RESOLVED,Billing Query,Low,456
+CASE-15714,District East,2025-10-10 00:00:00,2025-10-14 00:00:00,RESOLVED,Technical Support,Critical,96
+CASE-15715,District North,2024-11-29 00:00:00,2024-12-14 00:00:00,RESOLVED,Account Access,Critical,360
+CASE-15716,District South,2024-10-15 00:00:00,2024-12-05 00:00:00,RESOLVED,Regulatory Compliance,Critical,1224
+CASE-15717,District North,2024-12-12 00:00:00,2024-12-22 00:00:00,RESOLVED,Infrastructure Repairs,High,240
+CASE-15718,District North,2024-08-13 00:00:00,2024-08-28 00:00:00,RESOLVED,Billing Query,Low,360
+CASE-15719,District South,2025-12-03 00:00:00,2025-12-11 00:00:00,RESOLVED,Technical Support,Low,192
+CASE-15720,District East,2024-11-20 00:00:00,2024-12-10 00:00:00,RESOLVED,Technical Support,High,480
+CASE-15721,District South,2024-10-22 00:00:00,2024-10-27 00:00:00,RESOLVED,Technical Support,Medium,120
+CASE-15722,District South,2024-09-24 00:00:00,2024-10-03 00:00:00,RESOLVED,Account Access,Medium,216
+CASE-15723,District East,2025-09-11 00:00:00,2025-11-17 00:00:00,RESOLVED,Regulatory Compliance,Medium,1608
+CASE-15724,District South,2024-11-30 00:00:00,2024-12-09 00:00:00,RESOLVED,Account Access,High,216
+CASE-15725,District North,2024-07-07 00:00:00,2024-07-13 00:00:00,RESOLVED,Regulatory Compliance,Medium,144
+CASE-15726,District East,2025-04-29 00:00:00,2025-06-21 00:00:00,RESOLVED,Regulatory Compliance,Low,1272
+CASE-15727,District East,2024-09-10 00:00:00,2024-11-21 00:00:00,RESOLVED,Regulatory Compliance,High,1728
+CASE-15728,District East,2025-09-14 00:00:00,2025-09-24 00:00:00,RESOLVED,Technical Support,Critical,240
+CASE-15729,District East,2024-09-06 00:00:00,2024-10-31 00:00:00,RESOLVED,Regulatory Compliance,High,1320
+CASE-15730,District East,2025-06-05 00:00:00,2025-07-25 00:00:00,RESOLVED,Infrastructure Repairs,High,1200
+CASE-15731,District East,2025-07-08 00:00:00,2025-07-14 00:00:00,RESOLVED,Billing Query,Low,144
+CASE-15732,District North,2025-05-07 00:00:00,2025-05-19 00:00:00,RESOLVED,Account Access,Low,288
+CASE-15733,District East,2025-09-13 00:00:00,2025-09-22 00:00:00,RESOLVED,Technical Support,Medium,216
+CASE-15734,District North,2025-01-31 00:00:00,2025-02-17 00:00:00,RESOLVED,Billing Query,Low,408
+CASE-15735,District North,2024-11-10 00:00:00,2024-11-21 00:00:00,RESOLVED,Regulatory Compliance,Medium,264
+CASE-15736,District South,2025-12-24 00:00:00,2026-01-04 00:00:00,RESOLVED,Billing Query,Medium,264
+CASE-15737,District North,2024-11-23 00:00:00,2024-12-05 00:00:00,RESOLVED,Technical Support,High,288
+CASE-15738,District North,2025-01-26 00:00:00,2025-02-02 00:00:00,RESOLVED,Regulatory Compliance,High,168
+CASE-15739,District South,2024-07-31 00:00:00,2024-08-07 00:00:00,RESOLVED,Account Access,Medium,168
+CASE-15740,District South,2024-11-04 00:00:00,2025-01-15 00:00:00,RESOLVED,Regulatory Compliance,Medium,1728
+CASE-15741,District South,2025-10-26 00:00:00,2025-11-08 00:00:00,RESOLVED,Account Access,Critical,312
+CASE-15742,District North,2024-07-02 00:00:00,2024-07-14 00:00:00,RESOLVED,Technical Support,Medium,288
+CASE-15743,District South,2024-09-04 00:00:00,2024-10-20 00:00:00,RESOLVED,Infrastructure Repairs,High,1104
+CASE-15744,District South,2025-08-05 00:00:00,2025-08-17 00:00:00,RESOLVED,Billing Query,Critical,288
+CASE-15745,District East,2024-08-01 00:00:00,2024-10-28 00:00:00,RESOLVED,Regulatory Compliance,Low,2112
+CASE-15746,District East,2025-06-05 00:00:00,2025-08-24 00:00:00,RESOLVED,Infrastructure Repairs,High,1920
+CASE-15747,District North,2024-10-06 00:00:00,2024-10-25 00:00:00,RESOLVED,Billing Query,High,456
+CASE-15748,District South,2025-08-27 00:00:00,2025-11-24 00:00:00,RESOLVED,Infrastructure Repairs,Medium,2136
+CASE-15749,District North,2024-11-10 00:00:00,2024-11-23 00:00:00,RESOLVED,Account Access,Low,312
+CASE-15750,District North,2024-07-07 00:00:00,2024-07-21 00:00:00,RESOLVED,Billing Query,High,336
+CASE-15751,District North,2025-08-30 00:00:00,2025-09-06 00:00:00,RESOLVED,Account Access,Critical,168
+CASE-15752,District East,2025-06-03 00:00:00,2025-06-12 00:00:00,RESOLVED,Technical Support,Low,216
+CASE-15753,District East,2024-12-11 00:00:00,2025-03-10 00:00:00,RESOLVED,Infrastructure Repairs,High,2136
+CASE-15754,District North,2024-08-19 00:00:00,2024-09-02 00:00:00,RESOLVED,Technical Support,Medium,336
+CASE-15755,District East,2025-10-10 00:00:00,2025-10-28 00:00:00,RESOLVED,Account Access,Medium,432
+CASE-15756,District East,2025-06-24 00:00:00,2025-08-25 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1488
+CASE-15757,District East,2025-11-21 00:00:00,2025-12-07 00:00:00,RESOLVED,Billing Query,High,384
+CASE-15758,District North,2025-07-08 00:00:00,2025-07-13 00:00:00,RESOLVED,Infrastructure Repairs,Medium,120
+CASE-15759,District North,2025-06-03 00:00:00,2025-06-12 00:00:00,RESOLVED,Billing Query,Low,216
+CASE-15760,District South,2025-01-02 00:00:00,2025-03-17 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1776
+CASE-15761,District South,2025-08-16 00:00:00,2025-08-21 00:00:00,RESOLVED,Account Access,Medium,120
+CASE-15762,District North,2025-04-09 00:00:00,2025-04-13 00:00:00,RESOLVED,Billing Query,Critical,96
+CASE-15763,District North,2025-07-03 00:00:00,2025-07-23 00:00:00,RESOLVED,Billing Query,High,480
+CASE-15764,District North,2024-10-29 00:00:00,2024-11-15 00:00:00,RESOLVED,Account Access,Critical,408
+CASE-15765,District North,2024-12-30 00:00:00,2025-01-10 00:00:00,RESOLVED,Infrastructure Repairs,Medium,264
+CASE-15766,District South,2025-07-09 00:00:00,2025-09-30 00:00:00,RESOLVED,Infrastructure Repairs,High,1992
+CASE-15767,District North,2025-06-27 00:00:00,2025-07-14 00:00:00,RESOLVED,Billing Query,High,408
+CASE-15768,District South,2025-11-20 00:00:00,,IN_PROGRESS,Infrastructure Repairs,Critical,
+CASE-15769,District East,2025-01-09 00:00:00,2025-01-27 00:00:00,RESOLVED,Billing Query,Low,432
+CASE-15770,District East,2024-07-19 00:00:00,2024-08-01 00:00:00,RESOLVED,Account Access,Medium,312
+CASE-15771,District South,2024-11-24 00:00:00,2025-02-05 00:00:00,RESOLVED,Regulatory Compliance,Critical,1752
+CASE-15772,District South,2024-09-28 00:00:00,2024-12-06 00:00:00,RESOLVED,Infrastructure Repairs,Low,1656
+CASE-15773,District North,2025-12-26 00:00:00,2026-01-13 00:00:00,RESOLVED,Account Access,High,432
+CASE-15774,District North,2024-12-19 00:00:00,2024-12-28 00:00:00,RESOLVED,Billing Query,High,216
+CASE-15775,District North,2025-07-24 00:00:00,2025-08-13 00:00:00,RESOLVED,Technical Support,Medium,480
+CASE-15776,District East,2024-07-08 00:00:00,2024-09-23 00:00:00,RESOLVED,Regulatory Compliance,Low,1848
+CASE-15777,District North,2025-09-17 00:00:00,2025-09-23 00:00:00,RESOLVED,Infrastructure Repairs,Critical,144
+CASE-15778,District North,2024-07-08 00:00:00,2024-07-27 00:00:00,RESOLVED,Account Access,Medium,456
+CASE-15779,District South,2024-10-28 00:00:00,2025-01-28 00:00:00,RESOLVED,Regulatory Compliance,Low,2208
+CASE-15780,District North,2024-11-07 00:00:00,2024-11-25 00:00:00,RESOLVED,Account Access,Critical,432
+CASE-15781,District North,2024-08-19 00:00:00,2024-08-30 00:00:00,RESOLVED,Infrastructure Repairs,Critical,264
+CASE-15782,District North,2025-12-14 00:00:00,2025-12-29 00:00:00,RESOLVED,Account Access,Critical,360
+CASE-15783,District North,2025-12-07 00:00:00,2025-12-23 00:00:00,RESOLVED,Account Access,High,384
+CASE-15784,District East,2025-02-26 00:00:00,2025-03-16 00:00:00,RESOLVED,Billing Query,High,432
+CASE-15785,District South,2024-07-09 00:00:00,2024-07-13 00:00:00,RESOLVED,Technical Support,Low,96
+CASE-15786,District South,2025-04-18 00:00:00,2025-05-01 00:00:00,RESOLVED,Technical Support,Critical,312
+CASE-15787,District South,2025-03-16 00:00:00,2025-05-19 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1536
+CASE-15788,District South,2025-10-06 00:00:00,2025-10-22 00:00:00,RESOLVED,Billing Query,Low,384
+CASE-15789,District East,2024-11-16 00:00:00,2024-12-02 00:00:00,RESOLVED,Technical Support,Critical,384
+CASE-15790,District East,2025-02-23 00:00:00,2025-04-28 00:00:00,RESOLVED,Infrastructure Repairs,High,1536
+CASE-15791,District South,2025-08-05 00:00:00,2025-09-20 00:00:00,RESOLVED,Infrastructure Repairs,Low,1104
+CASE-15792,District East,2025-06-15 00:00:00,2025-09-05 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1968
+CASE-15793,District East,2025-12-11 00:00:00,2025-12-25 00:00:00,RESOLVED,Account Access,Medium,336
+CASE-15794,District East,2025-10-17 00:00:00,2025-11-03 00:00:00,RESOLVED,Account Access,Low,408
+CASE-15795,District South,2025-10-05 00:00:00,2025-10-25 00:00:00,RESOLVED,Account Access,High,480
+CASE-15796,District North,2025-08-31 00:00:00,2025-09-06 00:00:00,RESOLVED,Regulatory Compliance,High,144
+CASE-15797,District South,2025-02-09 00:00:00,2025-04-14 00:00:00,RESOLVED,Regulatory Compliance,High,1536
+CASE-15798,District East,2025-02-01 00:00:00,2025-02-06 00:00:00,RESOLVED,Billing Query,Critical,120
+CASE-15799,District South,2025-10-20 00:00:00,2025-11-05 00:00:00,RESOLVED,Billing Query,Critical,384
+CASE-15800,District North,2024-07-27 00:00:00,2024-07-31 00:00:00,RESOLVED,Technical Support,High,96
+CASE-15801,District South,2025-08-02 00:00:00,2025-08-11 00:00:00,RESOLVED,Account Access,Medium,216
+CASE-15802,District North,2025-11-26 00:00:00,2025-12-10 00:00:00,RESOLVED,Technical Support,Medium,336
+CASE-15803,District South,2025-01-10 00:00:00,2025-01-27 00:00:00,RESOLVED,Billing Query,Medium,408
+CASE-15804,District East,2024-11-11 00:00:00,2024-11-25 00:00:00,RESOLVED,Account Access,High,336
+CASE-15805,District East,2025-02-15 00:00:00,2025-02-21 00:00:00,RESOLVED,Billing Query,Medium,144
+CASE-15806,District North,2025-01-17 00:00:00,2025-01-26 00:00:00,RESOLVED,Regulatory Compliance,High,216
+CASE-15807,District South,2025-06-04 00:00:00,2025-06-11 00:00:00,RESOLVED,Technical Support,High,168
+CASE-15808,District South,2024-12-07 00:00:00,2024-12-19 00:00:00,RESOLVED,Account Access,Critical,288
+CASE-15809,District East,2024-11-21 00:00:00,2024-11-29 00:00:00,RESOLVED,Billing Query,Medium,192
+CASE-15810,District North,2025-11-11 00:00:00,2025-11-17 00:00:00,RESOLVED,Infrastructure Repairs,Critical,144
+CASE-15811,District South,2024-08-04 00:00:00,2024-10-25 00:00:00,RESOLVED,Regulatory Compliance,High,1968
+CASE-15812,District North,2025-07-12 00:00:00,2025-07-27 00:00:00,RESOLVED,Infrastructure Repairs,High,360
+CASE-15813,District East,2024-11-30 00:00:00,2025-01-16 00:00:00,RESOLVED,Regulatory Compliance,Low,1128
+CASE-15814,District North,2025-10-25 00:00:00,2025-11-06 00:00:00,RESOLVED,Regulatory Compliance,Low,288
+CASE-15815,District North,2025-05-13 00:00:00,2025-05-25 00:00:00,RESOLVED,Technical Support,Critical,288
+CASE-15816,District South,2025-10-25 00:00:00,2025-11-10 00:00:00,RESOLVED,Account Access,High,384
+CASE-15817,District North,2025-03-13 00:00:00,2025-03-19 00:00:00,RESOLVED,Technical Support,Low,144
+CASE-15818,District East,2024-07-15 00:00:00,2024-08-01 00:00:00,RESOLVED,Technical Support,Critical,408
+CASE-15819,District South,2025-08-19 00:00:00,2025-08-26 00:00:00,RESOLVED,Billing Query,Critical,168
+CASE-15820,District North,2025-02-28 00:00:00,2025-03-04 00:00:00,RESOLVED,Technical Support,Medium,96
+CASE-15821,District South,2025-04-17 00:00:00,2025-06-27 00:00:00,RESOLVED,Regulatory Compliance,High,1704
+CASE-15822,District East,2024-07-05 00:00:00,2024-09-04 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1464
+CASE-15823,District South,2025-06-14 00:00:00,2025-09-04 00:00:00,RESOLVED,Infrastructure Repairs,High,1968
+CASE-15824,District South,2025-08-22 00:00:00,2025-09-01 00:00:00,RESOLVED,Billing Query,Medium,240
+CASE-15825,District East,2024-07-07 00:00:00,2024-09-21 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1824
+CASE-15826,District South,2025-02-07 00:00:00,2025-04-07 00:00:00,RESOLVED,Regulatory Compliance,High,1416
+CASE-15827,District East,2025-08-24 00:00:00,2025-09-03 00:00:00,RESOLVED,Technical Support,Critical,240
+CASE-15828,District East,2025-03-27 00:00:00,2025-04-13 00:00:00,RESOLVED,Account Access,Low,408
+CASE-15829,District North,2025-03-08 00:00:00,2025-03-24 00:00:00,RESOLVED,Billing Query,Medium,384
+CASE-15830,District East,2025-09-08 00:00:00,2025-11-28 00:00:00,RESOLVED,Regulatory Compliance,Medium,1944
+CASE-15831,District North,2024-12-01 00:00:00,2024-12-06 00:00:00,RESOLVED,Technical Support,Medium,120
+CASE-15832,District East,2025-06-11 00:00:00,2025-09-07 00:00:00,RESOLVED,Regulatory Compliance,High,2112
+CASE-15833,District North,2025-10-12 00:00:00,2025-10-17 00:00:00,RESOLVED,Regulatory Compliance,Low,120
+CASE-15834,District South,2024-09-07 00:00:00,2024-11-12 00:00:00,RESOLVED,Regulatory Compliance,Low,1584
+CASE-15835,District East,2024-08-09 00:00:00,2024-08-14 00:00:00,RESOLVED,Billing Query,Medium,120
+CASE-15836,District North,2025-03-16 00:00:00,2025-03-29 00:00:00,RESOLVED,Account Access,Medium,312
+CASE-15837,District East,2025-09-20 00:00:00,2025-10-09 00:00:00,RESOLVED,Billing Query,Critical,456
+CASE-15838,District North,2025-01-03 00:00:00,2025-01-09 00:00:00,RESOLVED,Billing Query,Critical,144
+CASE-15839,District East,2025-02-22 00:00:00,2025-02-28 00:00:00,RESOLVED,Technical Support,Medium,144
+CASE-15840,District East,2025-07-22 00:00:00,2025-07-30 00:00:00,RESOLVED,Account Access,Medium,192
+CASE-15841,District North,2025-02-15 00:00:00,2025-02-19 00:00:00,RESOLVED,Billing Query,High,96
+CASE-15842,District South,2024-12-25 00:00:00,2025-01-11 00:00:00,RESOLVED,Billing Query,Medium,408
+CASE-15843,District North,2024-11-26 00:00:00,2024-12-16 00:00:00,RESOLVED,Billing Query,Medium,480
+CASE-15844,District North,2025-04-13 00:00:00,2025-04-22 00:00:00,RESOLVED,Regulatory Compliance,Critical,216
+CASE-15845,District South,2025-04-19 00:00:00,2025-05-03 00:00:00,RESOLVED,Billing Query,High,336
+CASE-15846,District South,2024-12-18 00:00:00,2024-12-26 00:00:00,RESOLVED,Account Access,Critical,192
+CASE-15847,District North,2024-12-02 00:00:00,2024-12-11 00:00:00,RESOLVED,Regulatory Compliance,Medium,216
+CASE-15848,District East,2024-09-20 00:00:00,2024-09-29 00:00:00,RESOLVED,Account Access,Low,216
+CASE-15849,District South,2025-04-25 00:00:00,2025-05-07 00:00:00,RESOLVED,Account Access,Low,288
+CASE-15850,District South,2025-11-28 00:00:00,,IN_PROGRESS,Regulatory Compliance,High,
+CASE-15851,District South,2025-11-15 00:00:00,2025-12-02 00:00:00,RESOLVED,Technical Support,High,408
+CASE-15852,District North,2024-07-20 00:00:00,2024-08-06 00:00:00,RESOLVED,Account Access,Critical,408
+CASE-15853,District South,2025-03-21 00:00:00,2025-05-26 00:00:00,RESOLVED,Regulatory Compliance,Medium,1584
+CASE-15854,District North,2025-02-08 00:00:00,2025-02-26 00:00:00,RESOLVED,Infrastructure Repairs,Critical,432
+CASE-15855,District East,2025-10-24 00:00:00,2026-01-08 00:00:00,RESOLVED,Regulatory Compliance,High,1824
+CASE-15856,District East,2024-07-15 00:00:00,2024-08-02 00:00:00,RESOLVED,Account Access,High,432
+CASE-15857,District North,2025-08-31 00:00:00,2025-09-14 00:00:00,RESOLVED,Account Access,High,336
+CASE-15858,District South,2024-08-24 00:00:00,2024-11-04 00:00:00,RESOLVED,Regulatory Compliance,Critical,1728
+CASE-15859,District North,2024-12-04 00:00:00,2024-12-17 00:00:00,RESOLVED,Technical Support,Critical,312
+CASE-15860,District North,2024-11-17 00:00:00,2024-12-07 00:00:00,RESOLVED,Regulatory Compliance,Low,480
+CASE-15861,District North,2025-07-22 00:00:00,2025-08-03 00:00:00,RESOLVED,Regulatory Compliance,Low,288
+CASE-15862,District North,2024-07-02 00:00:00,2024-07-16 00:00:00,RESOLVED,Regulatory Compliance,Low,336
+CASE-15863,District North,2025-12-11 00:00:00,2025-12-28 00:00:00,RESOLVED,Regulatory Compliance,Low,408
+CASE-15864,District North,2025-08-12 00:00:00,2025-09-01 00:00:00,RESOLVED,Infrastructure Repairs,Critical,480
+CASE-15865,District North,2025-08-16 00:00:00,2025-09-01 00:00:00,RESOLVED,Technical Support,Low,384
+CASE-15866,District South,2024-09-04 00:00:00,2024-10-28 00:00:00,RESOLVED,Regulatory Compliance,High,1296
+CASE-15867,District South,2024-11-04 00:00:00,2024-11-13 00:00:00,RESOLVED,Account Access,Medium,216
+CASE-15868,District South,2025-03-01 00:00:00,2025-03-16 00:00:00,RESOLVED,Technical Support,High,360
+CASE-15869,District East,2025-08-13 00:00:00,2025-11-16 00:00:00,RESOLVED,Infrastructure Repairs,Low,2280
+CASE-15870,District North,2025-03-25 00:00:00,2025-03-29 00:00:00,RESOLVED,Billing Query,Low,96
+CASE-15871,District East,2024-10-30 00:00:00,2025-01-13 00:00:00,RESOLVED,Regulatory Compliance,Low,1800
+CASE-15872,District North,2025-11-10 00:00:00,2025-11-17 00:00:00,RESOLVED,Account Access,Critical,168
+CASE-15873,District South,2025-11-04 00:00:00,2025-11-22 00:00:00,RESOLVED,Technical Support,Low,432
+CASE-15874,District East,2025-10-26 00:00:00,2025-11-08 00:00:00,RESOLVED,Billing Query,Low,312
+CASE-15875,District North,2025-02-16 00:00:00,2025-03-05 00:00:00,RESOLVED,Infrastructure Repairs,Medium,408
+CASE-15876,District East,2025-09-27 00:00:00,2025-10-13 00:00:00,RESOLVED,Account Access,High,384
+CASE-15877,District South,2025-08-27 00:00:00,2025-09-02 00:00:00,RESOLVED,Technical Support,High,144
+CASE-15878,District East,2024-09-07 00:00:00,2024-09-13 00:00:00,RESOLVED,Billing Query,High,144
+CASE-15879,District North,2024-08-22 00:00:00,2024-09-10 00:00:00,RESOLVED,Account Access,Low,456
+CASE-15880,District North,2025-07-06 00:00:00,2025-07-10 00:00:00,RESOLVED,Billing Query,Critical,96
+CASE-15881,District East,2025-07-17 00:00:00,2025-07-22 00:00:00,RESOLVED,Technical Support,Low,120
+CASE-15882,District North,2025-10-28 00:00:00,2025-11-06 00:00:00,RESOLVED,Infrastructure Repairs,High,216
+CASE-15883,District East,2024-08-03 00:00:00,2024-08-09 00:00:00,RESOLVED,Technical Support,Medium,144
+CASE-15884,District North,2025-07-09 00:00:00,2025-07-28 00:00:00,RESOLVED,Technical Support,Critical,456
+CASE-15885,District South,2025-02-21 00:00:00,2025-05-15 00:00:00,RESOLVED,Regulatory Compliance,High,1992
+CASE-15886,District South,2025-05-13 00:00:00,2025-07-13 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1464
+CASE-15887,District North,2025-07-28 00:00:00,2025-08-09 00:00:00,RESOLVED,Infrastructure Repairs,Medium,288
+CASE-15888,District East,2025-04-15 00:00:00,2025-04-21 00:00:00,RESOLVED,Technical Support,Low,144
+CASE-15889,District South,2025-06-23 00:00:00,2025-09-25 00:00:00,RESOLVED,Infrastructure Repairs,Low,2256
+CASE-15890,District East,2025-04-25 00:00:00,2025-04-30 00:00:00,RESOLVED,Technical Support,Critical,120
+CASE-15891,District East,2025-01-09 00:00:00,2025-03-10 00:00:00,RESOLVED,Infrastructure Repairs,Low,1440
+CASE-15892,District South,2025-09-28 00:00:00,2025-10-15 00:00:00,RESOLVED,Account Access,Medium,408
+CASE-15893,District South,2025-07-24 00:00:00,2025-07-31 00:00:00,RESOLVED,Account Access,Critical,168
+CASE-15894,District East,2025-12-25 00:00:00,,IN_PROGRESS,Regulatory Compliance,Low,
+CASE-15895,District South,2025-10-12 00:00:00,2025-12-15 00:00:00,RESOLVED,Regulatory Compliance,Low,1536
+CASE-15896,District East,2025-12-16 00:00:00,2025-12-29 00:00:00,RESOLVED,Billing Query,High,312
+CASE-15897,District East,2025-04-08 00:00:00,2025-06-09 00:00:00,RESOLVED,Regulatory Compliance,Low,1488
+CASE-15898,District East,2025-12-10 00:00:00,2025-12-15 00:00:00,RESOLVED,Account Access,Low,120
+CASE-15899,District North,2024-12-23 00:00:00,2025-01-05 00:00:00,RESOLVED,Infrastructure Repairs,Critical,312
+CASE-15900,District East,2025-09-28 00:00:00,2025-10-10 00:00:00,RESOLVED,Billing Query,High,288
+CASE-15901,District South,2025-09-21 00:00:00,2025-11-18 00:00:00,RESOLVED,Infrastructure Repairs,Low,1392
+CASE-15902,District North,2025-03-07 00:00:00,2025-03-21 00:00:00,RESOLVED,Infrastructure Repairs,High,336
+CASE-15903,District North,2024-10-08 00:00:00,2024-10-15 00:00:00,RESOLVED,Regulatory Compliance,Low,168
+CASE-15904,District North,2024-09-11 00:00:00,2024-09-23 00:00:00,RESOLVED,Billing Query,High,288
+CASE-15905,District South,2025-02-13 00:00:00,2025-04-09 00:00:00,RESOLVED,Regulatory Compliance,High,1320
+CASE-15906,District North,2025-08-26 00:00:00,2025-09-02 00:00:00,RESOLVED,Technical Support,High,168
+CASE-15907,District East,2025-10-08 00:00:00,2025-10-18 00:00:00,RESOLVED,Technical Support,Low,240
+CASE-15908,District East,2024-08-10 00:00:00,2024-10-03 00:00:00,RESOLVED,Infrastructure Repairs,Low,1296
+CASE-15909,District North,2024-12-06 00:00:00,2024-12-21 00:00:00,RESOLVED,Regulatory Compliance,High,360
+CASE-15910,District East,2024-07-09 00:00:00,2024-09-13 00:00:00,RESOLVED,Regulatory Compliance,Medium,1584
+CASE-15911,District South,2025-12-12 00:00:00,,IN_PROGRESS,Infrastructure Repairs,Medium,
+CASE-15912,District East,2024-09-04 00:00:00,2024-09-17 00:00:00,RESOLVED,Billing Query,Medium,312
+CASE-15913,District South,2025-10-01 00:00:00,2025-12-04 00:00:00,RESOLVED,Infrastructure Repairs,High,1536
+CASE-15914,District South,2024-12-26 00:00:00,2025-01-06 00:00:00,RESOLVED,Billing Query,High,264
+CASE-15915,District South,2025-03-16 00:00:00,2025-04-04 00:00:00,RESOLVED,Billing Query,Critical,456
+CASE-15916,District North,2025-09-14 00:00:00,2025-09-20 00:00:00,RESOLVED,Billing Query,High,144
+CASE-15917,District South,2025-06-10 00:00:00,2025-06-15 00:00:00,RESOLVED,Technical Support,Critical,120
+CASE-15918,District South,2025-01-02 00:00:00,2025-03-15 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1728
+CASE-15919,District South,2025-12-20 00:00:00,,IN_PROGRESS,Regulatory Compliance,Critical,
+CASE-15920,District South,2025-04-12 00:00:00,2025-06-17 00:00:00,RESOLVED,Infrastructure Repairs,High,1584
+CASE-15921,District East,2025-04-28 00:00:00,2025-06-16 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1176
+CASE-15922,District North,2024-10-27 00:00:00,2024-11-04 00:00:00,RESOLVED,Infrastructure Repairs,Low,192
+CASE-15923,District East,2025-08-30 00:00:00,2025-09-03 00:00:00,RESOLVED,Account Access,Medium,96
+CASE-15924,District East,2025-01-03 00:00:00,2025-04-02 00:00:00,RESOLVED,Infrastructure Repairs,Critical,2136
+CASE-15925,District South,2025-01-30 00:00:00,2025-04-01 00:00:00,RESOLVED,Infrastructure Repairs,Low,1464
+CASE-15926,District South,2024-10-22 00:00:00,2024-10-30 00:00:00,RESOLVED,Technical Support,Low,192
+CASE-15927,District South,2025-04-28 00:00:00,2025-05-17 00:00:00,RESOLVED,Account Access,High,456
+CASE-15928,District East,2025-06-23 00:00:00,2025-07-10 00:00:00,RESOLVED,Technical Support,Critical,408
+CASE-15929,District North,2025-08-24 00:00:00,2025-09-09 00:00:00,RESOLVED,Billing Query,High,384
+CASE-15930,District North,2024-09-02 00:00:00,2024-09-20 00:00:00,RESOLVED,Technical Support,Medium,432
+CASE-15931,District North,2025-03-16 00:00:00,2025-04-05 00:00:00,RESOLVED,Regulatory Compliance,High,480
+CASE-15932,District North,2024-10-13 00:00:00,2024-10-29 00:00:00,RESOLVED,Infrastructure Repairs,Medium,384
+CASE-15933,District North,2025-10-04 00:00:00,2025-10-17 00:00:00,RESOLVED,Technical Support,Medium,312
+CASE-15934,District North,2025-02-04 00:00:00,2025-02-22 00:00:00,RESOLVED,Technical Support,Low,432
+CASE-15935,District East,2024-09-08 00:00:00,2024-09-25 00:00:00,RESOLVED,Technical Support,Critical,408
+CASE-15936,District East,2025-05-02 00:00:00,2025-05-20 00:00:00,RESOLVED,Technical Support,High,432
+CASE-15937,District South,2024-09-03 00:00:00,2024-10-24 00:00:00,RESOLVED,Regulatory Compliance,Medium,1224
+CASE-15938,District North,2024-07-15 00:00:00,2024-08-03 00:00:00,RESOLVED,Billing Query,Medium,456
+CASE-15939,District East,2026-01-04 00:00:00,2026-01-09 00:00:00,RESOLVED,Technical Support,Critical,120
+CASE-15940,District South,2025-05-23 00:00:00,2025-08-20 00:00:00,RESOLVED,Regulatory Compliance,Low,2136
+CASE-15941,District South,2025-12-08 00:00:00,,IN_PROGRESS,Infrastructure Repairs,High,
+CASE-15942,District South,2025-09-17 00:00:00,2025-10-01 00:00:00,RESOLVED,Technical Support,High,336
+CASE-15943,District East,2025-12-18 00:00:00,,IN_PROGRESS,Infrastructure Repairs,Low,
+CASE-15944,District North,2025-06-12 00:00:00,2025-06-20 00:00:00,RESOLVED,Account Access,Medium,192
+CASE-15945,District North,2025-09-17 00:00:00,2025-09-22 00:00:00,RESOLVED,Technical Support,Critical,120
+CASE-15946,District South,2025-08-04 00:00:00,2025-08-24 00:00:00,RESOLVED,Account Access,High,480
+CASE-15947,District South,2025-12-28 00:00:00,2026-01-10 00:00:00,RESOLVED,Technical Support,Medium,312
+CASE-15948,District South,2024-12-05 00:00:00,2024-12-10 00:00:00,RESOLVED,Billing Query,High,120
+CASE-15949,District North,2024-12-19 00:00:00,2025-01-06 00:00:00,RESOLVED,Billing Query,Medium,432
+CASE-15950,District North,2024-12-11 00:00:00,2024-12-15 00:00:00,RESOLVED,Technical Support,Medium,96
+CASE-15951,District North,2025-12-18 00:00:00,2026-01-04 00:00:00,RESOLVED,Regulatory Compliance,Critical,408
+CASE-15952,District South,2025-11-05 00:00:00,2025-11-21 00:00:00,RESOLVED,Technical Support,Critical,384
+CASE-15953,District North,2025-01-07 00:00:00,2025-01-26 00:00:00,RESOLVED,Regulatory Compliance,High,456
+CASE-15954,District North,2025-07-23 00:00:00,2025-07-27 00:00:00,RESOLVED,Account Access,Critical,96
+CASE-15955,District East,2024-07-07 00:00:00,2024-07-27 00:00:00,RESOLVED,Technical Support,Medium,480
+CASE-15956,District South,2025-04-02 00:00:00,2025-06-14 00:00:00,RESOLVED,Regulatory Compliance,Medium,1752
+CASE-15957,District North,2025-01-03 00:00:00,2025-01-14 00:00:00,RESOLVED,Billing Query,Critical,264
+CASE-15958,District North,2025-07-13 00:00:00,2025-08-01 00:00:00,RESOLVED,Infrastructure Repairs,High,456
+CASE-15959,District North,2024-12-25 00:00:00,2025-01-04 00:00:00,RESOLVED,Infrastructure Repairs,Critical,240
+CASE-15960,District East,2025-11-24 00:00:00,2025-11-29 00:00:00,RESOLVED,Technical Support,Critical,120
+CASE-15961,District North,2025-02-04 00:00:00,2025-02-18 00:00:00,RESOLVED,Infrastructure Repairs,High,336
+CASE-15962,District East,2025-02-09 00:00:00,2025-03-29 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1152
+CASE-15963,District North,2024-11-07 00:00:00,2024-11-16 00:00:00,RESOLVED,Regulatory Compliance,Medium,216
+CASE-15964,District East,2024-07-24 00:00:00,2024-09-26 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1536
+CASE-15965,District East,2024-08-12 00:00:00,2024-08-20 00:00:00,RESOLVED,Technical Support,High,192
+CASE-15966,District South,2025-04-24 00:00:00,2025-07-04 00:00:00,RESOLVED,Infrastructure Repairs,High,1704
+CASE-15967,District East,2025-10-04 00:00:00,2025-10-22 00:00:00,RESOLVED,Account Access,Medium,432
+CASE-15968,District East,2024-10-15 00:00:00,2024-10-22 00:00:00,RESOLVED,Billing Query,High,168
+CASE-15969,District South,2025-07-04 00:00:00,2025-10-07 00:00:00,RESOLVED,Regulatory Compliance,Low,2280
+CASE-15970,District East,2025-08-14 00:00:00,2025-11-08 00:00:00,RESOLVED,Regulatory Compliance,High,2064
+CASE-15971,District South,2025-06-17 00:00:00,2025-07-03 00:00:00,RESOLVED,Technical Support,Critical,384
+CASE-15972,District East,2025-04-12 00:00:00,2025-05-02 00:00:00,RESOLVED,Billing Query,High,480
+CASE-15973,District East,2025-11-24 00:00:00,,IN_PROGRESS,Infrastructure Repairs,Critical,
+CASE-15974,District North,2024-12-30 00:00:00,2025-01-05 00:00:00,RESOLVED,Technical Support,Medium,144
+CASE-15975,District East,2025-06-04 00:00:00,2025-06-19 00:00:00,RESOLVED,Technical Support,High,360
+CASE-15976,District East,2024-07-30 00:00:00,2024-09-13 00:00:00,RESOLVED,Regulatory Compliance,Critical,1080
+CASE-15977,District East,2025-03-02 00:00:00,2025-05-29 00:00:00,RESOLVED,Regulatory Compliance,Medium,2112
+CASE-15978,District East,2025-04-12 00:00:00,2025-06-06 00:00:00,RESOLVED,Infrastructure Repairs,High,1320
+CASE-15979,District South,2025-11-12 00:00:00,,IN_PROGRESS,Infrastructure Repairs,Low,
+CASE-15980,District North,2025-01-28 00:00:00,2025-02-02 00:00:00,RESOLVED,Account Access,High,120
+CASE-15981,District North,2025-02-16 00:00:00,2025-02-27 00:00:00,RESOLVED,Technical Support,Low,264
+CASE-15982,District East,2024-10-29 00:00:00,2024-11-09 00:00:00,RESOLVED,Account Access,Low,264
+CASE-15983,District East,2024-10-02 00:00:00,2024-10-18 00:00:00,RESOLVED,Account Access,Critical,384
+CASE-15984,District North,2025-03-11 00:00:00,2025-03-26 00:00:00,RESOLVED,Account Access,Medium,360
+CASE-15985,District South,2025-05-25 00:00:00,2025-05-31 00:00:00,RESOLVED,Account Access,Low,144
+CASE-15986,District North,2024-10-28 00:00:00,2024-11-12 00:00:00,RESOLVED,Account Access,Low,360
+CASE-15987,District North,2025-04-13 00:00:00,2025-04-23 00:00:00,RESOLVED,Technical Support,Critical,240
+CASE-15988,District South,2024-07-22 00:00:00,2024-09-13 00:00:00,RESOLVED,Regulatory Compliance,Critical,1272
+CASE-15989,District East,2024-12-17 00:00:00,2025-03-04 00:00:00,RESOLVED,Regulatory Compliance,Critical,1848
+CASE-15990,District South,2025-07-26 00:00:00,2025-08-10 00:00:00,RESOLVED,Billing Query,High,360
+CASE-15991,District East,2025-10-17 00:00:00,2026-01-14 00:00:00,RESOLVED,Regulatory Compliance,High,2136
+CASE-15992,District East,2025-11-19 00:00:00,,IN_PROGRESS,Infrastructure Repairs,High,
+CASE-15993,District East,2025-07-12 00:00:00,2025-08-27 00:00:00,RESOLVED,Infrastructure Repairs,High,1104
+CASE-15994,District South,2025-08-01 00:00:00,2025-09-23 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1272
+CASE-15995,District East,2024-10-26 00:00:00,2024-11-08 00:00:00,RESOLVED,Billing Query,Critical,312
+CASE-15996,District East,2024-09-15 00:00:00,2024-12-04 00:00:00,RESOLVED,Infrastructure Repairs,High,1920
+CASE-15997,District North,2024-12-12 00:00:00,2024-12-26 00:00:00,RESOLVED,Account Access,High,336
+CASE-15998,District North,2024-09-02 00:00:00,2024-09-20 00:00:00,RESOLVED,Infrastructure Repairs,Medium,432
+CASE-15999,District East,2024-09-15 00:00:00,2024-10-01 00:00:00,RESOLVED,Account Access,Medium,384
+CASE-16000,District East,2024-09-07 00:00:00,2024-11-30 00:00:00,RESOLVED,Infrastructure Repairs,Low,2016
+CASE-16001,District East,2025-05-03 00:00:00,2025-05-18 00:00:00,RESOLVED,Technical Support,Low,360
+CASE-16002,District South,2025-05-24 00:00:00,2025-07-17 00:00:00,RESOLVED,Infrastructure Repairs,High,1296
+CASE-16003,District North,2024-11-16 00:00:00,2024-12-05 00:00:00,RESOLVED,Technical Support,Low,456
+CASE-16004,District East,2025-10-18 00:00:00,2025-12-14 00:00:00,RESOLVED,Regulatory Compliance,High,1368
+CASE-16005,District North,2025-05-04 00:00:00,2025-05-09 00:00:00,RESOLVED,Account Access,Medium,120
+CASE-16006,District North,2024-12-24 00:00:00,2024-12-30 00:00:00,RESOLVED,Infrastructure Repairs,Medium,144
+CASE-16007,District North,2024-07-10 00:00:00,2024-07-19 00:00:00,RESOLVED,Infrastructure Repairs,High,216
+CASE-16008,District East,2025-02-25 00:00:00,2025-03-10 00:00:00,RESOLVED,Technical Support,Critical,312
+CASE-16009,District East,2024-10-01 00:00:00,2024-10-10 00:00:00,RESOLVED,Billing Query,High,216
+CASE-16010,District East,2025-07-06 00:00:00,2025-07-15 00:00:00,RESOLVED,Billing Query,Low,216
+CASE-16011,District South,2024-09-01 00:00:00,2024-11-30 00:00:00,RESOLVED,Regulatory Compliance,High,2160
+CASE-16012,District North,2025-03-16 00:00:00,2025-03-22 00:00:00,RESOLVED,Infrastructure Repairs,Critical,144
+CASE-16013,District North,2025-05-29 00:00:00,2025-06-11 00:00:00,RESOLVED,Technical Support,Medium,312
+CASE-16014,District South,2024-09-28 00:00:00,2024-10-05 00:00:00,RESOLVED,Billing Query,Low,168
+CASE-16015,District North,2025-03-26 00:00:00,2025-04-15 00:00:00,RESOLVED,Infrastructure Repairs,Medium,480
+CASE-16016,District East,2024-09-09 00:00:00,2024-11-05 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1368
+CASE-16017,District North,2024-12-28 00:00:00,2025-01-15 00:00:00,RESOLVED,Account Access,Critical,432
+CASE-16018,District South,2024-09-28 00:00:00,2024-10-07 00:00:00,RESOLVED,Account Access,Critical,216
+CASE-16019,District South,2024-11-09 00:00:00,2024-11-16 00:00:00,RESOLVED,Technical Support,High,168
+CASE-16020,District North,2024-12-17 00:00:00,2024-12-23 00:00:00,RESOLVED,Technical Support,Low,144
+CASE-16021,District East,2025-02-15 00:00:00,2025-02-20 00:00:00,RESOLVED,Technical Support,Low,120
+CASE-16022,District North,2024-08-05 00:00:00,2024-08-14 00:00:00,RESOLVED,Infrastructure Repairs,High,216
+CASE-16023,District East,2025-12-23 00:00:00,2025-12-29 00:00:00,RESOLVED,Account Access,Low,144
+CASE-16024,District East,2025-05-06 00:00:00,2025-07-13 00:00:00,RESOLVED,Regulatory Compliance,Critical,1632
+CASE-16025,District North,2024-10-19 00:00:00,2024-10-24 00:00:00,RESOLVED,Technical Support,Low,120
+CASE-16026,District East,2025-02-08 00:00:00,2025-02-18 00:00:00,RESOLVED,Technical Support,Low,240
+CASE-16027,District South,2024-10-05 00:00:00,2024-12-17 00:00:00,RESOLVED,Regulatory Compliance,Medium,1752
+CASE-16028,District North,2025-08-13 00:00:00,2025-09-01 00:00:00,RESOLVED,Technical Support,Critical,456
+CASE-16029,District North,2025-11-08 00:00:00,2025-11-14 00:00:00,RESOLVED,Infrastructure Repairs,Low,144
+CASE-16030,District North,2024-10-26 00:00:00,2024-11-15 00:00:00,RESOLVED,Technical Support,Low,480
+CASE-16031,District South,2025-05-25 00:00:00,2025-07-10 00:00:00,RESOLVED,Infrastructure Repairs,Low,1104
+CASE-16032,District North,2024-12-10 00:00:00,2024-12-14 00:00:00,RESOLVED,Technical Support,Medium,96
+CASE-16033,District North,2025-07-12 00:00:00,2025-07-29 00:00:00,RESOLVED,Infrastructure Repairs,High,408
+CASE-16034,District North,2025-03-20 00:00:00,2025-04-09 00:00:00,RESOLVED,Regulatory Compliance,Low,480
+CASE-16035,District South,2024-08-29 00:00:00,2024-11-27 00:00:00,RESOLVED,Regulatory Compliance,High,2160
+CASE-16036,District South,2024-12-05 00:00:00,2025-02-10 00:00:00,RESOLVED,Regulatory Compliance,High,1608
+CASE-16037,District East,2025-02-17 00:00:00,2025-04-07 00:00:00,RESOLVED,Regulatory Compliance,Medium,1176
+CASE-16038,District South,2025-08-08 00:00:00,2025-08-12 00:00:00,RESOLVED,Technical Support,Low,96
+CASE-16039,District North,2024-10-04 00:00:00,2024-10-09 00:00:00,RESOLVED,Regulatory Compliance,Low,120
+CASE-16040,District South,2025-01-09 00:00:00,2025-04-12 00:00:00,RESOLVED,Regulatory Compliance,Low,2232
+CASE-16041,District East,2025-01-27 00:00:00,2025-02-01 00:00:00,RESOLVED,Account Access,Critical,120
+CASE-16042,District South,2024-07-24 00:00:00,2024-09-07 00:00:00,RESOLVED,Regulatory Compliance,Critical,1080
+CASE-16043,District South,2025-08-17 00:00:00,2025-09-02 00:00:00,RESOLVED,Account Access,High,384
+CASE-16044,District South,2024-11-18 00:00:00,2024-11-29 00:00:00,RESOLVED,Account Access,Medium,264
+CASE-16045,District North,2024-07-30 00:00:00,2024-08-18 00:00:00,RESOLVED,Regulatory Compliance,Low,456
+CASE-16046,District North,2024-07-28 00:00:00,2024-08-16 00:00:00,RESOLVED,Infrastructure Repairs,Low,456
+CASE-16047,District North,2025-09-04 00:00:00,2025-09-14 00:00:00,RESOLVED,Infrastructure Repairs,Low,240
+CASE-16048,District North,2025-05-02 00:00:00,2025-05-12 00:00:00,RESOLVED,Technical Support,Medium,240
+CASE-16049,District North,2025-12-30 00:00:00,,IN_PROGRESS,Regulatory Compliance,High,
+CASE-16050,District South,2024-12-23 00:00:00,2025-02-21 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1440
+CASE-16051,District South,2025-11-17 00:00:00,2026-01-12 00:00:00,RESOLVED,Infrastructure Repairs,Low,1344
+CASE-16052,District North,2024-11-22 00:00:00,2024-12-07 00:00:00,RESOLVED,Account Access,High,360
+CASE-16053,District East,2025-06-30 00:00:00,2025-09-03 00:00:00,RESOLVED,Infrastructure Repairs,High,1560
+CASE-16054,District North,2025-09-04 00:00:00,2025-09-08 00:00:00,RESOLVED,Technical Support,Low,96
+CASE-16055,District North,2025-02-26 00:00:00,2025-03-15 00:00:00,RESOLVED,Infrastructure Repairs,Medium,408
+CASE-16056,District South,2025-11-13 00:00:00,2025-11-23 00:00:00,RESOLVED,Account Access,Medium,240
+CASE-16057,District South,2024-11-26 00:00:00,2024-12-07 00:00:00,RESOLVED,Account Access,Medium,264
+CASE-16058,District East,2025-03-22 00:00:00,2025-04-02 00:00:00,RESOLVED,Billing Query,Low,264
+CASE-16059,District South,2025-07-08 00:00:00,2025-09-24 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1872
+CASE-16060,District South,2025-04-07 00:00:00,2025-06-24 00:00:00,RESOLVED,Regulatory Compliance,Critical,1872
+CASE-16061,District South,2024-10-09 00:00:00,2024-12-18 00:00:00,RESOLVED,Regulatory Compliance,High,1680
+CASE-16062,District North,2024-11-11 00:00:00,2024-11-16 00:00:00,RESOLVED,Regulatory Compliance,Low,120
+CASE-16063,District South,2025-10-12 00:00:00,2025-10-26 00:00:00,RESOLVED,Technical Support,Low,336
+CASE-16064,District South,2025-11-05 00:00:00,2025-11-21 00:00:00,RESOLVED,Technical Support,Critical,384
+CASE-16065,District North,2025-07-02 00:00:00,2025-07-22 00:00:00,RESOLVED,Billing Query,High,480
+CASE-16066,District South,2024-10-22 00:00:00,2024-11-03 00:00:00,RESOLVED,Billing Query,Low,288
+CASE-16067,District South,2025-09-23 00:00:00,2025-10-02 00:00:00,RESOLVED,Billing Query,High,216
+CASE-16068,District East,2025-02-05 00:00:00,2025-02-21 00:00:00,RESOLVED,Billing Query,High,384
+CASE-16069,District North,2026-01-03 00:00:00,,IN_PROGRESS,Billing Query,Critical,
+CASE-16070,District North,2025-07-31 00:00:00,2025-08-04 00:00:00,RESOLVED,Billing Query,High,96
+CASE-16071,District North,2024-09-30 00:00:00,2024-10-20 00:00:00,RESOLVED,Regulatory Compliance,Low,480
+CASE-16072,District East,2024-07-23 00:00:00,2024-08-06 00:00:00,RESOLVED,Technical Support,Critical,336
+CASE-16073,District South,2025-07-24 00:00:00,2025-09-29 00:00:00,RESOLVED,Infrastructure Repairs,High,1608
+CASE-16074,District South,2025-11-25 00:00:00,2025-12-06 00:00:00,RESOLVED,Technical Support,Critical,264
+CASE-16075,District South,2025-02-23 00:00:00,2025-03-14 00:00:00,RESOLVED,Account Access,High,456
+CASE-16076,District South,2024-07-28 00:00:00,2024-08-07 00:00:00,RESOLVED,Billing Query,High,240
+CASE-16077,District South,2025-04-14 00:00:00,2025-06-19 00:00:00,RESOLVED,Infrastructure Repairs,High,1584
+CASE-16078,District East,2025-09-08 00:00:00,2025-10-24 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1104
+CASE-16079,District North,2024-09-27 00:00:00,2024-10-03 00:00:00,RESOLVED,Technical Support,Low,144
+CASE-16080,District East,2024-12-03 00:00:00,2025-02-17 00:00:00,RESOLVED,Regulatory Compliance,Medium,1824
+CASE-16081,District North,2025-10-26 00:00:00,2025-11-07 00:00:00,RESOLVED,Technical Support,Critical,288
+CASE-16082,District East,2025-09-29 00:00:00,2025-10-09 00:00:00,RESOLVED,Technical Support,Low,240
+CASE-16083,District South,2025-12-30 00:00:00,2026-01-14 00:00:00,RESOLVED,Account Access,Medium,360
+CASE-16084,District East,2025-10-05 00:00:00,2025-10-09 00:00:00,RESOLVED,Billing Query,High,96
+CASE-16085,District East,2024-07-31 00:00:00,2024-08-06 00:00:00,RESOLVED,Technical Support,High,144
+CASE-16086,District South,2024-10-25 00:00:00,2024-12-13 00:00:00,RESOLVED,Infrastructure Repairs,Low,1176
+CASE-16087,District North,2024-07-20 00:00:00,2024-07-31 00:00:00,RESOLVED,Regulatory Compliance,High,264
+CASE-16088,District South,2025-04-05 00:00:00,2025-04-15 00:00:00,RESOLVED,Account Access,High,240
+CASE-16089,District East,2024-08-04 00:00:00,2024-09-18 00:00:00,RESOLVED,Regulatory Compliance,Critical,1080
+CASE-16090,District East,2025-11-11 00:00:00,,IN_PROGRESS,Regulatory Compliance,Medium,
+CASE-16091,District South,2024-11-05 00:00:00,2024-11-18 00:00:00,RESOLVED,Account Access,High,312
+CASE-16092,District North,2025-03-19 00:00:00,2025-04-01 00:00:00,RESOLVED,Account Access,High,312
+CASE-16093,District East,2025-06-03 00:00:00,2025-08-05 00:00:00,RESOLVED,Regulatory Compliance,Critical,1512
+CASE-16094,District North,2025-06-28 00:00:00,2025-07-15 00:00:00,RESOLVED,Billing Query,Critical,408
+CASE-16095,District North,2024-12-20 00:00:00,2025-01-09 00:00:00,RESOLVED,Regulatory Compliance,High,480
+CASE-16096,District North,2025-08-29 00:00:00,2025-09-04 00:00:00,RESOLVED,Billing Query,Low,144
+CASE-16097,District East,2025-04-04 00:00:00,2025-06-07 00:00:00,RESOLVED,Regulatory Compliance,Medium,1536
+CASE-16098,District South,2025-05-23 00:00:00,2025-06-01 00:00:00,RESOLVED,Account Access,High,216
+CASE-16099,District North,2025-08-24 00:00:00,2025-09-03 00:00:00,RESOLVED,Infrastructure Repairs,Low,240
+CASE-16100,District East,2025-09-06 00:00:00,2025-09-18 00:00:00,RESOLVED,Technical Support,Medium,288
+CASE-16101,District East,2024-10-02 00:00:00,2024-10-07 00:00:00,RESOLVED,Account Access,Critical,120
+CASE-16102,District North,2024-07-14 00:00:00,2024-08-01 00:00:00,RESOLVED,Billing Query,Critical,432
+CASE-16103,District East,2025-04-17 00:00:00,2025-05-01 00:00:00,RESOLVED,Billing Query,Medium,336
+CASE-16104,District South,2025-03-03 00:00:00,2025-04-19 00:00:00,RESOLVED,Regulatory Compliance,Low,1128
+CASE-16105,District South,2025-04-15 00:00:00,2025-04-21 00:00:00,RESOLVED,Account Access,High,144
+CASE-16106,District East,2025-03-09 00:00:00,2025-05-13 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1560
+CASE-16107,District East,2025-01-23 00:00:00,2025-04-18 00:00:00,RESOLVED,Infrastructure Repairs,Medium,2040
+CASE-16108,District North,2025-12-30 00:00:00,,IN_PROGRESS,Regulatory Compliance,Medium,
+CASE-16109,District East,2025-11-16 00:00:00,,IN_PROGRESS,Infrastructure Repairs,Critical,
+CASE-16110,District East,2024-08-19 00:00:00,2024-08-27 00:00:00,RESOLVED,Billing Query,Medium,192
+CASE-16111,District South,2025-04-07 00:00:00,2025-07-01 00:00:00,RESOLVED,Infrastructure Repairs,Critical,2040
+CASE-16112,District South,2024-09-23 00:00:00,2024-11-28 00:00:00,RESOLVED,Regulatory Compliance,Low,1584
+CASE-16113,District East,2024-09-05 00:00:00,2024-09-25 00:00:00,RESOLVED,Account Access,Medium,480
+CASE-16114,District South,2024-09-13 00:00:00,2024-09-17 00:00:00,RESOLVED,Billing Query,High,96
+CASE-16115,District South,2024-10-27 00:00:00,2024-11-13 00:00:00,RESOLVED,Account Access,Low,408
+CASE-16116,District North,2025-08-15 00:00:00,2025-08-27 00:00:00,RESOLVED,Billing Query,High,288
+CASE-16117,District South,2024-10-14 00:00:00,2025-01-04 00:00:00,RESOLVED,Regulatory Compliance,Low,1968
+CASE-16118,District East,2025-10-12 00:00:00,2025-10-27 00:00:00,RESOLVED,Technical Support,Low,360
+CASE-16119,District South,2025-11-14 00:00:00,2025-11-24 00:00:00,RESOLVED,Technical Support,High,240
+CASE-16120,District East,2025-01-06 00:00:00,2025-01-17 00:00:00,RESOLVED,Account Access,High,264
+CASE-16121,District South,2025-11-20 00:00:00,,IN_PROGRESS,Regulatory Compliance,High,
+CASE-16122,District North,2024-11-01 00:00:00,2024-11-09 00:00:00,RESOLVED,Billing Query,Critical,192
+CASE-16123,District South,2025-06-08 00:00:00,2025-06-15 00:00:00,RESOLVED,Technical Support,Medium,168
+CASE-16124,District North,2024-12-15 00:00:00,2024-12-24 00:00:00,RESOLVED,Billing Query,Low,216
+CASE-16125,District South,2025-08-23 00:00:00,2025-11-18 00:00:00,RESOLVED,Regulatory Compliance,Low,2088
+CASE-16126,District South,2024-11-29 00:00:00,2025-02-16 00:00:00,RESOLVED,Regulatory Compliance,Low,1896
+CASE-16127,District South,2025-02-06 00:00:00,2025-04-28 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1944
+CASE-16128,District East,2024-09-03 00:00:00,2024-11-13 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1704
+CASE-16129,District South,2024-10-20 00:00:00,2025-01-22 00:00:00,RESOLVED,Regulatory Compliance,Medium,2256
+CASE-16130,District East,2025-01-10 00:00:00,2025-01-29 00:00:00,RESOLVED,Billing Query,Low,456
+CASE-16131,District North,2025-10-01 00:00:00,2025-10-06 00:00:00,RESOLVED,Account Access,Low,120
+CASE-16132,District North,2025-12-23 00:00:00,2026-01-12 00:00:00,RESOLVED,Regulatory Compliance,Low,480
+CASE-16133,District East,2025-02-16 00:00:00,2025-04-12 00:00:00,RESOLVED,Regulatory Compliance,Critical,1320
+CASE-16134,District North,2025-12-10 00:00:00,2025-12-21 00:00:00,RESOLVED,Regulatory Compliance,Low,264
+CASE-16135,District South,2024-12-06 00:00:00,2024-12-23 00:00:00,RESOLVED,Account Access,High,408
+CASE-16136,District South,2025-08-24 00:00:00,2025-11-20 00:00:00,RESOLVED,Infrastructure Repairs,Critical,2112
+CASE-16137,District North,2025-06-21 00:00:00,2025-06-26 00:00:00,RESOLVED,Account Access,Critical,120
+CASE-16138,District South,2025-06-14 00:00:00,2025-08-23 00:00:00,RESOLVED,Infrastructure Repairs,High,1680
+CASE-16139,District South,2025-09-11 00:00:00,2025-11-25 00:00:00,RESOLVED,Regulatory Compliance,Medium,1800
+CASE-16140,District South,2024-09-30 00:00:00,2025-01-02 00:00:00,RESOLVED,Infrastructure Repairs,High,2256
+CASE-16141,District East,2025-11-27 00:00:00,2025-12-04 00:00:00,RESOLVED,Account Access,Medium,168
+CASE-16142,District South,2025-11-23 00:00:00,2025-12-12 00:00:00,RESOLVED,Account Access,High,456
+CASE-16143,District East,2024-08-11 00:00:00,2024-10-07 00:00:00,RESOLVED,Infrastructure Repairs,Low,1368
+CASE-16144,District South,2024-11-30 00:00:00,2025-01-17 00:00:00,RESOLVED,Infrastructure Repairs,Medium,1152
+CASE-16145,District North,2025-08-11 00:00:00,2025-08-22 00:00:00,RESOLVED,Regulatory Compliance,Medium,264
+CASE-16146,District North,2025-08-03 00:00:00,2025-08-15 00:00:00,RESOLVED,Technical Support,Medium,288
+CASE-16147,District South,2025-09-27 00:00:00,2025-10-08 00:00:00,RESOLVED,Technical Support,High,264
+CASE-16148,District North,2025-10-16 00:00:00,2025-10-28 00:00:00,RESOLVED,Billing Query,Low,288
+CASE-16149,District North,2025-06-09 00:00:00,2025-06-15 00:00:00,RESOLVED,Regulatory Compliance,Medium,144
+CASE-16150,District South,2024-11-28 00:00:00,2024-12-06 00:00:00,RESOLVED,Account Access,High,192
+CASE-16151,District South,2025-11-03 00:00:00,2026-01-10 00:00:00,RESOLVED,Regulatory Compliance,Critical,1632
+CASE-16152,District North,2025-01-21 00:00:00,2025-02-09 00:00:00,RESOLVED,Technical Support,High,456
+CASE-16153,District East,2024-09-02 00:00:00,2024-09-17 00:00:00,RESOLVED,Account Access,Low,360
+CASE-16154,District North,2025-01-30 00:00:00,2025-02-09 00:00:00,RESOLVED,Regulatory Compliance,Critical,240
+CASE-16155,District North,2025-02-22 00:00:00,2025-03-04 00:00:00,RESOLVED,Regulatory Compliance,Critical,240
+CASE-16156,District South,2025-12-28 00:00:00,2026-01-12 00:00:00,RESOLVED,Technical Support,Medium,360
+CASE-16157,District East,2025-12-15 00:00:00,,IN_PROGRESS,Regulatory Compliance,Medium,
+CASE-16158,District South,2025-11-22 00:00:00,2025-12-01 00:00:00,RESOLVED,Technical Support,Medium,216
+CASE-16159,District North,2024-10-13 00:00:00,2024-10-18 00:00:00,RESOLVED,Infrastructure Repairs,Medium,120
+CASE-16160,District North,2024-08-24 00:00:00,2024-08-28 00:00:00,RESOLVED,Technical Support,Critical,96
+CASE-16161,District East,2024-11-23 00:00:00,2024-12-03 00:00:00,RESOLVED,Account Access,High,240
+CASE-16162,District South,2025-09-30 00:00:00,2025-10-04 00:00:00,RESOLVED,Billing Query,Medium,96
+CASE-16163,District South,2025-02-24 00:00:00,2025-03-06 00:00:00,RESOLVED,Technical Support,Medium,240
+CASE-16164,District East,2025-12-29 00:00:00,2026-01-10 00:00:00,RESOLVED,Billing Query,Medium,288
+CASE-16165,District South,2024-11-08 00:00:00,2025-01-15 00:00:00,RESOLVED,Regulatory Compliance,Low,1632
+CASE-16166,District East,2025-04-02 00:00:00,2025-06-15 00:00:00,RESOLVED,Regulatory Compliance,Low,1776
+CASE-16167,District North,2025-12-19 00:00:00,2026-01-03 00:00:00,RESOLVED,Regulatory Compliance,Low,360
+CASE-16168,District East,2025-09-05 00:00:00,2025-09-21 00:00:00,RESOLVED,Billing Query,Critical,384
+CASE-16169,District East,2025-04-29 00:00:00,2025-05-14 00:00:00,RESOLVED,Billing Query,Critical,360
+CASE-16170,District East,2025-05-06 00:00:00,2025-08-05 00:00:00,RESOLVED,Infrastructure Repairs,High,2184
+CASE-16171,District East,2025-07-12 00:00:00,2025-07-31 00:00:00,RESOLVED,Technical Support,Low,456
+CASE-16172,District East,2025-10-18 00:00:00,2025-10-27 00:00:00,RESOLVED,Account Access,Medium,216
+CASE-16173,District South,2025-05-27 00:00:00,2025-07-24 00:00:00,RESOLVED,Infrastructure Repairs,Low,1392
+CASE-16174,District East,2025-01-19 00:00:00,2025-02-05 00:00:00,RESOLVED,Technical Support,Critical,408
+CASE-16175,District East,2025-01-26 00:00:00,2025-02-07 00:00:00,RESOLVED,Account Access,High,288
+CASE-16176,District East,2024-08-08 00:00:00,2024-08-19 00:00:00,RESOLVED,Technical Support,Medium,264
+CASE-16177,District East,2025-12-13 00:00:00,,IN_PROGRESS,Regulatory Compliance,Critical,
+CASE-16178,District East,2025-07-17 00:00:00,2025-07-21 00:00:00,RESOLVED,Technical Support,Low,96
+CASE-16179,District North,2025-12-05 00:00:00,2025-12-20 00:00:00,RESOLVED,Technical Support,Low,360
+CASE-16180,District East,2025-07-07 00:00:00,2025-10-09 00:00:00,RESOLVED,Regulatory Compliance,High,2256
+CASE-16181,District North,2025-06-05 00:00:00,2025-06-09 00:00:00,RESOLVED,Billing Query,Medium,96
+CASE-16182,District South,2025-12-19 00:00:00,,IN_PROGRESS,Regulatory Compliance,Critical,
+CASE-16183,District East,2025-10-12 00:00:00,2025-10-23 00:00:00,RESOLVED,Billing Query,Critical,264
+CASE-16184,District South,2025-10-26 00:00:00,2025-12-15 00:00:00,RESOLVED,Regulatory Compliance,Critical,1200
+CASE-16185,District South,2025-03-10 00:00:00,2025-03-18 00:00:00,RESOLVED,Account Access,Critical,192
+CASE-16186,District East,2024-09-30 00:00:00,2024-10-04 00:00:00,RESOLVED,Account Access,High,96
+CASE-16187,District North,2025-01-06 00:00:00,2025-01-19 00:00:00,RESOLVED,Account Access,High,312
+CASE-16188,District North,2024-12-20 00:00:00,2024-12-28 00:00:00,RESOLVED,Regulatory Compliance,Critical,192
+CASE-16189,District North,2025-08-15 00:00:00,2025-08-26 00:00:00,RESOLVED,Infrastructure Repairs,High,264
+CASE-16190,District East,2025-01-27 00:00:00,2025-04-18 00:00:00,RESOLVED,Regulatory Compliance,High,1944
+CASE-16191,District East,2025-03-21 00:00:00,2025-06-13 00:00:00,RESOLVED,Regulatory Compliance,Medium,2016
+CASE-16192,District South,2024-07-08 00:00:00,2024-07-18 00:00:00,RESOLVED,Account Access,High,240
+CASE-16193,District East,2025-05-25 00:00:00,2025-06-07 00:00:00,RESOLVED,Account Access,High,312
+CASE-16194,District South,2025-07-12 00:00:00,2025-09-07 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1368
+CASE-16195,District North,2025-12-08 00:00:00,2025-12-27 00:00:00,RESOLVED,Regulatory Compliance,Low,456
+CASE-16196,District North,2024-12-01 00:00:00,2024-12-07 00:00:00,RESOLVED,Billing Query,Low,144
+CASE-16197,District North,2025-01-25 00:00:00,2025-02-10 00:00:00,RESOLVED,Technical Support,Critical,384
+CASE-16198,District East,2024-12-19 00:00:00,2025-02-24 00:00:00,RESOLVED,Regulatory Compliance,Medium,1608
+CASE-16199,District East,2025-01-26 00:00:00,2025-04-27 00:00:00,RESOLVED,Regulatory Compliance,Critical,2184
+CASE-16200,District East,2025-01-26 00:00:00,2025-02-08 00:00:00,RESOLVED,Technical Support,Medium,312
+CASE-10001,DISTRICT NORTH,2022-04-03,2022-04-10,CLOSED,Infrastructure Repairs,Medium,168
+CASE-10002,District North,2022-04-22,2022-04-25,CLOSED,Billing Query,Medium,72
+CASE-10004,District North,2021-03-30,2023-09-13 00:00:00,RESOLVED,Infrastructure Repairs,High,1761
+CASE-10005,District East,2021-05-23,2021-05-27,CLOSED,Infrastructure Repairs,Medium,96
+CASE-10006,District South,2021-11-30,2023-09-21 00:00:00,RESOLVED,Regulatory Compliance,High,1732
+CASE-10007,District North,2023-08-05,2023-08-20,CLOSED,Technical Support,Medium,360
+CASE-10008,District South,2021-03-07,03/20/2021,CLOSED,Billing Query,Medium,312
+CASE-10009,District East,2022-06-27,2022-07-04,CLOSED,Regulatory Compliance,Medium,168
+CASE-10011,District South,2023-02-21,2023-03-10,CLOSED,Billing Query,Critical,408
+CASE-10012,District North,28-11-2022,12/04/2022,CLOSED,Account Access,High,144
+CASE-10013,District East,2022-09-04,2023-08-19 00:00:00,RESOLVED,Account Access,Low,1974
+CASE-10014,District North,2022-09-22,2022-09-17,CLOSED,Billing Query,High,-120
+CASE-10015,District North,2021-09-20,10/08/2021,CLOSED,Billing Query,Medium,432
+CASE-10017,South Dist,2024-04-20,,IN_PROGRESS,Account Access,Medium,
+CASE-10018,District North,2023-11-19,2023-11-29,CLOSED,Infrastructure Repairs,Low,240
+CASE-10020,District North,2023-04-05,04/18/2023,CLOSED,Billing Query,Low,312
+CASE-10022,District North,2023-04-13,2023-05-01,CLOSED,Technical Support,Medium,432
+CASE-10023,District South,2022-08-08,2023-08-25 00:00:00,RESOLVED,Infrastructure Repairs,Critical,1615
+CASE-10025,District South,2024-05-03,2024-05-08,CLOSED,Technical Support,Low,120
+CASE-10026,District South,2024-04-10,2024-04-23,CLOSED,Billing Query,Critical,312
